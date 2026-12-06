@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-06T03:29:57.563Z",
+ "generatedAt": "2026-12-06T13:57:15.324Z",
  "keepDays": 7,
  "sources": [
   {
@@ -162,7 +162,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 9
+   "count": 21
   },
   {
    "name": "woshipm",
@@ -268,9 +268,9 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-CN",
    "feed": "https://decemberpei.cyou/rssbox/pingwest.xml",
-   "ok": true,
-   "error": null,
-   "count": 25
+   "ok": false,
+   "error": "解析不到文章",
+   "count": 0
   },
   {
    "name": "TNW",
@@ -886,6 +886,510 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "g630bd",
+   "title": "OpenAI and Anthropic confirm their AI found the flaws behind NSA warning",
+   "url": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement",
+   "summary": "OpenAI and Anthropic have confirmed that their unreleased AI models found the weaknesses in internet cryptography behind this week’s US government warning. Researchers at each lab found the flaws separately while testing models they have not released, the two said in a joint statement on Saturday. T",
+   "date": "2026-12-06T13:42:26.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "TNW",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://thenextweb.com"
+  },
+  {
+   "id": "5fqqyl",
+   "title": "卓榮泰11度出手、不副署普發2萬！總預算已逾法定審期，年前1萬還發得出來嗎？",
+   "url": "https://www.thenewslens.com/article/271575",
+   "summary": "行政院不副署立院普發2萬元條例，指其侵害預算權且須舉債。政院版1萬元方案則待總預算通過，朝野因財政與程序陷入僵局，發放時程未定。",
+   "date": "2026-12-06T12:15:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "gmv7bq",
+   "title": "美銀示警全球升息潮恐引爆美股修正！美債實質殖利率逼近3% AI股面臨考驗",
+   "url": "https://news.cnyes.com/news/id/6681736",
+   "summary": "BofA警告，全球央行升息潮與美國10年期TIPS實質殖利率逼近3%，恐成引爆股市修正、衝擊AI交易 Hartnett稱聯準會下周將開今年最後一次利率決策，市場甚至不排除明年利率升至5%；過去70年16輪緊縮中12輪以硬著陸收場 他建議等明年春季再積極布局，並預期升息周期可能2027年上半年結束",
+   "date": "2026-12-06T12:10:06.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1gdi88f",
+   "title": "原子核裂开（核衰变）的方式，简直是五花八门",
+   "url": "https://www.huxiu.com/article/4911332.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46144-prod-gptqnf-general-1-1796558635815.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>这个世界，没有什么是牢不可破的，哪怕是曾经的海誓山盟。在我们的日常直觉里，构成物质的原子核应当是极其稳定的，但是如果我们真的去观",
+   "date": "2026-12-06T12:06:25.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "wb77ao",
+   "title": "时尚行业的低收入，就是它的游戏规则",
+   "url": "https://www.huxiu.com/article/4911324.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/4569-prod-gptqnf-general-1-1796558072800.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>早年，我对时尚行业最大的迷思是，为何那些光鲜亮丽的时尚编辑活得那般拮据？这是时尚行业极为常见的景象，受过良好教育、衣着时髦的年轻人",
+   "date": "2026-12-06T12:00:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "5fqq2g",
+   "title": "李欣頻《25世：與雙生火焰輪迴的愛戀故事》：我的第17世，清雍正皇后烏拉那拉氏",
+   "url": "https://www.thenewslens.com/article/271453",
+   "summary": "《25世》凝聚李欣頻多年來的生命經驗、內在探索與創作歷程，成為她迄今最私密也最慎重的一次交付。",
+   "date": "2026-12-06T12:00:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqq2f",
+   "title": "《無罪的罪人》小說選摘：檢察官淪為謀殺被告，他用檢方邏輯剖析「自己的罪行」",
+   "url": "https://www.thenewslens.com/article/271452",
+   "summary": "魯斯迪是以法為己任、維護公理正義的檢察官。他見過世間許多的苦楚、無止境的墮落，遭遇過呼天搶地的抗駁，但他總以為那是犯罪者無法面對自身的醜惡、深陷迴圈而難以自拔。",
+   "date": "2026-12-06T12:00:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqpb3",
+   "title": "莫言《人吶》小說選摘：九旬老父臨終前要「樹狗碑」",
+   "url": "https://www.thenewslens.com/article/271388",
+   "summary": "在短影音刷新生活、節奏紛繁雜沓的現世，小說家莫言嘗試以更精煉的語彙和情節雕塑人性。綿裡藏針的譏諷穿梭其中，透過獨到切點和敏銳洞察力，縫織出世間的光明與暗影。",
+   "date": "2026-12-06T12:00:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "1f2wm3x",
+   "title": "英伟达顶尖GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”",
+   "url": "https://www.huxiu.com/article/4911330.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46143-prod-db-general-1-1796558040921.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>半导体研究机构SemiAnalysis最新数据显示，英伟达顶级芯片B300和GB300的租赁合同价格在11月出现首次环比下跌，跌幅达10",
+   "date": "2026-12-06T11:56:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "xlstf6",
+   "title": "[碳氢的边界01] 诺奖、珀金奖章与塑料名人堂：聚烯烃的黄金时代为何“失落”？",
+   "url": "https://www.huxiu.com/article/4911326.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46142-prod-db-general-1-1796555724565.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>2025年10月7日，德国杜塞尔多夫。在全球最大的国际橡塑展（K 2025）开幕前夕，一场颇具象征意义的盛典在莱茵河畔举行。创办于197",
+   "date": "2026-12-06T11:17:07.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "y93mhf",
+   "title": "钱都被谁赚走了？",
+   "url": "https://www.huxiu.com/article/4911327.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46141-prod-gptqnf-general-1-1796555681926.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>某AI漫剧创作者，独自一人耗时一个月，做了12集短剧。成本1715元，播放量不到5万次。平台给他结算了多少钱？19.6元。只够买",
+   "date": "2026-12-06T11:16:11.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "tpzz1o",
+   "title": "不是所有的腰斩都是机会",
+   "url": "https://www.huxiu.com/article/4911320.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/06/184050522235.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>加密货币地基被挖，这次或许不一样<p>本篇评级为★★★，主要围绕以下内容展开：</p><p>1.加密货币地基被挖，这次或许不一样；</p><p>2.头部大模型公司营收欠佳，科技赛道继续承压；<",
+   "date": "2026-12-06T10:59:32.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "ayak8f",
+   "title": "京东方接盘全球第四大电视厂？",
+   "url": "https://www.huxiu.com/article/4911314.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46139-prod-gptqnf-general-1-1796549360003.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>近日，韩国有消息称京东方正在接洽LG电子电视业务的代工与合资运营事宜。业内还有另一种说法，是LG电子酝酿把其电视的制造、品牌、运",
+   "date": "2026-12-06T09:31:08.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "8d3bzf",
+   "title": "要避免再次下台，黄仁勋必须做好三件事",
+   "url": "https://www.huxiu.com/article/4911310.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46137-prod-db-general-1-1796548380327.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>美国参议院银行委员会的听证会上，参议员沃诺克问黄仁勋，有没有想过，几年前他是执掌英伟达的合适人选，现在却未必。沃诺克接着问，“黄先生，你",
+   "date": "2026-12-06T09:30:38.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "gmv89m",
+   "title": "SemiAnalysis：黃仁勳重返輝達「一切已改變」！美國擴大封鎖中國AI算力",
+   "url": "https://news.cnyes.com/news/id/6681875",
+   "summary": "黃仁勳赴美國會受質詢，稱未見輝達晶片流向中國危險訊號。 SemiAnalysis指美國AI管制已擴及遠端算力、晶片製造與軟體生態，並影響中國取得高階運算資源。 報告稱中國AI算力全球占比僅5.5%，但仍掌握伺服器、散熱、光模組等供應鏈環節。",
+   "date": "2026-12-06T09:10:04.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1rv00gj",
+   "title": "脑机接口的牌桌上，坐着的不是脑机公司",
+   "url": "https://www.huxiu.com/article/4911309.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46136-prod-db-general-1-1796547869720.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>2026年11月下旬，三件事挤在同一个时间窗口里。Neuralink那边，公开口径的植入受试者已超过30人，11月25日其LINK关键性",
+   "date": "2026-12-06T09:08:13.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "5fqp6i",
+   "title": "Netflix日劇《有人剛好提起我嗎？》：被99%的人遺忘後，重啟的人生會更好嗎？",
+   "url": "https://www.thenewslens.com/article/271338",
+   "summary": "所有人都遺忘了知名演員高瀨川玄，他從三溫暖的新生活，重新學會與人相處。作者追問：人的性格，有多少來自別人的期待？",
+   "date": "2026-12-06T09:00:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "1qkeec1",
+   "title": "鸿蒙商业化提速，先别为十亿终端付溢价",
+   "url": "https://www.huxiu.com/article/4911307.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46134-prod-db-general-1-1796547012497.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>12月5日，深圳那场鸿蒙商业增长论坛最该被记住的，不是“新范式”这类大会词，而是三组很容易混在一起的数字。华为三天前确认，搭载Harmo",
+   "date": "2026-12-06T08:51:53.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "4v3y50",
+   "title": "你的品牌希望人们记住什么？",
+   "url": "https://www.woshipm.com/share/6506080.html",
+   "summary": "AI 正在加速内容生产，也在改变人们发现品牌的方式。Living Group 指出，如果内容没有表达鲜明而独特的理念，单纯增加产出并不能让公众记住你的品牌，被看见 ≠ 被记住。 AI正在加速内容生产，也在改变人们发现品牌的方式。Living Group指出，如果内容没有表达鲜明和独特的理念，单纯增加产出，并不能让公众更容易记住你的品牌。 我们始终相信，打造令人难忘的品牌，离不开清晰的观点、易于识别的品牌形象，以及持之以恒地赢得信任。 唯一重要的是——如何活化这些原则，同时避免因循守旧？ 01 注意：被看见 ≠ 被记住 大多数时候，当团队被“更新频率”指标推动时，内容排期表很容易反过来主导策略。",
+   "date": "2026-12-06T08:47:59.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "1px3l9s",
+   "title": "庭审52日，荒凉山庄里的蔡天凤",
+   "url": "https://www.huxiu.com/article/4911306.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46133-prod-gptqnf-general-1-1796546755794.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>嚣嚷了52日，每天一个新闻头条，12月4日，香港高等法院8人陪审团终于作出裁决，裁定邝球、邝港杰、邝港智三人谋杀罪成立，判处终身",
+   "date": "2026-12-06T08:47:42.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1nz7631",
+   "title": "2026年12月议息会议前瞻",
+   "url": "https://www.huxiu.com/article/4911303.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46132-prod-gptqnf-general-1-1796546289506.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>引子2026年12月4日，美国劳工统计局（ps：Bureau of Labor Statistics）公布了11月的非农就业数据",
+   "date": "2026-12-06T08:40:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1nbwd0s",
+   "title": "槟榔停收风波中的“两南”省份，何去何从？",
+   "url": "https://www.huxiu.com/article/4911302.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46131-prod-gptqnf-general-1-1796545658758.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>近期，槟榔制品或迎来新一轮严格监管的传闻扰动市场，湖南多家头部槟榔企业陆续暂停收购。与此同时，北京、湖南、安徽等地市场监管局日前",
+   "date": "2026-12-06T08:29:16.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "19vtsjb",
+   "title": "车企“抢跑”L3，责任和保险的账却还没算清",
+   "url": "https://www.huxiu.com/article/4911295.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46128-prod-db-general-1-1796544058498.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>对于消费者而言，现在买一台具备L3架构的新车，等于买的是一张尚未定价的“L3期权”，其功能解锁时间、解锁范围，以及连带的保险理赔、事故权",
+   "date": "2026-12-06T08:03:22.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "198izh2",
+   "title": "重塑短剧产业健康度很有必要",
+   "url": "https://www.huxiu.com/article/4911294.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46127-prod-gptqnf-general-1-1796544043437.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>重塑短剧产业健康度，让其摆脱模板化、同质化内容供给，改变制作方普遍不赚钱的收益分配格局，是短剧行业行稳致远的不二之法。12月1日",
+   "date": "2026-12-06T08:03:18.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "18l86et",
+   "title": "当这个世界已不存在好消息，我们应该如何保护自己？",
+   "url": "https://www.huxiu.com/article/4911293.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46126-prod-db-general-1-1796543853801.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>自疫情期间，许多人深受慢性压力的困扰[1]。加之气候危机、不断上涨的生活花销以及由战争带来的欧洲及全球安全危机，都使得慢性压力愈发严重。",
+   "date": "2026-12-06T07:59:15.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "17xxdck",
+   "title": "电影圈过冬，AI公司赶集电影节",
+   "url": "https://www.huxiu.com/article/4911292.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46125-prod-gptqnf-general-1-1796543306589.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>如果评选2026年最热衷于参加电影节的行业，AI影像行业恐怕能拔得头筹。从年中的戛纳、上影节，到下半年的平遥、金鸡，再到12月的",
+   "date": "2026-12-06T07:50:12.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "ddt5e",
+   "title": "AI悄悄改变生意：有人收入暴涨8倍，有人转化飙升240%",
+   "url": "https://www.woshipm.com/ai/6506078.html",
+   "summary": "AI 数字人主播按小时计价，12 块钱一小时，24 小时不间断开播。约1.9亿小微经营者里，97.4%听说过AI，53.2%用过AI，真正把AI装进经营流程的仅6%左右。 12块钱一小时，这是一份AI数字人主播的报价单。 服务商把AI主播按小时计价，24小时不间断开播，一天成本不到300元。而就在3年前，真人带货主播还是直播间里最贵的生产资料，头部主播的坑位费以6位数起步。 AI正在改变生意。但这样的改变，似乎并没有普及到沉默的大多数。 据赛迪智库的公开调研显示，约1.9亿小微经营者里，97.4%听说过AI，53.2%用过AI，但持续使用的只有33%，真正把AI装进经营流程的，仅6%左右。 几",
+   "date": "2026-12-06T07:37:58.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "qgtknt",
+   "title": "道光年间成立的香港公司，要做PE了",
+   "url": "https://www.huxiu.com/article/4911288.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46124-prod-db-general-1-1796542420894.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>未必会最终落地。本文字数2947手搓量丨90%AI含量丨10%成立近200年的老牌英资财团，如今传出转型做私募的消息。近期，据金融时报，",
+   "date": "2026-12-06T07:35:25.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "ptirlk",
+   "title": "湖南两兄弟，把炒板栗做成“排队王”，估值30亿",
+   "url": "https://www.huxiu.com/article/4911287.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46123-prod-db-general-1-1796541590892.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>12月2日，新鲜零食品牌金粒门的股东名单里，又多了一家明星投资方。天眼查显示，红杉中国旗下的境外成长基金，认缴179.85万元，持股7%",
+   "date": "2026-12-06T07:21:48.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1y3w900",
+   "title": "单剧成本不到2900美元、半月流水破百万，出海游戏老兵押注AI短剧",
+   "url": "https://www.woshipm.com/ai/6506076.html",
+   "summary": "Gamehaus 拟以 2660 万美元收购 AI 短剧公司 Anamana 约 56% 的股权，11 月前半个月平台累计总流水突破 100 万美元，日均流水从 7 月的 4400 美元涨到 6.9 万美元。 一个月前，2026年11月初，移动游戏发行商Gamehaus Holdings Inc.（家游控股，以下简称“Gamehaus”）宣布签署最终协议，拟以总计2660万美元的对价，收购AI短剧公司Anamana的控股公司Techforge Co., Ltd.约56%的股权。 其中1960万美元以发行Gamehaus A类普通股的方式支付，用于收购Techforge原有股东持有的存量股份；另",
+   "date": "2026-12-06T07:17:57.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "p67yjb",
+   "title": "几件大事挤向京东方2027，陈炎顺“覆盖”账该咋算",
+   "url": "https://www.huxiu.com/article/4911286.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/06/46122-prod-gptqnf-general-1-1796540758162.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>11月的京东方有点“热闹”。这些，或许都是2027年账本的启始。11月10日，北京国管把所持10.97%的股份无偿划转给北京电控",
+   "date": "2026-12-06T07:07:54.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1ovkp6q",
+   "title": "你的音乐年度报告，怎么越来越有 AI 味了？",
+   "url": "https://www.ifanr.com/1698533",
+   "summary": "音乐会自己说话#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "date": "2026-12-06T07:00:05.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "爱范儿",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.ifanr.com/"
+  },
+  {
+   "id": "5fqqs9",
+   "title": "別只幫公司打考績！台積電PM教你用「一張表、三個問題」做年度回顧",
+   "url": "https://www.thenewslens.com/article/271508",
+   "summary": "多數人年底只替公司寫考績，張積育認為，同一套框架可以拿來回顧自己：價值觀、影響力、目標與體驗，問的是自己喜不喜歡今年的自己。",
+   "date": "2026-12-06T07:00:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "gmv7br",
+   "title": "AI威脅比特幣安全？Anthropic研究引爆加密貨幣恐慌、比特幣5天暴跌逾25%",
+   "url": "https://news.cnyes.com/news/id/6681737",
+   "summary": "Anthropic公布4篇密碼學研究，稱Claude在格密碼學找到新量子演算法，市場憂AI助攻破解現行加密。 NSA 12月2日籲加速轉向後量子密碼學，OpenAI、Google、微軟等8家科技業者聯合聲明響應。 比特幣5天跌25.64%；13個沉寂近17年的地址同日活躍，轉出約1100枚。",
+   "date": "2026-12-06T06:10:43.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1bgdzt9",
+   "title": "过于强大、只能下架？抖音 CLI 权限腰斩。。",
+   "url": "https://www.woshipm.com/ai/6506064.html",
+   "summary": "抖音 CLI 上线一天就被腰斩。12 月 5 日实测，1.0.12 里已经找不到搜索、评论、观看历史、投稿和 AI 分身，连 video text 也只能查自己的视频，现在能用的就剩三样。 这两天，抖音官方上架了一个 CLI，大家都说抖音这回真大方。镜哥昨天晚上还让 Codex 装上试了试，搜视频、看评论都行，连观看历史都能查。 结果今天一觉醒来，抖音 CLI 就被腰斩了。 不过，我还是推荐大家去体验一下哈。 抖音开放平台｜12 月 3 日上线公告 昨晚我就跟 Codex 说，帮我搜搜「豆包工作」。 确实强大，它直接找到了葡萄甜酒那条自媒体工作台教程，当时有 2070 赞，而且也看到了评论。 ",
+   "date": "2026-12-06T05:32:51.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "126ngpf",
+   "title": "ICG Publicists Awards Nominations: ‘East of Eden,’ ‘Cupertino’ Among Contenders for Best TV Publicity Campaign",
+   "url": "https://www.hollywoodreporter.com/news/general-news/icg-publicists-awards-nominations-2027-1236769018",
+   "summary": "Winners will be announced at a luncheon on March 12, 2027.",
+   "date": "2026-12-06T05:07:36.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "5fqqs4",
+   "title": "流亡富國島到台北市議會：從秦慧珠的黃埔精神談國民黨再改造",
+   "url": "https://www.thenewslens.com/article/271503",
+   "summary": "本文藉政治人物秦慧珠案例，探討國民黨於敗選後所面臨的路線分歧與改革方向。作者主張，秦所傳承之反共精神為該黨復興關鍵，並倡議其應領導政黨改造，以重振黨勢。",
+   "date": "2026-12-06T05:00:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "1nirzbw",
+   "title": "Amanda Seyfried Shares Her ‘Mean Girls’ Regina George Audition With an Elizabeth Holmes Twist, Hopes for ‘Mamma Mia! 3’ on ‘SNL’",
+   "url": "https://www.hollywoodreporter.com/tv/tv-news/amanda-seyfried-snl-elizabeth-holmes-regina-mamma-mia-1236770155",
+   "summary": "Former SNL castmembers Bowen Yang and Kate McKinnon popped up in the cold open.",
+   "date": "2026-12-06T04:56:47.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "1nafx1x",
+   "title": "‘SNL’: Kate McKinnon Returns as Elizabeth Warren to Grill Jensen Huang in Cold Open",
+   "url": "https://www.thewrap.com/creative-content/tv-shows/snl-cold-open-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-hearing",
+   "summary": "\"This is my GTA VI,\" McKinnon's fired-up senator informs Bowen Yang's Nvidia CEO The post ‘SNL’: Kate McKinnon Returns as Elizabeth Warren to Grill Jensen Huang in Cold Open appeared first on TheWrap.",
+   "date": "2026-12-06T04:46:32.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "1t8xl8t",
+   "title": "高通以約新台幣 25.74 億元收購見臻科技，補上 AI 眼鏡的眼動追蹤拼圖",
+   "url": "https://www.inside.com.tw/article/43107-qualcomm-acquires-ganzin-technology-nt2574-billion-eye-tracking-xr-ai-glasses",
+   "summary": "經濟部投資審議會 12 月 4 日核准高通以約新台幣 25.74 億元取得台灣眼動追蹤新創見臻科技全數股份。見臻 10 月才加入高通合作夥伴計畫，產品以 Snapdragon XR 平台為運算基礎，主攻 AR/VR 與 AI 眼鏡。",
+   "date": "2026-12-06T04:38:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "INSIDE",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.inside.com.tw"
+  },
+  {
+   "id": "gmv4r2",
+   "title": "輝達CUDA護城河遭挑戰！中國5大AI模型適配華為昇騰950DT晶片",
+   "url": "https://news.cnyes.com/news/id/6681413",
+   "summary": "DeepSeek、Moonshot、MiniMax、阿里Qwen、智譜主力模型完成華為昇騰950DT適配，國產AI晶片應用由測試走向部署 昇騰950DT以高記憶體、4TB頻寬與8,192卡超節點彌補單卡算力差距，CANN 9.3.0持續對標CUDA 大規模預訓練仍是中國AI改用國產晶片的最大挑戰",
+   "date": "2026-12-06T04:10:03.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "xtpj1v",
+   "title": "WorkBuddy一站式搞定1688选品下单采购",
+   "url": "https://www.woshipm.com/share/6506061.html",
+   "summary": "1688 官方上线了 Skill Hub，装上官方的一站式采购 Skill 后，搜索选品、加购、改删、下单支付都能交给 Agent，这些手工的流程都能跑成全自动，不用再一个个点。 以往企业公司在1688上采购，基本都得靠人力去选品，加购，下单和支付。现在有了各种AI办公Agent，以及Skill或者MCP的加持，这些手工的流程都能跑成全自动。 哪怕你不想装什么Skill和MCP，仗着自己token多，也能使用Browser Use或者Computer Use能力。通过浏览器自动化和电脑自动化的方式，解放双手去满足一站式采购的需求。 但老马还是觉得有Skill或者MCP，还是优选用这两个。像Wo",
+   "date": "2026-12-06T03:37:50.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
    "id": "5fqqt4",
    "title": "當政權輪替遇上銀髮海嘯：從嘉義經驗看超高齡社會五大地方治理倡議",
    "url": "https://www.thenewslens.com/article/271516",
@@ -1030,6 +1534,18 @@ window.NEWS_DATA = {
    "site": "https://www.woshipm.com"
   },
   {
+   "id": "1qee1re",
+   "title": "黃仁勳參議院聽證成矽谷風暴預演：民主黨明年掌國會，美國大型科技巨頭面臨政治轉向與監管清算",
+   "url": "https://mashdigi.com/huang-jen-hsun-senate-hearing-tech-regulation",
+   "summary": "曾重金贊助白宮宴會廳專案的 Apple、Meta、Google 與 Palantir 紛紛啟動「戰情室」沙盤推演…閱讀全文：黃仁勳參議院聽證成矽谷風暴預演：民主黨明年掌國會，美國大型科技巨頭面臨政治轉向與監管清算",
+   "date": "2026-12-06T01:34:03.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
+  },
+  {
    "id": "iv8b4y",
    "title": "从售前问价到人工交接：新东方 App 课程咨询实测",
    "url": "https://www.woshipm.com/share/6505995.html",
@@ -1076,6 +1592,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "co8h33",
+   "title": "OpenAI與Anthropic罕見聯合發聲：提前至2027年上半年完成耐量子加密遷移，AI揪出既有密碼弱點",
+   "url": "https://mashdigi.com/openai-anthropic-post-quantum-cryptography-2027",
+   "summary": "同步引發預訓練 Loss 安全指標與「AI 動物園」人機演化論戰…閱讀全文：OpenAI與Anthropic罕見聯合發聲：提前至2027年上半年完成耐量子加密遷移，AI揪出既有密碼弱點",
+   "date": "2026-12-06T00:34:01.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
   },
   {
    "id": "shicvz",
@@ -1235,7 +1763,7 @@ window.NEWS_DATA = {
   },
   {
    "id": "5fqqxr",
-   "title": "星加坡「鐵飯碗」裂了？星國政府科技局啟動裁員，菁英也難逃轉型衝擊",
+   "title": "新加坡「鐵飯碗」裂了？星國政府科技局啟動裁員，菁英也難逃轉型衝擊",
    "url": "https://www.thenewslens.com/article/271568",
    "summary": "新加坡政府科技局（GovTech）今年7月下旬宣布，因營運調整將啟動裁員，消息一出，震撼全國：被視為「鐵飯碗」的公職，原來也有鬆動的一天，而且發生在國家最核心的數位部門。",
    "date": "2026-12-05T23:16:00.000Z",
@@ -3178,6 +3706,18 @@ window.NEWS_DATA = {
    "site": "https://www.hollywoodreporter.com"
   },
   {
+   "id": "1jfw3wy",
+   "title": "California Defends Warning Labels For Social Media",
+   "url": "https://www.mediapost.com/publications/article/419893/california-defends-warning-labels-for-social-media.html",
+   "summary": "A law mandating black-box warnings for social media is \"a straightforward regulation of commercial speech,\" California Attorney General Rob Bonta argues.",
+   "date": "2026-12-04T21:31:24.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "s9ym42",
    "title": "‘Spider-Man: Beyond the Spider-Verse’ Reveals Emotional First Trailer",
    "url": "https://www.hollywoodreporter.com/movies/movie-news/spider-man-beyond-the-spider-verse-first-trailer-1236769770",
@@ -3274,6 +3814,18 @@ window.NEWS_DATA = {
    "site": "https://thenextweb.com"
   },
   {
+   "id": "12fflcj",
+   "title": "Match Group Must Face Claims By Sex Assault Victims, Judge Rules",
+   "url": "https://www.mediapost.com/publications/article/419888/match-group-must-face-claims-by-sex-assault-victim.html",
+   "summary": "Match unsuccessfully argued the case should be dismissed under Section 230, which protects web companies from liability for third-party content.",
+   "date": "2026-12-04T19:39:13.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "g6f9nj",
    "title": "IBM open-sources CoFrNets, a way to build AI models with fewer parameters",
    "url": "https://thenextweb.com/news/ibm-cofrnets-open-source-continued-fraction-networks",
@@ -3364,6 +3916,18 @@ window.NEWS_DATA = {
    "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
    "date": "2026-12-04T18:00:00.000Z",
    "firstSeen": "2026-12-06T03:29:57.563Z",
+   "source": "STRATECHERY",
+   "tier": "S",
+   "lang": "en",
+   "site": "https://stratechery.com"
+  },
+  {
+   "id": "15q2e99",
+   "title": "Agent Questions",
+   "url": "https://stratechery.com/?access_token=eyJhbGciOiJFUzI1NiIsImtpZCI6IkxzanFRcEhoMUJUdmU0djJQUUVuejIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOiJzdHJhdGVjaGVyeS5wYXNzcG9ydC5vbmxpbmUiLCJhenAiOiJIS0xjUzREd1Nod1AyWURLYmZQV00xIiwiZW50Ijp7InVyaSI6WyJodHRwczovL3N0cmF0ZWNoZXJ5LmNvbS8_cD0yMTUyNyJdfSwiZXhwIjoxNzk5MTU3NDI5LCJpYXQiOjE3OTY1NjU0MjksImlzcyI6Imh0dHBzOi8vYXBwLnBhc3Nwb3J0Lm9ubGluZS9vYXV0aCIsInNjb3BlIjoiZmVlZDpyZWFkIGFydGljbGU6cmVhZCBhc3NldDpyZWFkIGNhdGVnb3J5OnJlYWQgZW50aXRsZW1lbnRzIHBvZGNhc3QgcnNzIiwic3ViIjoiOTQwODQwZTItNWVmOS00YmU1LTgyNTAtMzc4MWYyNmVlNzlhIiwidXNlIjoiYWNjZXNzIn0.Bpvu7-NeHEZWn_ahnhuqEVDQz79NIQImkCCqe7h59hIyZFN2_X8Y1gmcGKwGSp0rdANzbqJK7jF3LEtLQBzJEw&p=21527",
+   "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+   "date": "2026-12-04T18:00:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
    "source": "STRATECHERY",
    "tier": "S",
    "lang": "en",
@@ -3898,6 +4462,18 @@ window.NEWS_DATA = {
    "site": "https://www.seroundtable.com"
   },
   {
+   "id": "ycpenl",
+   "title": "Thanksgiving Weekend Sets NFL Viewing Record",
+   "url": "https://www.mediapost.com/publications/article/419876/thanksgiving-weekend-sets-nfl-viewing-record.html",
+   "summary": "On Thanksgiving Day, average viewership across all three games on CBS, Fox and NBC was 46.4 million - up 4% vs. last year, which set the previous record of 44.7 million.",
+   "date": "2026-12-04T14:59:42.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "1o05f4k",
    "title": "Chris Hemsworth Dodges Ambusher and Shields Reporter on ‘Doomsday’ Carpet",
    "url": "https://www.thewrap.com/culture-lifestyle/culture/chris-hemsworth-ambushed-doomsday-carpet",
@@ -3944,6 +4520,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "ifro1x",
+   "title": "AAF Announces 2027 Hall Of Fame Inductees",
+   "url": "https://www.mediapost.com/publications/article/419874/aaf-announces-2027-hall-of-fame-inductees.html",
+   "summary": "The honorees will be inducted at a gala on April 29, 2027, at Cipriani Wall Street in New York.",
+   "date": "2026-12-04T14:34:13.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "gmuger",
@@ -4114,6 +4702,18 @@ window.NEWS_DATA = {
    "site": "https://www.huxiu.com"
   },
   {
+   "id": "12q3urs",
+   "title": "CMOs Say They&#x27;re Crushing It, But Their Budgets Might Object",
+   "url": "https://www.mediapost.com/publications/article/419872/cmos-say-theyre-crushing-it-but-their-budgets-mi.html",
+   "summary": "Marketing thinks it's getting better, while fewer marketing leaders think the boss agrees.",
+   "date": "2026-12-04T13:18:36.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "rqtbzk",
    "title": "Google Updates Favorites Button Docs With More Customizations & Info",
    "url": "https://www.seroundtable.com/google-updates-favorites-button-documentation-42685.html",
@@ -4196,6 +4796,30 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.searchenginejournal.com"
+  },
+  {
+   "id": "12fzzly",
+   "title": "What Is So Terrible About Linear Anyway?",
+   "url": "https://www.mediapost.com/publications/article/419802/what-is-so-terrible-about-linear-anyway.html",
+   "summary": "With all the effort involved in finding and choosing the shows we want to watch, a reappraisal of linear TV might reveal that linear might not be so bad after all.",
+   "date": "2026-12-04T13:00:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
+   "id": "drnmgh",
+   "title": "The Streaming Wait: Between-Season Gaps Grow",
+   "url": "https://www.mediapost.com/publications/article/419855/the-streaming-wait-between-season-gaps-grow.html",
+   "summary": "TV critics cite this as a problem in keeping fans happy - and possibly jeopardizing viewership.",
+   "date": "2026-12-04T13:00:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "1730wpe",
@@ -6430,6 +7054,30 @@ window.NEWS_DATA = {
    "site": "https://www.hollywoodreporter.com"
   },
   {
+   "id": "fhkv1i",
+   "title": "Streaming Revenue Growth Moves Toward Advertising",
+   "url": "https://www.mediapost.com/publications/article/419869/streaming-revenue-growth-moves-toward-advertising.html",
+   "summary": "<p><span>Subscription video on demand (SVOD) is expected to grow by 6.2% this year, but the growth rate will fall to 2.7% by 2031, according to data from 3Vision, Media Play News reports. Total streaming revenue is forecast to grow from $274 billion to $358 billion during the same period. SVOD&rsquo",
+   "date": "2026-12-04T01:03:04.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
+   "id": "1b4iv8b",
+   "title": "Triton Adds Video Podcast Ad Tool To Its Audio Capability",
+   "url": "https://www.mediapost.com/publications/article/419867/triton-adds-video-podcast-ad-tool-to-its-audio-cap.html",
+   "summary": "<p><span>Triton Digital has added a video podcast advertising tool to its existing audio capability, allowing publishers to drive both video and audio revenue from one platform, Inside Radio reports. This follows testing with Australian Radio Network, Nova and Mamamia through its Omny Studio podcast",
+   "date": "2026-12-04T00:48:22.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "1n8ryya",
    "title": "Netflix Co-Founder Pushes Back on Claim the Streamer Has Lost Its Way on Content",
    "url": "https://www.thewrap.com/media-platforms/streaming/netflix-co-founder-defends-netflix-content-offering",
@@ -6610,6 +7258,30 @@ window.NEWS_DATA = {
    "site": "https://www.hollywoodreporter.com"
   },
   {
+   "id": "lkdtuc",
+   "title": "Snap Extends Ad Assistant To All Global Advertisers",
+   "url": "https://www.mediapost.com/publications/article/419865/snap-extends-ad-assistant-to-all-global-advertiser.html",
+   "summary": "Snapchat has launched a global AI ad agent to help partners automate in-app campaigns, keeping pace with rival platforms.",
+   "date": "2026-12-03T23:06:15.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
+   "id": "eaktzg",
+   "title": "Instagram To Let Teens Opt Out Of Algo Recommendations",
+   "url": "https://www.mediapost.com/publications/article/419863/instagram-to-let-teens-opt-out-of-algo-recommendat.html",
+   "summary": "Meta is implementing new teen safety options on Instagram, including the ability for younger users in the U.S. to opt out of in-feed algorithmic content recommendations.",
+   "date": "2026-12-03T23:02:45.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "noj1vm",
    "title": "Sean Astin, Lil Rel Howery to Star in Adult Puppet Comedy ‘Fuggedaboudit!'(Exclusive)",
    "url": "https://www.hollywoodreporter.com/movies/movie-news/sean-astin-lil-rel-howery-to-star-fuggedaboudit-1236769092",
@@ -6644,6 +7316,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "bm35l7",
+   "title": "Colorado Halts Bid To Reinstate Social Media Warning Labels",
+   "url": "https://www.mediapost.com/publications/article/419862/colorado-halts-bid-to-reinstate-social-media-warni.html",
+   "summary": "Colorado Attorney General and Governor elect Philip Weiser told federal appellate judges on Wednesday that he is no longer seeking to appeal an injunction that temporarily blocks enforcement of a law mandating cigarette-style warnings for social media.",
+   "date": "2026-12-03T22:38:23.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "1ylvw1d",
@@ -6697,7 +7381,7 @@ window.NEWS_DATA = {
    "id": "jdgrc1",
    "title": "More than 40% of LinkedIn posts flagged as AI-generated",
    "url": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372",
-   "summary": "<p>A new report from GTPZero found that while about 20% of overall social media is artificial intelligence-generated, LinkedIn has twice as much AI slop.</p>",
+   "summary": "<p>A new report from GTPZero found that while about 20% of overall social media content is artificial intelligence-generated, LinkedIn has twice as much AI slop.</p>",
    "date": "2026-12-03T21:42:43.000Z",
    "firstSeen": "2026-12-04T06:54:10.583Z",
    "source": "Social Media Today",
@@ -6721,7 +7405,7 @@ window.NEWS_DATA = {
    "id": "47vl3m",
    "title": "Muse Charm launches in the US",
    "url": "https://www.socialmediatoday.com/news/muse-charm-launches-in-the-us/876365",
-   "summary": "<p>Meta&rsquo;s personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.</p>",
+   "summary": "<p>The personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.</p>",
    "date": "2026-12-03T21:20:08.000Z",
    "firstSeen": "2026-12-04T06:54:10.583Z",
    "source": "Social Media Today",
@@ -6886,6 +7570,18 @@ window.NEWS_DATA = {
    "site": "https://www.niemanlab.org"
   },
   {
+   "id": "hfltf3",
+   "title": "Former Apple Researchers Build Emotional Intelligence Startup",
+   "url": "https://www.mediapost.com/publications/article/419854/former-apple-researchers-build-emotional-intellige.html",
+   "summary": "What Walmart did for the physical storefront in the 1980s emotionally intelligent AI could do for the digital storefront in the next five years, in my opinion.",
+   "date": "2026-12-03T20:12:52.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "6lr9oo",
    "title": "Your AI Shopping Assistant Chooses From What The Store Hands It",
    "url": "https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622",
@@ -6935,7 +7631,7 @@ window.NEWS_DATA = {
   },
   {
    "id": "4idli3",
-   "title": "LinkedIn report sourced from AI-generated personas",
+   "title": "LinkedIn publishes report sourced from AI-generated personas",
    "url": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362",
    "summary": "<p>The platform&rsquo;s latest B2B survey, created in partnership with Evidenza, was based entirely on synthetic research and featured no human responses.</p>",
    "date": "2026-12-03T19:18:57.000Z",
@@ -6994,6 +7690,18 @@ window.NEWS_DATA = {
    "site": "https://www.seroundtable.com"
   },
   {
+   "id": "1wo1362",
+   "title": "&#x27;Preliminary&#x27; EU Finding On Meta Scam Ads: It Failed To Protect Users",
+   "url": "https://www.mediapost.com/publications/article/419853/preliminary-eu-finding-on-meta-scam-ads-it-fail.html",
+   "summary": "The European Commission 'preliminarily' found that Meta Platforms failed to protect Facebook and Instagram users from scam ads, including ads with content generated by AI.",
+   "date": "2026-12-03T18:41:34.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "1w2xzw8",
    "title": "Cognition raises over $3B at a $78B valuation, its third round this year",
    "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin",
@@ -7004,6 +7712,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://thenextweb.com"
+  },
+  {
+   "id": "obdmrh",
+   "title": "Yesterday In Kharkiv",
+   "url": "https://www.mediapost.com/publications/article/419851/yesterday-in-kharkiv.html",
+   "summary": "Why are the Russians focusing virtually all their long-range precision munitions on high-profile, civilian-dense targets in Ukraine's major urban centers?",
+   "date": "2026-12-03T18:24:03.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "95lu61",
@@ -7150,6 +7870,30 @@ window.NEWS_DATA = {
    "site": "https://www.adweek.com"
   },
   {
+   "id": "1jhsdyh",
+   "title": "Stagwell Expands Owned Media Portfolio, Acquires Future B2B For $74M",
+   "url": "https://www.mediapost.com/publications/article/419847/stagwell-expands-owned-media-portfolio-acquires-f.html",
+   "summary": "Future B2B connects brands with professional buyers through specialty publications, newsletters, lead generation, custom content, events, and AI marketing tools.",
+   "date": "2026-12-03T16:49:36.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
+   "id": "18ooclx",
+   "title": "Comscore Finds Creator Ads Outperform TV Ad Value, Retention",
+   "url": "https://www.mediapost.com/publications/article/419844/comscore-finds-creator-ads-outperform-tv-ad-value.html",
+   "summary": "Video advertising on creator-generated content in 2026 is estimated at a total of $11.6 billion vs. a cost of about $61.6 billion to buy the same ad exposure on national linear TV, according to Comscore.",
+   "date": "2026-12-03T16:45:11.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "81r07n",
    "title": "AI detector Pangram raises $50M from a16z, months after a $9M round",
    "url": "https://thenextweb.com/news/pangram-50m-series-a-a16z-ai-detection",
@@ -7184,6 +7928,30 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://thenextweb.com"
+  },
+  {
+   "id": "s5624g",
+   "title": "OOH Jumps From &#x27;Riding The Boards&#x27; To Impression-Based Guarantees",
+   "url": "https://www.mediapost.com/publications/article/419839/ooh-jumps-from-riding-the-boards-to-impression-b.html",
+   "summary": "In an exclusive deal with Publicis Media Exchange, bus-based ad network Vector Media is measuring weekly delivery on a guaranteed basis utilizing GPS technology. Will others follow?",
+   "date": "2026-12-03T16:21:31.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
+   "id": "3ycen",
+   "title": "Agentic Behind Zeta Global&#x27;s Acquisition Of Tealium",
+   "url": "https://www.mediapost.com/publications/article/419842/agentic-behind-zeta-globals-acquisition-of-tealiu.html",
+   "summary": "Zeta will form a new unit called Zeta Intelligent Infrastructure, combining Tealium's data infrastructure with Zeta's Business Intelligence to help enterprises control their data and turn it into real-time decisions and actions at scale.",
+   "date": "2026-12-03T16:18:56.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "1ovkmo3",
@@ -7222,6 +7990,18 @@ window.NEWS_DATA = {
    "site": "https://www.adexchanger.com"
   },
   {
+   "id": "drdvo2",
+   "title": "Horizon Media Holdings Names DellaFortuna CFO",
+   "url": "https://www.mediapost.com/publications/article/419843/horizon-media-holdings-names-dellafortuna-cfo.html",
+   "summary": "Vincent O'Toole, who has served as Chief Operating & Financial Officer since 2008 has announced his retirement and will transition into an advisor role for Bill Koenigsberg and remain a board member of Horizon Media Holdings.",
+   "date": "2026-12-03T15:49:52.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "1ovkmlb",
    "title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
    "url": "https://www.ifanr.com/1698206",
@@ -7244,6 +8024,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.npr.org"
+  },
+  {
+   "id": "1js0qzz",
+   "title": "Coalition Warns Ad Industry Must &#x27;Urgently&#x27; Prep For Encryption Shift",
+   "url": "https://www.mediapost.com/publications/article/419840/coalition-warns-ad-industry-must-urgently-prep-f.html",
+   "summary": "Amazon, Apple, Anthropic, Cloudflare, Google, Oracle, OpenAI and Microsoft have formed a coalition urging organizations to rapidly adopt \"post-quantum cryptography\" - a new set of digital security algorithms designed to protect private information from next-generation super computers and super intel",
+   "date": "2026-12-03T15:24:50.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "1tesb9i",
@@ -7280,6 +8072,18 @@ window.NEWS_DATA = {
    "tier": "A",
    "lang": "en",
    "site": "https://digiday.com"
+  },
+  {
+   "id": "togexw",
+   "title": "MLB Lockout: Strikeout For Consumers And Brands?",
+   "url": "https://www.mediapost.com/publications/article/419810/mlb-lockout-strikeout-for-consumers-and-brands.html",
+   "summary": "If the MLB's lockout of players extends until the start of and into the 2027 season, it could wreak havoc on national TV advertising brands that buy sports advertising and sponsorships and are increasingly dependent on premium live TV sports for their marketing needs.",
+   "date": "2026-12-03T14:15:18.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "dk6uzm",
@@ -7342,6 +8146,18 @@ window.NEWS_DATA = {
    "site": "https://www.amediaoperator.com"
   },
   {
+   "id": "dpn2bx",
+   "title": "WFA: Media Planning Sentiment Declines For Third Year In A Row",
+   "url": "https://www.mediapost.com/publications/article/419835/wfa-media-planning-sentiment-declines-for-third-y.html",
+   "summary": "The just-released findings from the WFA indicate the net sentiment - difference between those planning to increase vs. those planning to decrease budgets - has fallen to 15% for 2027, less than half what was three years ago.",
+   "date": "2026-12-03T13:33:09.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "1rq2zi0",
    "title": "Why The New York Times won’t let AI write its stories",
    "url": "https://mediacopilot.ai/why-the-new-york-times-wont-let-ai-write-its-stories",
@@ -7376,6 +8192,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.adexchanger.com"
+  },
+  {
+   "id": "1u20o3f",
+   "title": "Larger-Than-Life Shaq Has Nowhere To Hide On ABC",
+   "url": "https://www.mediapost.com/publications/article/419801/larger-than-life-shaq-has-nowhere-to-hide-on-abc.html",
+   "summary": "And now for something completely ridiculous: a TV series where contestants compete to hide Shaquille O'Neal.",
+   "date": "2026-12-03T13:00:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "76n357",
@@ -10042,6 +10870,30 @@ window.NEWS_DATA = {
    "site": "https://www.woshipm.com"
   },
   {
+   "id": "l0mxzy",
+   "title": "&#x27;Business Insider&#x27; To Trim Staff By 25%",
+   "url": "https://www.mediapost.com/publications/article/419832/business-insider-to-trim-staff-by-25.html",
+   "summary": "<p><em>Business Insider,</em> a digital publisher owned by Germany&rsquo;s Axel-Springer, is cutting roughly 25% of its staff as part of a significant restructuring, Reuters reports. The company will adopt a &ldquo;franchise&rdquo; model featuring prominent journalists and specialized topics as it c",
+   "date": "2026-12-03T01:16:11.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
+   "id": "pelohs",
+   "title": "Buffalo Trace Bourbon To Run Its First Super Bowl Advertising",
+   "url": "https://www.mediapost.com/publications/article/419831/buffalo-trace-bourbon-to-run-its-first-super-bowl.html",
+   "summary": "<span>Buffalo Trace Kentucky Straight Bourbon will run its first Super Bowl advertising during Super Bowl LXI, Fred Minnick reports. A 15-second commercial will debut during the third quarter of the game on Sunday, Feb. 14, and will be the centerpiece of a broader campaign. Buffalo Trace, which date",
+   "date": "2026-12-03T01:13:08.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "1y3a3tx",
    "title": "阿里发布Qoder QBot，我给自己搭了个赛博团队",
    "url": "https://www.woshipm.com/ai/6504310.html",
@@ -10090,6 +10942,18 @@ window.NEWS_DATA = {
    "site": "https://www.woshipm.com"
   },
   {
+   "id": "19v3b8c",
+   "title": "Philadelphia City Council President Withdraws Ad Tax Bill",
+   "url": "https://www.mediapost.com/publications/article/419830/philadelphia-city-council-president-withdraws-ad-t.html",
+   "summary": "<p><span>A bill that would have imposed a 7% tax on all advertising in the city of Philadelphia has been withdrawn by Philadelphia City Council President Kenyatta Johnson after pushback from local media outlets and small businesses, WHYY reports. The bill, which was intended to raise money for the S",
+   "date": "2026-12-03T01:05:23.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "1ovjz6w",
    "title": "「豆包版 Vision Pro」发布，能超越苹果吗？",
    "url": "https://www.ifanr.com/1697756",
@@ -10112,6 +10976,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://mashdigi.com"
+  },
+  {
+   "id": "osxns0",
+   "title": "Media Startup Seeks To Connect AI Agents On Both Sides Of A Sale",
+   "url": "https://www.mediapost.com/publications/article/419829/media-startup-seeks-to-connect-ai-agents-on-both-s.html",
+   "summary": "<span>Railu, a media-buying startup, was launched on Wednesday with clients on both the&nbsp;</span><span>buy and sell side</span><span>s</span><span>,&nbsp;</span><span>although most early testers are publishers, AdExchanger reports. The firm seeks to build &ldquo;rails&rdquo; &mdash; the connectiv",
+   "date": "2026-12-03T01:00:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "fgpl1u",
@@ -10340,6 +11216,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1v9156r",
+   "title": "Spotify Wrapped Gets A Splash Of 7Up",
+   "url": "https://www.mediapost.com/publications/article/419826/spotify-wrapped-gets-a-splash-of-7up.html",
+   "summary": "Newly defined as a lime-lemon soda, 7Up, looking for a comeback, wants to mingle with consumers' most-loved songs.",
+   "date": "2026-12-03T00:01:59.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "1colimn",
@@ -10726,6 +11614,18 @@ window.NEWS_DATA = {
    "site": "https://news.cnyes.com"
   },
   {
+   "id": "ks0j0",
+   "title": "Court Rejects AI Company Bid For New Hearing In Battle With Thomson Reuters",
+   "url": "https://www.mediapost.com/publications/article/419823/court-rejects-ai-company-bid-for-new-hearing-in-ba.html",
+   "summary": "A court refused to reconsider its earlier ruling that AI company Ross Intelligence infringed copyright by training its legal research service on material owned by Thomson Reuters' Westlaw.",
+   "date": "2026-12-02T21:05:42.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "1wgrqy",
    "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
    "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin",
@@ -10760,6 +11660,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1czys40",
+   "title": "WPP-Foster Case Judge Tosses One Claim, But Case Will Proceed",
+   "url": "https://www.mediapost.com/publications/article/419821/wpp-foster-case-judge-tosses-one-claim-but-case-w.html",
+   "summary": "Judge Borrok tossed the claim related to New York labor law, but let stand the claims related to California law, where Foster both lived and worked.",
+   "date": "2026-12-02T20:20:02.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "dxgbce",
@@ -10930,6 +11842,18 @@ window.NEWS_DATA = {
    "site": "https://thenextweb.com"
   },
   {
+   "id": "xljhj2",
+   "title": "Meta Cracks Down On &#x27;Realistic&#x27; AI-Generated Content",
+   "url": "https://www.mediapost.com/publications/article/419820/meta-cracks-down-on-realistic-ai-generated-conte.html",
+   "summary": "Meta will begin limiting the reach of creators who fail to disclose AI use for 'realistic' AI-generated content, aiming to enforce a new level of transparency among Instagram and Facebook feeds.",
+   "date": "2026-12-02T20:12:50.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "gmb6da",
    "title": "臉書AI紅娘有多猛？Tinder忙止血之際 Meta加碼搶攻交友市場",
    "url": "https://news.cnyes.com/news/id/6678738",
@@ -10940,6 +11864,30 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "19i4hcc",
+   "title": "Volatility Is Built In",
+   "url": "https://www.mediapost.com/publications/article/419814/volatility-is-built-in.html",
+   "summary": "<p dir=\"ltr\"><img class=\"img-responsive\" src=\"https://s3.amazonaws.com/media.mediapost.com/dam/cropped/2026/12/02/untitled-drawing-2026-12-02t150603698_drf9IfA.jpg\" /></p> <p>One thing you can predict with certainty is that software will crash.</p> <p dir=\"ltr\">Which means, in turn, that we are now ",
+   "date": "2026-12-02T20:08:57.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
+   "id": "mkeq37",
+   "title": "Google Pushes To Block &#x27;Addictive&#x27; Features Ban",
+   "url": "https://www.mediapost.com/publications/article/419818/google-pushes-to-block-addictive-features-ban.html",
+   "summary": "\"No matter what her parents say, a 15-year-old interested in science may no longer receive recommendations for chemistry tutorials based on her viewing history,\" Google argues.",
+   "date": "2026-12-02T20:07:54.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "1lg4b9j",
@@ -11072,6 +12020,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://thenextweb.com"
+  },
+  {
+   "id": "1y9rnex",
+   "title": "Post-Parade, Macy&#x27;s Comeback Gains Momentum",
+   "url": "https://www.mediapost.com/publications/article/419812/post-parade-macys-comeback-gains-momentum.html",
+   "summary": "Turns out the storms didn't hurt viewership. And the retailer reports its sixth straight quarter of comparable sales gains.",
+   "date": "2026-12-02T19:19:04.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "19s48v9",
@@ -11254,6 +12214,18 @@ window.NEWS_DATA = {
    "site": "https://www.adexchanger.com"
   },
   {
+   "id": "tigsq6",
+   "title": "Dentsu Revises Global Ad Outlook Upward For This Year And Next",
+   "url": "https://www.mediapost.com/publications/article/419808/dentsu-revises-global-ad-outlook-upward-for-this-y.html",
+   "summary": "The just-released forecast comes ahead of others planned for next week and cites continuing growth in digital advertising demand for its 2027 upgrade.",
+   "date": "2026-12-02T17:20:15.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
    "id": "x6ih44",
    "title": "Google Search Consolidated Some Of Its AI Documentation",
    "url": "https://www.seroundtable.com/google-search-consolidated-ai-documentation-42667.html",
@@ -11276,6 +12248,30 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://mashdigi.com"
+  },
+  {
+   "id": "ietn58",
+   "title": "National Identity Of Brands Might Be Undermining Advertising Goals",
+   "url": "https://www.mediapost.com/publications/article/419805/national-identity-of-brands-might-be-undermining-a.html",
+   "summary": "You can buy someone's attention, but you can't assume they'll leave their opinion of your home country outside the checkout.",
+   "date": "2026-12-02T16:53:37.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
+  },
+  {
+   "id": "2pw32e",
+   "title": "This Was The Year Of The Tentpole",
+   "url": "https://www.mediapost.com/publications/article/419806/this-was-the-year-of-the-tentpole.html",
+   "summary": "2026: a time when a couple of big moments -- the midterms, the World Cup -- held the tent up, while the rest of us figured out where to stand.",
+   "date": "2026-12-02T16:45:13.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "gmb5lo",
@@ -11336,6 +12332,18 @@ window.NEWS_DATA = {
    "tier": "A",
    "lang": "en",
    "site": "https://techcrunch.com"
+  },
+  {
+   "id": "wqkaow",
+   "title": "Havas Miami, Republica Havas Launch Cultural Intelligence Model, Enhance Brand Strategy",
+   "url": "https://www.mediapost.com/publications/article/419746/havas-miami-republica-havas-launch-cultural-intel.html",
+   "summary": "The tool helps conceptualize key factors behind consumer choices.",
+   "date": "2026-12-02T16:00:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "15lga4r",
@@ -11504,6 +12512,18 @@ window.NEWS_DATA = {
    "tier": "A",
    "lang": "en",
    "site": "https://techcrunch.com"
+  },
+  {
+   "id": "1fkzn1q",
+   "title": "FASTs - Marketing Spin? Consumers Don&#x27;t Need Much",
+   "url": "https://www.mediapost.com/publications/article/419783/fasts-marketing-spin-consumers-dont-need-much.html",
+   "summary": "Executive VP and head of Pluto TV Olivier Jollet notes that quality 'premium' programs airing on a free platform doesn't make them lower quality.",
+   "date": "2026-12-02T14:00:00.000Z",
+   "firstSeen": "2026-12-06T13:57:15.324Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "gmb3yw",
@@ -20756,726 +21776,6 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.seroundtable.com"
-  },
-  {
-   "id": "192gvsz",
-   "title": "张朝阳：“关注流”是搜狐战略级产品 坚持真人社交差异化路线",
-   "url": "https://www.pingwest.com/w/320008",
-   "summary": "",
-   "date": null,
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "u860zh",
-   "title": "运动户外品牌为什么集体给硬壳“消音”？",
-   "url": "https://www.huxiu.com/article/4909339.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45094-prod-db-general-1-1795959717164.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>三四年前，没有人会把硬壳冲锋衣走起路来发出的唰唰声当成一个问题，如今抱怨这个声音的人多了起来，给硬壳降噪，居然也成了户外运动品牌争着讲的",
-   "date": "2026-11-29T13:43:25.000Z",
-   "firstSeen": "2026-11-29T21:56:27.902Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "19t3g3h",
-   "title": "押中 OpenAI 和 Anthropic 的早期投资人：大多数 AI 公司现在就该考虑卖掉",
-   "url": "https://www.woshipm.com/chuangye/6502299.html",
-   "summary": "一家成立四个月、只有三个人的公司，估值就能冲到五亿美元。押中过 OpenAI、Anthropic 与 Harvey 的投资人 Elad Gil 却提醒：多数公司应在未来 12 到 18 个月认真考虑卖掉，看清退出窗口比追神话更要紧。 你有没有觉得，这两年聊起 AI 创业，大家对钱和时间的感觉都有点失真了？一家成立四个月、只有三个人的公司，估值动辄冲到两亿甚至五亿美元；两家五年前还不存在或者刚起步的公司，如今体量已经奔着一万亿美元去了。置身其中，很容易产生一种错觉，觉得只要沾上 AI，每家公司都能一直往天上长。 最近在科技播客 Sourcery 的一场对谈里，硅谷个人投资人 Elad Gil 把",
-   "date": "2026-11-29T13:41:13.000Z",
-   "firstSeen": "2026-11-29T21:56:27.902Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "tkv7x8",
-   "title": "当大家都在找狼，我们离真实更近了吗？",
-   "url": "https://www.huxiu.com/article/4909338.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45093-prod-gptqnf-general-1-1795959362881.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>「追求真实，不是为了获得一种全知的视角，而是为了保留面对未知、修正自己和重新认识世界的能力。」&gt;&gt;&gt;一件衣服的",
-   "date": "2026-11-29T13:37:37.000Z",
-   "firstSeen": "2026-11-29T21:56:27.902Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "qznzo8",
-   "title": "明天起，两融新变化",
-   "url": "https://www.huxiu.com/article/4909334.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45092-prod-db-general-1-1795956912171.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>同样是100万元保证金，明日起，投资者最多可以多融资买入25万元证券。11月30日，沪深北交易所将融资保证金比例下限由100%调回80%",
-   "date": "2026-11-29T12:56:52.000Z",
-   "firstSeen": "2026-11-29T21:56:27.902Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "116k5ru",
-   "title": "Claude戒掉了99%的破折号，人类却开始染上“AI味”",
-   "url": "https://www.huxiu.com/article/4909309.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/11/29/204029558054.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure>AI终于开始意识到，自己说话有点像AI了。最近Artificial Analysis公布了一组有趣的数据，在相对写作能力的测试中，Claude Fable 5.2相比上一代，回答长度缩短了43",
-   "date": "2026-11-29T12:43:36.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "pp2djq",
-   "title": "大部分Agent 公司，都将一文不值",
-   "url": "https://www.huxiu.com/article/4909332.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45091-prod-db-general-1-1795954038501.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>一位在Agent公司做合伙人的朋友，最近给我说了一个很悲观的判断：未来一两年，大部分Agent公司都将一文不值。其实，他的Agent公司",
-   "date": "2026-11-29T12:09:08.000Z",
-   "firstSeen": "2026-11-29T21:56:27.902Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "5fqp91",
-   "title": "《工頭堅的京都時光2》：在花道與畫筆之間，上村松園與祇園百年舞台",
-   "url": "https://www.thenewslens.com/article/271360",
-   "summary": "京都迷人之處，在於始終與時代同行。她不只有千年古寺與傳統町家，更有一步步發展而成的現代生活。今日所謂「京都傳統」的種種生活，多自江戶時代逐漸成形。",
-   "date": "2026-11-29T12:00:00.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqp79",
-   "title": "《天天都用得到的十二經脈養生穴位》：一次看懂「陰陽五行、經絡臟腑」的中醫運作邏輯",
-   "url": "https://www.thenewslens.com/article/271342",
-   "summary": "本書用最白話好懂的方式，帶你從陰陽、五行、臟腑到經絡，重新認識自己的身體；更以現代研究搭配傳統智慧，打破中醫「玄而又玄」的刻板印象。",
-   "date": "2026-11-29T12:00:00.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqp4o",
-   "title": "《世界不一定溫柔，妳準備好了嗎？》：「真命天子」與「恐怖情人」只有一念之差",
-   "url": "https://www.thenewslens.com/article/271318",
-   "summary": "三十年家事律師看盡情場鬼故事、經手無數樁婚姻糾葛與愛恨情仇。這次，她不打官司，而是脫下法袍回歸母職，用最犀利的法眼，為即將踏入成人世界的女兒們，寫下最柔情也最警醒的人生備忘錄。",
-   "date": "2026-11-29T12:00:00.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "8v9dx8",
-   "title": "“巨星陨落”之后，轮到明星“公布病情”了",
-   "url": "https://www.huxiu.com/article/4909329.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45090-prod-db-general-1-1795953356157.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>我们出来上网的，原本就抱着“出门就上当，当当不一样”的觉悟。但第N次点开某某明星公布病情的内容，硬糖君还是是可忍孰不可忍了。如果说10月",
-   "date": "2026-11-29T11:57:25.000Z",
-   "firstSeen": "2026-11-29T21:56:27.902Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "5mrclz",
-   "title": "短剧到底有没有冲击游戏行业？",
-   "url": "https://www.huxiu.com/article/4909324.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45089-prod-gptqnf-general-1-1795951284951.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>在网易的第三季报低于预期之后，分析师询问管理层，游戏业务收入同比下滑的原因何在？丁磊回答：“短剧对用户注意力的吸引很大，短期内对",
-   "date": "2026-11-29T11:22:48.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "gm83f9",
-   "title": "AI或已在密碼學取得重大突破！專家示警銀行交易與機密通訊最快數月內面臨風險",
-   "url": "https://news.cnyes.com/news/id/6674724",
-   "summary": "AI數學能力引發密碼學警戒，專家憂現有加密機制恐遭破解。 亞倫森稱多個可靠消息來源顯示，AI實驗室已掌握未公開的密碼學重大發現。 若加密被突破，銀行、政府與情報機構恐須加速更新通訊安全；量子抗性加密轉換原定2032年完成也恐延宕。",
-   "date": "2026-11-29T11:10:02.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "1mjgsu3",
-   "title": "大奇迹日暴力反弹，持续性如何？",
-   "url": "https://www.huxiu.com/article/4909319.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/11/29/184724014205.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>目前看还不是最高层级的政策大转向<p>本篇评级为★★★，主要围绕以下内容展开：</p><p>1.市场暴力拉升，背后发生了什么？</p><p>2.从政策层级，看反弹持续性；</p><p>3.这次",
-   "date": "2026-11-29T11:05:23.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1innygl",
-   "title": "有一个事儿我一直没想好，想听听你们的意见",
-   "url": "https://www.huxiu.com/article/4909313.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/11/29/184046695228.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure>11月初，B站的老师给我发微信，让我谈一个2026年的年度案例，最好是那种能深刻改变或者影响中国人法律观的案件。该老师与我约定，在12月月末之前录制完成并推送即可。这事儿已经过去了20多天，我",
-   "date": "2026-11-29T11:00:34.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "5fqpxy",
-   "title": "全台18議會進入「三黨不過半」：綠營六都超車藍營、民眾黨席次翻倍成關鍵少數",
-   "url": "https://www.thenewslens.com/article/271406",
-   "summary": "2026九合一大選後，藍綠地方版圖趨於均勢。民進黨議員席次顯著增長，民眾黨亦大幅擴張，成為關鍵勢力。多數議會無單一政黨過半，未來政黨合作將成焦點。",
-   "date": "2026-11-29T11:00:00.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "1l8v6pl",
-   "title": "AI时代的十种破局模式",
-   "url": "https://www.huxiu.com/article/4909317.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/11/29/185258108261.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure>关于赚钱，要问自己两个问题：天上为什么掉馅饼？馅饼凭什么砸在我的头上？现在的 AI 犹如魔法，它就相当于这个时代掉下来的最大馅饼。但是很多人没有回答好第二个问题：凭啥是你靠AI赚钱呢？以下是A",
-   "date": "2026-11-29T10:56:04.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1hd2cc3",
-   "title": "泡沫将破？融资是救心丸or毒药？",
-   "url": "https://www.huxiu.com/article/4909311.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45085-prod-db-general-1-1795945631790.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>决定创业的初期就有朋友表达过投资意向，但我一直保持着克制。不是不需要资源，而是我更希望先用产品力去解决那些过去没被真正解决的问题，先看到",
-   "date": "2026-11-29T10:42:39.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1jroxj7",
-   "title": "卖OA 软件最后都成了包工头",
-   "url": "https://www.woshipm.com/ai/6502301.html",
-   "summary": "翻两家上市公司的财报会发现，泛微软件产品收入是7.85亿，致远是7.80亿，两家只差500万；全年营收却是22.87亿与9.03亿。差别藏在技术服务收入里：一个14亿，一个1.21亿。OA 这门生意，签下客户只是开始。 上过班的人，应该都跟 OA 打过交道。 请假、报销、盖个章，有时候想花公司的两百块钱，得先让五个人知道。 不过，我最近翻了翻做 OA 的两家上市公司的财报，发现这门生意还挺有意思。 2025年，泛微软件产品收入是7.85亿，致远是7.80亿，两家只差了500万。再往下看，泛微全年收入22.87亿，致远9.03亿。一个赚了近3亿，一个亏了不少。 光看软件产品收入，两家公司还挺像，",
-   "date": "2026-11-29T10:14:25.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "5fqpxx",
-   "title": "塔利班禁病歷寫女性名字？「Bibi」意涵、實施範圍與「山羊」說法一次看",
-   "url": "https://www.thenewslens.com/article/271405",
-   "summary": "阿富汗塔利班下令巴爾赫省醫療院所，禁止使用女性病患本名，須以「Bibi」代稱。此舉引發醫療出錯及抹除個人身分的疑慮，被視為塔利班系統性壓迫女性的又一例證。",
-   "date": "2026-11-29T10:00:00.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "1gprj9u",
-   "title": "短视是一种时差——拆得开流水线，拆不开人心：一代代工企业负责人的因果困境",
-   "url": "https://www.huxiu.com/article/4909310.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45086-prod-db-general-1-1795945772886.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>一、样品间里的三种时间化妆品代工厂的样品间，通常同时摆着三样东西：一面墙的色卡，一沓客户改稿意见，一块写着出货排期的白板。色卡按潘通号排",
-   "date": "2026-11-29T09:50:48.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "19dii32",
-   "title": "数据，可用了吗？",
-   "url": "https://www.woshipm.com/share/6502303.html",
-   "summary": "价值已经形成了，账务证据没同步跟上——数据有用，但没法记账。制度落地两年，A 股 5000 多家公司只有 136 家披露数据资源入表，合计 37.86 亿元。作者拆开对象、权利、收益、成本四条证据链，说明为什么评估值不能直接入账。 某集团ERP上了，数据中台建了，物联网接入了。几年下来，客户交易数据、设备运行数据、供应链数据攒了一大堆。 业务部门说，销售预测准了，设备检修快了。 评估机构的估值结果是，值钱！ 但到了财务这里，结果是：数据有用，但没法记账。 历史投入散落在各个软件项目、云资源、人员工资里，拆不出来。 要确认哪组数据？说不清。 能用多久、授权范围多大？没证据。清洗标注花了多少钱？没",
-   "date": "2026-11-29T09:44:24.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "1oy3e17",
-   "title": "WorkBuddy大更新，新增插件、快速问答多个功能",
-   "url": "https://www.woshipm.com/ai/6502309.html",
-   "summary": "5.12.0 把连接器、技能、专家收进统一的「插件」入口，原先的默认、计划、仅问答三种模式改成自主工作与快速问答。作者翻了更新日志和截图后判断，这两项改动都是做减法：把用户不必做的决策提前替他做完，顺带省下 token 成本。 刚发现，WorkBuddy 又更新了。 这次发了个大版本。 直接从 5.11.3，升级到了 5.12.0 版本， 该版本目前正在灰度中，部分用户可升级。 有的用户，都升级到了 5.12.1 了。 5.11.3，直接到 5.12.0，这属于大版本升级了。 5.12.0 版本，主要新增功能如下。 可以看到，最大升级是引入了「插件」的概念，和「快速问答」模式。 1 新增插件市",
-   "date": "2026-11-29T09:24:20.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "xarbec",
-   "title": "具身融资：逃离整机，挤向两端",
-   "url": "https://www.huxiu.com/article/4909303.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45083-prod-gptqnf-general-1-1795943566883.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>具身智能融资的方向变了：资本正在逃离普通整机，挤向两端。一端做通用机器人“大脑”。至简动力、Embo这类公司，不只想造出一台机器",
-   "date": "2026-11-29T09:14:27.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1x2ixcs",
-   "title": "2026桃園、台中市議員當選名單｜31個選區開票結果、政黨席次全整理",
-   "url": "https://www.bnext.com.tw/article/93256/2026-taoyuan-taichung-city-councilor-election-results",
-   "summary": "2026九合一選舉桃園、台中市議員各選出65席，兩市均無單一政黨過半。本文整理31個選區的議員當選名單、候選人得票數、得票率及政黨席次分布。",
-   "date": "2026-11-29T09:12:55.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "wngic3",
-   "title": "上海街超：让生活在大都市的人，都能找到自己的主队",
-   "url": "https://www.huxiu.com/article/4909302.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45082-prod-db-general-1-1795943256741.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>二十多年前，有个著名的网友“我为伊狂”写了篇著名的1.8万字长文《深圳，你被谁抛弃》，引发广泛讨论。在这篇文章结尾，他提到自己曾看过的一",
-   "date": "2026-11-29T09:09:09.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "w05p9u",
-   "title": "周末两条刷屏内容都关于Anthropic，人类工作终结：AI 股神的50条暴论，冯骥的全民分红",
-   "url": "https://www.huxiu.com/article/4909301.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45081-prod-db-general-1-1795943248705.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>2026年11月的最后一个星期，太平洋两岸各出了一份文本。11月24日，旧金山，一封167页的对冲基金投资人信流出，作者Leopold ",
-   "date": "2026-11-29T09:08:53.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "khzjz4",
-   "title": "Mark to Swap：金融老登们的2008肌肉记忆又发作了",
-   "url": "https://www.huxiu.com/article/4909297.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/11/29/170841864557.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure>01相信不少小伙伴都注意到这篇万字长文了：《Mark to Swap:How the Market is Mispricing the AI Boom》。金融著名行为艺术家Michael Bu",
-   "date": "2026-11-29T09:08:48.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "vcuw7l",
-   "title": "财富管理业务能改善银行负债吗？",
-   "url": "https://www.huxiu.com/article/4909300.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45080-prod-db-general-1-1795942993104.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>一、贷款派生的M2在退潮，“银行—财政”派生在涨潮近几年，随着全行业信贷增速下降，银行贷款派生M2占全部新增M2的比例持续下降。同时，银",
-   "date": "2026-11-29T09:04:50.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "63himc",
-   "title": "假装智能：我们是不是过度工程化了？",
-   "url": "https://www.woshipm.com/ai/6502311.html",
-   "summary": "合作方交来的诊断 Skill 只有一份 SKILL.md 加 65 个脚本，模型被压缩成 format() 里的一句车轱辘话。作者由此拆开「假装智能」的三种症状：脚本化偏执、白盒化强迫症、评测真空，并提出用评测体系和经验飞轮把话语权夺回来。 这两个月，我在一个智能诊断项目里陷入沉思。 总体合作模式是：我们搭 Agent 的底座，合作方提供 Skill。第一次交付，对方给了一份「诊断报告 Skill」。打开一看，1 个 SKILL.md+65 个脚本，几乎没给模型留发挥的余地。模型只被允许在数据后面追加一两句车轱辘话：不能解读数据，不能改归因，不能调优先级。发现数据矛盾，也只能改改措辞弱化下冲突",
-   "date": "2026-11-29T09:04:17.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "g4kafo",
-   "title": "2026九合一選舉｜全台22縣市長當選名單、候選人得票數、得票率及投票率一次看",
-   "url": "https://www.bnext.com.tw/article/93254/2026-taiwan-local-election-results",
-   "summary": "2026九合一選舉結果出爐，國民黨拿下11席縣市長、民進黨10席、無黨籍1席。本文整理全台22縣市長當選名單、各候選人得票數、得票率及投票率。",
-   "date": "2026-11-29T09:02:57.000Z",
-   "firstSeen": "2026-11-28T21:53:31.289Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "m3ndo6",
-   "title": "2026議員選舉結果｜台北市、新北市議員誰當選？各選區當選名單、得票數一次看",
-   "url": "https://www.bnext.com.tw/article/93255/2026-taipei-new-taipei-city-councilor-election-results",
-   "summary": "2026九合一選舉開票結果揭曉，台北市、新北市議員誰當選？本文整理雙北21個選舉區的議員當選名單、候選人得票數、得票率及各政黨當選席次，方便民眾查詢",
-   "date": "2026-11-29T09:01:10.000Z",
-   "firstSeen": "2026-11-28T21:53:31.289Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "5fqp7c",
-   "title": "當軍事科技重塑戰場，國軍人才制度如何跳脫傳統輪調與軍種本位思維？",
-   "url": "https://www.thenewslens.com/article/271345",
-   "summary": "為應對新興軍事科技，國防人才制度亟需轉型。應整合現役、退役與民間專業，建立跨軍種人才資料庫及專業職涯，輔以彈性聘用機制，將傳統人事管理提升為國防整體能力治理，以鞏固關鍵戰力。",
-   "date": "2026-11-29T09:00:00.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "q39bt9",
-   "title": "2026台南、高雄市議員當選名單｜各選區開票結果、得票數、政黨席次完整整理",
-   "url": "https://www.bnext.com.tw/article/93257/2026-tainan-kaohsiung-city-councilor-election-results",
-   "summary": "2026九合一選舉開票結果揭曉，台南、高雄共選出122席市議員。本文整理28個選區議員當選名單、得票數、得票率、政黨席次分布及議會過半門檻。",
-   "date": "2026-11-29T08:56:48.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "agm8ar",
-   "title": "《后会友期》带火纯稚，电竞圈争抢女粉",
-   "url": "https://www.huxiu.com/article/4908787.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/11/29/163631279552.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure>“有生之年，我都没想到还能在比赛现场看到现学规则的观众。”《后会友期》爆火后，一位看完PEL巅峰挑战赛的男观众向小娱感慨，自己以前去现场看比赛，观众里本来就没多少男性，现在感觉男生更是寥寥，放",
-   "date": "2026-11-29T08:45:55.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1uqf55b",
-   "title": "实体生意引爆客流及提升营业额的活动策划方案分享",
-   "url": "https://www.woshipm.com/share/6502313.html",
-   "summary": "消费满 199 返 500，拆成 10 张 50 元券分次使用，再叠加人人必中的抽奖——一家餐饮店用周年庆活动锁住后续十次到店。作者拆开这套玩法的账：前端只负责引客和回笼现金，利润要靠后端的升单、复购、充值和私域承接。 吃饭不花钱，消费还能抽奖，而且人人必中，这是一家餐饮店借着借着1周年店庆打出一句非常吸引人的活动主张。 通过这个活动的设计直接获取到了大量的顾客，并且收回了大量现金。 这个活动主张就是：消费满199元返500元，而且还能抽奖， 那这个活动是怎么赚钱以及锁客的呢。 首先消费199元，付了199元，这个很容易理解， 那返还的500块不是一次性给的，而是拆成 10 张 50 元券。 ",
-   "date": "2026-11-29T08:44:14.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "iryxy3",
-   "title": "Mike Love Remembered: John Stamos, Trump and More Pay Tribute to Late Beach Boys Co-Founder",
-   "url": "https://www.thewrap.com/creative-content/music/mike-love-dead-john-stamos-more-pay-tribute",
-   "summary": "\"We celebrate his remarkable contribution to American music,” the “Full House” alum writes The post Mike Love Remembered: John Stamos, Trump and More Pay Tribute to Late Beach Boys Co-Founder appeared first on TheWrap.",
-   "date": "2026-11-29T08:41:10.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "mxa1bq",
-   "title": "便利店之王的补课：从卖烟到卖饭",
-   "url": "https://www.huxiu.com/article/4909260.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/11/29/105308231376.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure>出品｜虎嗅商业消费组作者｜李佳琪编辑｜苗正卿题图｜美宜佳上海浦东康安路，一个办公园区临街的位置，新开了一家不太像便利店的便利店。门头是白的，中间写着“MINI-CO 小咖餐饮”，旁边挂着美宜佳",
-   "date": "2026-11-29T08:16:33.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "pbwmiu",
-   "title": "AI让回应越来越快，理解仍然需要时间",
-   "url": "https://www.woshipm.com/ai/6502250.html",
-   "summary": "当AI能迅速回应我们的情绪与疑问，我们是否正在失去理解他人的耐心？本文从腾讯研究院的两篇文章出发，探讨AI缩短思考距离的同时，如何影响我们对人的判断、对信任的建立，以及我们是否愿意把省下的时间留给真实的生活与对话。 两个人坐在一起说话。一个人讲到一半，停了下来，像是在找一个更准确的词。另一个人等了一会儿，听见他说：「我刚才说得不太对，其实我在意的是另一件事。」有时候，等来的也只是一句「这段我暂时还不想讲」。彼此点点头，换个话题，谈话也可以继续。 最近读到几篇关于 AI 的文章，我常想到这个场景。AI 能帮我把零散的感受理出头绪，也能让我更快做出原来只停在脑子里的东西。这些都是我愿意拥抱它的理由",
-   "date": "2026-11-29T08:05:41.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "5fqpxw",
-   "title": "八年四次核電公投創新高！743萬人同意「廢除非核家園」，台灣能源配比迎轉折",
-   "url": "https://www.thenewslens.com/article/271404",
-   "summary": "「廢除非核家園」公投獲逾743萬同意票通過，為政府調整能源政策提供民意基礎。惟政府重申「核安、核廢有解、社會共識」三原則，後續核電廠重啟與能源配比等具體政策，將成朝野攻防焦點與社會檢驗的考驗。",
-   "date": "2026-11-29T08:00:00.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "h9hinv",
-   "title": "BBA：慌啥子，慢慢来",
-   "url": "https://www.huxiu.com/article/4909292.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45075-prod-gptqnf-general-1-1795938052505.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>BBA在中国已经丢掉了不少销量，但这轮产品换代带来的变化还得经过市场检验。按各家披露的口径，今年前三季度，宝马品牌在中国的交付量",
-   "date": "2026-11-29T07:43:01.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "fyvwjd",
-   "title": "护理机器人首次独立把“老人”抱上轮椅，2030年还能换尿布，赛博养老有着落了？",
-   "url": "https://www.huxiu.com/article/4909290.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45071-prod-gptqnf-general-1-1795936678833.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>这可能是你未来的养老生活。一台机器人俯身弯腰，将双臂稳稳穿入背部，把它从护理床上缓缓抬起，旋转，落座于轮椅。整个过程没有任何人在",
-   "date": "2026-11-29T07:19:28.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1k8emmg",
-   "title": "腾讯3D平台来了，一个一站式3D内容创作Agent",
-   "url": "https://www.woshipm.com/ai/6502234.html",
-   "summary": "腾讯把混元3D做成一个一站式创作Agent，文生3D、图生3D、组件拆分、低模拓扑、UV展开、纹理生成和3D世界生成都在同一平台。作者用Hy3D 3.6实测鼠首与吞天蟒：几分钟出模型、面数精确可控、线框布线干净，每日五次额度是主要限制。 腾讯 Agent 工厂中。 有个进行 3D 内容创作的 Agent：腾讯混元3D。 这是一个一站式 3D 内容 AI 创作平台。 可一键实现 3D 创意落地。 3D 内容创作，基于腾讯混元3D 生成大模型生成。 具备文生3D，图生3D，组件拆分，低模拓扑，UV展开，纹理生成，3D 世界生成等各种3D 能力。 高模、低模生成，都支持。 恰好近日，混元最新的一代 ",
-   "date": "2026-11-29T07:13:50.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "foj1d",
-   "title": "我问了6个模型周一市场会如何走，体会到了曹公之愁",
-   "url": "https://www.huxiu.com/article/4909289.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45070-prod-db-general-1-1795936197146.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>周五A股大涨之后，大家最想知道的恐怕都是周一怎么走。我们会不会迎来第二个“9·24”？还是说这只是一轮超跌后的暴力反弹？眼下市场是在政策",
-   "date": "2026-11-29T07:11:26.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1ythry8",
-   "title": "6折具身老股，没人接",
-   "url": "https://www.huxiu.com/article/4909288.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45069-prod-db-general-1-1795935973186.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>具身智能经历了一场快速“滑铁卢”。本文字数3697手搓量丨98%AI含量丨2%“谈具身色变”正在成为近三个月市场对具身赛道的一种微妙情绪",
-   "date": "2026-11-29T07:08:01.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1y66yvz",
-   "title": "爆仓的“AI股神”写了一封167页的长信：信仰不变，向天再借一年",
-   "url": "https://www.huxiu.com/article/4909287.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/11/29/145926053619.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure>美国当地时间11月24日，被称为“AI股神”的前OpenAI研究员、投资机构Situational Awareness创始人利奥波德·阿申布伦纳，向投资者发出了一封长达167页的第三季度股东信",
-   "date": "2026-11-29T07:04:06.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "5fqp6g",
-   "title": "全球65%法語人口在非洲：從阿比讓街頭俚語，看一句話如何讓你變「自己人」",
-   "url": "https://www.thenewslens.com/article/271336",
-   "summary": "聽得懂每個字，卻接不上笑點。從阿比讓午餐桌上的街頭俚語Nouchi出發，看一句俚語為什麼比文法正確更能拉近距離。",
-   "date": "2026-11-29T07:00:00.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "1xiw5tq",
-   "title": "境外理财不香了，外贸商忙结汇",
-   "url": "https://www.huxiu.com/article/4909286.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202611/29/45067-prod-db-general-1-1795934980849.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>面对强势美元，人民币升值正让外贸企业重新算一笔账——将外币收入投入境外理财，还是及时结汇避免汇兑损失？11月24日，谢勇前往银行，递交了",
-   "date": "2026-11-29T06:51:19.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "vo87t1",
-   "title": "岗位融合、FDE 走红：我们的工作方式要变了吗？",
-   "url": "https://www.woshipm.com/zhichang/6502202.html",
-   "summary": "当AI让每个岗位都变快，为何团队效率却未必提升？从日本制造业30年前的Seru生产方式，到今日腾讯、携程的组织变革，本文揭示一个关键启发：提高效率不一定靠拆细工作，有时反而需要重新组合。围绕任务而非岗位组织团队，或许才是AI时代更高效的工作方式。 最近，科技公司的组织变革消息接连不断。 腾讯在内部交流中谈到面向 AI 时代的组织调整，希望一部分力量提升现有业务效率，另一部分探索 AI 原生业务。 携程则被曝正在推进“产研融合”，尝试打破产品、运营、研发、测试等岗位之间的界限，让不同职能的员工围绕项目协作。 11 月 12 日，百度世界大会上，李彦宏提出： “岗位是工业时代的单元，任务才是智能时",
-   "date": "2026-11-29T06:46:16.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "16g2nw1",
-   "title": "实测 GLM-5.4：Loop Transformer 新架构首秀，750B 跑出了 3T 的推背感？",
-   "url": "https://www.woshipm.com/evaluating/6502228.html",
-   "summary": "GLM-5.4悄悄上线Coding Plan，750B基座循环两遍，官方称对标2T到3T参数模型。实测从8500字会议纪要、财务勾稽到前端排障和3D交互：严谨度亮眼，数学公式写码却暴露反直觉陷阱，泛Coding仍有边界。 11 月 23 日，智谱的 Coding Plan 模型列表中上线了 glm-5.4。此次更新并未召开产品发布会，约六小时后，技术博客《GLM-5.4: Toward Generalized Coding with Our First Loop Transformer》才正式发布。 此次更新的核心信息集中在架构与场景两个维度。架构上，GLM-5.4 是智谱首个基于 Loop ",
-   "date": "2026-11-29T06:29:45.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "1063lop",
-   "title": "海外惊现匿名模型，限时免费， 圈里已经玩疯了",
-   "url": "https://www.woshipm.com/ai/6502226.html",
-   "summary": "X上的匿名模型HungerG，在Qoder和OpenCode上限时免费。作者三步实测：跑Blender生成GLB模型、TypeScript写物理仿真、Three.js接机位灯阵，又做起账本和网页改版。免费期里，能力边界比名字值得看。 我的 X 时间线上现在都是匿名模型 HungerG 的信息。 不是，又是哪家大厂要发新模型了？？ 看着一个个效果搞的真不错啊，我也心痒了，我看他们都说是在HungerG 在 Qoder 和 OpenCode 上可以先免费用一周。 在 Qoder 上，我想不会是阿里新模型吧？不是刚发 Qwen 4 不久么？应该不是 不过趁着还免费，我哐哐跑了两天，也测了一下模型的能",
-   "date": "2026-11-29T06:13:46.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "5fqpc1",
-   "title": "2026地方選舉版圖重組：民進黨重返兩位數、國民黨退守北部，六都選票如何消長？",
-   "url": "https://www.thenewslens.com/article/271399",
-   "summary": "2026年地方選舉，民進黨席次增至10席，國民黨降至11席。綠營版圖擴張至中台灣，藍營退守北部，六都呈藍綠各半均勢，地方政治版圖趨於平衡。",
-   "date": "2026-11-29T06:00:00.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "7w2933",
-   "title": "John Stamos Pays Tribute to Mike Love: “A Privilege to Have Loved Someone Enough to Hurt This Much”",
-   "url": "https://www.hollywoodreporter.com/music/music-news/john-stamos-mike-love-dead-tribute-1236764503",
-   "summary": "The Beach Boys co-founder died Saturday.",
-   "date": "2026-11-29T05:34:59.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "5fqoeu",
-   "title": "美國挑戰小費文化、最低工資上看25美元：不靠顧客補貼底薪，餐飲業撐得住嗎？",
-   "url": "https://www.thenewslens.com/article/271262",
-   "summary": "本文藉美國時薪25美元最低工資提案，反思台灣政策。建議應有合理過渡期、服務費透明化與企業轉型配套，以尋求勞工、企業和消費者間的永續平衡。",
-   "date": "2026-11-29T05:00:00.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "172fuyb",
-   "title": "ChiChess 实战 02｜别把 Axure 当用户乱点的锅！手搓中国象棋，我给原型上了一道并发锁",
-   "url": "https://www.woshipm.com/share/6502164.html",
-   "summary": "在 Axure 中手搓中国象棋原型，最难的竟不是棋子走法，而是用户狂点两下就卡死、乱码、残影满天飞。本文作者用五天硬刚底层时序，总结出一套不写代码的防污染手册：从锚点快照隔离到自旋轮询，从写者唯一到 Wait 粒度陷阱，全是受限沙盒里的血泪经验。 在做 ChiChess – 残局 2026 之前，我在 Axure 里手搓中国象棋已经有一段时间了。我以为最难的是把 32 颗棋子的走法算对——直到我撞上一个更朴素的问题：用户手指狂点两下，整个原型就卡死、乱码、幽灵残影满天飞。 如果你觉得这是因为 Axure 太弱，我一开始也这么想。后来我在这盘中国象棋里硬刚了整整五天的底层时序，才明白：不是工具太",
-   "date": "2026-11-29T04:32:58.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "wmsm6l",
-   "title": "小道消息！腾讯又偷偷做了个购物AI助手",
-   "url": "https://www.woshipm.com/ai/6502329.html",
-   "summary": "马化腾做了20多年电商梦，这次又把希望寄托在了AI身上，搞不好这次真就圆梦了。 据自媒体「读佳」报道，腾讯开发了一款名为「小探」的AI购物助手，支持商品搜索、比价选款、店铺查找、礼物挑选等功能，并打通了微信小店。 图片来自公众号《读佳》 比如，你想给女朋友买一份500元以内的生日礼物，或者给办公室采购一批性价比高的咖啡，直接告诉小探就行。AI会根据消费场景、预算、商品特性进行推荐，用户还可以继续追问，点击商品卡片就能进入微信小店购买。 图片来自公众号《读佳》 说起来，腾讯也是国内最早一批做电商的互联网公司。 2005年，腾讯推出拍拍网，与淘宝展开竞争，后来又陆续布局QQ网购、易迅。2014年，",
-   "date": "2026-11-29T04:28:45.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "vzht4c",
-   "title": "张一鸣的红果，把网易也逼急了！",
-   "url": "https://www.woshipm.com/ai/6502328.html",
-   "summary": "张一鸣太强了，做了一个红果短剧，把半个互联网行业的大佬都给逼出来了。 继腾讯、阿里、百度、京东之后，网易也再次下场做短剧了。近日，网易上线了一款独立App「网易天马」，主打短剧和AI互动剧。 网易天马官网介绍截图 就在11月19日，网易公布了2026年三季度财报，游戏及相关增值服务收入229亿元，同比下降1.7%。财报发布当天，网易美股大跌11.39%。 丁磊在财报电话会上也坦言，今年短剧出现了爆炸式发展，很多人每天花两个小时刷短剧，短期内确实会对游戏产生影响。 这个担忧并非没有道理。 QuestMobile数据显示，今年9月，红果短剧月活跃用户已经达到4.3亿，同比增长81.8%，超过豆包，",
-   "date": "2026-11-29T04:20:53.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "lfmhj2",
-   "title": "Mike Love, Beach Boys Co-Founder, Dies at 85",
-   "url": "https://www.hollywoodreporter.com/music/music-news/mike-love-dead-beach-boys-co-founder-85-1236764493",
-   "summary": "The singer, songwriter and Rock & Roll Hall of Famer died Saturday after looking rather frail onstage last month.",
-   "date": "2026-11-29T04:12:22.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "5fqpxv",
-   "title": "「台灣前進陣線」首戰失利：35人參選僅當選7席，第三勢力結盟2028未完待續？",
-   "url": "https://www.thenewslens.com/article/271403",
-   "summary": "由時代力量等四黨組成的「台灣前進陣線」，於2026九合一選舉中挫敗。35名候選人僅7人當選，且皆為時代力量籍。聯盟為此致歉，此次結果使第三勢力整合再遇挑戰，未來合作成未知數。",
-   "date": "2026-11-29T04:00:00.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "dgjgz7",
-   "title": "SHEIN开始像一家普通零售商了",
-   "url": "https://www.woshipm.com/share/6502182.html",
-   "summary": "SHEIN上市后首份财报与FTC和解同日而至，利润增长背后暗藏隐忧。当流量红利消退、合规成本上升，这家快时尚巨头还能否维持低价优势？本文从履约、服务与库存管理切入，剖析SHEIN从“神秘”走向“普通”零售商的转型阵痛。 SHEIN的公众能见度越来越高。 2026年11月24日，美国联邦贸易委员会（FTC）宣布，SHEIN同意支付1亿美元，主要用于消费者救济而非罚款，了结该机构围绕配送承诺、客服响应、商品评论和供应链宣传等问题提出的指控。 这项和解仍需法院批准，SHEIN不承认，也不否认指控。但FTC的公告已经把它的配送、客服、评论和溯源这些经营细节，集中摆到了公众面前。 11月25日，SHEI",
-   "date": "2026-11-29T03:42:10.000Z",
-   "firstSeen": "2026-11-29T13:47:55.713Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
   }
  ]
 };
