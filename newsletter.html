@@ -681,6 +681,32 @@ function mdLink(html, runStyle) {
 }
 
 
+// AI 會「順手修正」網址。例：Digiday 的 .../sports-illustrateds-owner...，
+// AI 剛翻譯完標題裡的 Sports Illustrated's，輪到重打網址時就自作主張寫成
+// .../sports-illustrated-s-owner...，連結直接 404。
+// （2026-12-01、12-02 兩期各中一次，都是標題有撇號的英文稿。目前資料庫
+//   1,669 篇裡有 221 篇標題含撇號，約 13%，等於每期都可能踩到。）
+//
+// 根因是提示詞要求 AI 把網址原樣重打一遍——只要經過 AI 的嘴就有被潤飾的風險，
+// 而網址錯一個字元就是死連結。所以回來之後跟原始資料核對一次。
+//
+// 比對時把大小寫和所有標點都去掉，只留字母數字：這樣多一個連字號、少一個斜線、
+// 大小寫不同，都還認得出是同一個網址。換回去的一定是 newsData 裡本來就有的網址，
+// 不可能換出新的錯誤。
+// 對不上的（AI 連字母都改了，罕見）不動它，只在 Console 留一筆，人工確認。
+function fixUrls(raw) {
+  const real = selectedIds.map(id => newsData.find(n => n.id === id))
+    .filter(Boolean).map(n => n.url);
+  const norm = u => u.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const map = new Map(real.map(u => [norm(u), u]));
+  return raw.replace(/\]\((https?:\/\/[^\s)]+)\)/gi, (m, u) => {
+    const hit = map.get(norm(u));
+    if (hit) return `](${hit})`;
+    console.warn('[網址對不上原始資料，請人工確認]', u);
+    return m;
+  });
+}
+
 function parseAiResultToHtml(raw) {
   const lines = escapeHtml(raw).split('\n');
 
@@ -859,7 +885,7 @@ generateBtn.addEventListener('click', async () => {
     if (provider === 'anthropic') raw = await callAnthropic(key, model, buildPrompt());
     else if (provider === 'google') raw = await callGoogle(key, model, buildPrompt());
     else raw = await callOpenAI(key, model, buildPrompt());
-    previewBox.innerHTML = parseAiResultToHtml(raw);
+    previewBox.innerHTML = parseAiResultToHtml(fixUrls(raw));
   } catch (err) {
     errorMsg.textContent = '生成失敗：' + err.message;
     errorMsg.classList.remove('hidden');
