@@ -66,12 +66,18 @@ function pickLink(block) {
   return '';
 }
 
-// 去掉追蹤參數，讓同一篇文章在不同來源/不同天都能被判定成同一筆
+// 去掉追蹤參數，讓同一篇文章在不同來源/不同天都能被判定成同一筆。
+//
+// access_token 是 Stratechery 的 Passport 每次請求即時簽發的訂閱憑證，每抓一次就
+// 換一組。不洗掉的話，同一篇文章每跑一次就會被當成新文章收進來一次
+// （2026-12-04 的 Agent Questions 被重複收了 7 次才發現）。
+// 洗掉之後連結會變成乾淨的 ?p=21527，沒訂閱的人會看到付費牆，但那串 token
+// 本來就只有 30 天效期，留著反而會讓一個月前的電子報連結全部失效。
 function normalizeUrl(url) {
   try {
     const u = new URL(url);
     for (const k of [...u.searchParams.keys()]) {
-      if (/^(utm_|fbclid|gclid|mc_cid|mc_eid|ref|source)/i.test(k)) u.searchParams.delete(k);
+      if (/^(utm_|fbclid|gclid|mc_cid|mc_eid|ref|source|access_token)/i.test(k)) u.searchParams.delete(k);
     }
     u.hash = '';
     return u.toString().replace(/\/$/, '');
