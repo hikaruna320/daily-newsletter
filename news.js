@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-08T05:26:28.391Z",
+ "generatedAt": "2026-12-08T09:17:43.678Z",
  "keepDays": 7,
  "sources": [
   {
@@ -54,7 +54,7 @@ window.NEWS_DATA = {
    "feed": "https://rss.bnextmedia.com.tw/feed/bnext",
    "ok": true,
    "error": null,
-   "count": 7
+   "count": 12
   },
   {
    "name": "虎嗅网",
@@ -138,6 +138,15 @@ window.NEWS_DATA = {
    "count": 10
   },
   {
+   "name": "The Media Copilot 電子報",
+   "tier": "A",
+   "lang": "en",
+   "feed": "https://mediacopilot.substack.com/feed",
+   "ok": false,
+   "error": "HTTP 403",
+   "count": 0
+  },
+  {
    "name": "TechOrange",
    "tier": "B",
    "lang": "zh-TW",
@@ -162,7 +171,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 33
+   "count": 36
   },
   {
    "name": "woshipm",
@@ -261,7 +270,7 @@ window.NEWS_DATA = {
    "feed": "https://www.managertoday.com.tw/rss",
    "ok": true,
    "error": null,
-   "count": 9
+   "count": 10
   },
   {
    "name": "品玩",
@@ -270,7 +279,7 @@ window.NEWS_DATA = {
    "feed": "https://decemberpei.cyou/rssbox/pingwest.xml",
    "ok": true,
    "error": null,
-   "count": 25
+   "count": 26
   },
   {
    "name": "TNW",
@@ -298,6 +307,15 @@ window.NEWS_DATA = {
    "ok": false,
    "error": "HTTP 403",
    "count": 0
+  },
+  {
+   "name": "Talking Biz News",
+   "tier": "C",
+   "lang": "en",
+   "feed": "https://talkingbiznews.com/feed/",
+   "ok": true,
+   "error": null,
+   "count": 10
   },
   {
    "name": "Search Engine Roundtable",
@@ -371,11 +389,6 @@ window.NEWS_DATA = {
    "note": "feed 存在但被 Cloudflare 擋"
   },
   {
-   "name": "The Media Copilot 電子報",
-   "tier": "A",
-   "note": "Substack 上的長篇專文，一週約 1~2 篇。總是抓取失敗，先關閉"
-  },
-  {
    "name": "天下雜誌",
    "tier": "B",
    "note": "找不到 RSS"
@@ -402,11 +415,6 @@ window.NEWS_DATA = {
   },
   {
    "name": "The Drum",
-   "tier": "C",
-   "note": "找不到 RSS"
-  },
-  {
-   "name": "Talking Biz News",
    "tier": "C",
    "note": "找不到 RSS"
   },
@@ -579,7 +587,7 @@ window.NEWS_DATA = {
    "site": "https://www.mediacopilot.ai",
    "feed": "https://www.mediacopilot.ai/feed",
    "enabled": true,
-   "note": "官網的每日短新聞，跟下面 Substack 的長篇專文幾乎不重疊，兩個都訂才完整"
+   "note": "官網的每日短新聞，跟下面 Substack 的長篇專文幾乎不重疊"
   },
   {
    "tier": "A",
@@ -587,8 +595,8 @@ window.NEWS_DATA = {
    "lang": "en",
    "site": "https://mediacopilot.substack.com",
    "feed": "https://mediacopilot.substack.com/feed",
-   "enabled": false,
-   "note": "Substack 上的長篇專文，一週約 1~2 篇。總是抓取失敗，先關閉"
+   "enabled": true,
+   "note": "Substack 上的長篇專文，一週約 1~2 篇"
   },
   {
    "tier": "B",
@@ -619,7 +627,7 @@ window.NEWS_DATA = {
    "excludeCategory": "台股|外匯|歐亞股|港股|陸股|期貨|基金|虛擬貨幣",
    "match": "媒體|廣告|串流|訂閱|社群|出版|影音|版權|著作權|記者|編輯|報導|AI|人工智慧|晶片|半導體|OpenAI|輝達|Google|Meta|蘋果|微軟|亞馬遜|Netflix|TikTok|資料中心|雲端",
    "exclude": "盤前|盤中|盤後|速報|個股|漲停|開盤|買超|賣超|收盤",
-   "note": "頭條全類別一天上百篇，約八成是台股盤面快訊。excludeCategory 刻意不排除「美股」——鉅亨網把國際科技產業新聞歸在「美股雷達」版，排掉等於把 AI 產業分析一起砍掉（2026-11-23 實測：99 篇裡唯一有價值的 3 篇全在美股雷達）。match 同時含媒體產業詞和 AI 科技詞，兩組缺一不可"
+   "note": "頭條全類別一天上百篇，有經過篩選，match 同時含媒體產業詞和 AI 科技詞，兩組缺一不可"
   },
   {
    "tier": "B",
@@ -647,7 +655,7 @@ window.NEWS_DATA = {
    "feed": "https://www.ifanr.com/feed",
    "enabled": true,
    "exclude": "早报",
-   "note": "擋掉每日彙整的「早报」，只留單篇報導"
+   "note": "擋掉「早报」，只留單篇報導"
   },
   {
    "tier": "B",
@@ -764,7 +772,7 @@ window.NEWS_DATA = {
    "site": "https://www.managertoday.com.tw",
    "feed": "https://www.managertoday.com.tw/rss",
    "enabled": true,
-   "note": "有時候會抓取失敗，先觀察看看"
+   "note": "有時候會抓取失敗"
   },
   {
    "tier": "C",
@@ -773,7 +781,7 @@ window.NEWS_DATA = {
    "site": "https://www.pingwest.com",
    "feed": "https://decemberpei.cyou/rssbox/pingwest.xml",
    "enabled": true,
-   "note": "沒有官方，找第三方自建 RSS，先試試看"
+   "note": "沒有官方，第三方自建 RSS"
   },
   {
    "tier": "C",
@@ -816,9 +824,9 @@ window.NEWS_DATA = {
    "name": "Talking Biz News",
    "lang": "en",
    "site": "https://talkingbiznews.com",
-   "feed": "",
-   "enabled": false,
-   "note": "找不到 RSS"
+   "feed": "https://talkingbiznews.com/feed/",
+   "enabled": true,
+   "note": ""
   },
   {
    "tier": "C",
@@ -885,6 +893,882 @@ window.NEWS_DATA = {
   }
  ],
  "items": [
+  {
+   "id": "192gyg8",
+   "title": "DoorDash 与 Instinct 合作 推出 AI 智能体代下单服务",
+   "url": "https://www.pingwest.com/w/320355",
+   "summary": "据 TechCrunch 报道，外卖平台 DoorDash 与 AI 智能体初创公司 Instinct 达成合作，为配送服务引入新的自动化层级。",
+   "date": null,
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "品玩",
+   "tier": "C",
+   "lang": "zh-CN",
+   "site": "https://www.pingwest.com"
+  },
+  {
+   "id": "192gyg5",
+   "title": "WPS Comate“数智星火计划”走进甘肃庆阳",
+   "url": "https://www.pingwest.com/w/320352",
+   "summary": "",
+   "date": null,
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "品玩",
+   "tier": "C",
+   "lang": "zh-CN",
+   "site": "https://www.pingwest.com"
+  },
+  {
+   "id": "192gyff",
+   "title": "虎鲸文娱鲸锐AI平台联合首发阿里新一代视频生成模型HappyWan",
+   "url": "https://www.pingwest.com/w/320349",
+   "summary": "",
+   "date": null,
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "品玩",
+   "tier": "C",
+   "lang": "zh-CN",
+   "site": "https://www.pingwest.com"
+  },
+  {
+   "id": "5fqqyn",
+   "title": "從中彩票到老幣移動的密碼學透視：八字元記憶極限如何暴露數位風險？",
+   "url": "https://www.thenewslens.com/article/271577",
+   "summary": "樂透有人中獎、錢包有人被破解，背後是同一條規律：現實的機率分布並不均勻。作者從人腦八個字元的口令習慣出發，拆解弱口令、老幣移動與量子風險。",
+   "date": "2026-12-08T09:00:00.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "3i2ub5",
+   "title": "AI 代理需要一副眼鏡？高通看好智慧眼鏡成下一個爆款！提供一站式晶片與白牌方案，助眼鏡品牌快速入局",
+   "url": "https://techorange.com/2026/12/08/qualcomm-smart-glasses-chip-strategy",
+   "summary": "高通技術公司（Qualcomm Technologies）XR、穿戴裝置與個人 AI 事業資深副總裁暨總經理 Ziad Asghar 日前在科技媒體《The Next Web》Podcast 專訪中指出，智慧眼鏡將是繼智慧型手機之後的下一個爆款產品，目前這個品類每年成長將近 3 倍；他也提到，在美國已可用視力保險購買。 高通執行長 Cristiano Amon 2026 年 6 月接受《CNBC》專訪時也提出類似看法；《TechCrunch》則形容，高通正把自己定位成「智慧型手機之後的任何裝置」的基礎晶片層。高通目前正與合作夥伴共同開發超過 40 款 AI 穿戴裝置，產品形態涵蓋智慧眼鏡、別針",
+   "date": "2026-12-08T08:39:07.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
+  },
+  {
+   "id": "1op74tl",
+   "title": "2027報稅免稅額、扣除額一次看：基本生活費調高至22萬元，年薪多少免繳稅？",
+   "url": "https://www.managertoday.com.tw/articles/view/73506",
+   "summary": "財政部公告 115 年度每人基本生活費調高至 22 萬元，加上免稅額、扣除額、級距上調與未成年子女免稅額加成 5 成，明年 5 月報稅一次上路。整理新舊金額、免繳稅門檻試算，以及遺產稅、贈與稅免稅額調整重點。",
+   "date": "2026-12-08T08:28:00.000Z",
+   "firstSeen": "2026-12-08T05:26:28.391Z",
+   "source": "經理人",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.managertoday.com.tw"
+  },
+  {
+   "id": "pmrzud",
+   "title": "李开复：美国AI像iPhone，中国AI像安卓终端",
+   "url": "https://www.huxiu.com/article/4911833.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46382-prod-gptqnf-general-1-1796718328830.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>“美国人工智能（AI）或许会像iPhone一样，以高利润率创造巨额利润；而中国AI则会像安卓终端一样，凭借庞大的市场实现普及。”",
+   "date": "2026-12-08T08:27:33.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1ltvm2h",
+   "title": "中宠股份收监管警示函：7.55亿募资四年累计投入42%",
+   "url": "https://www.huxiu.com/article/4911819.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46376-prod-gptqnf-general-1-1796716570049.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>2026年12月4日，烟台中宠食品股份有限公司收到山东证监局出具的警示函。监管查明公司存在两项违规，一是部分关联交易未按规定履行",
+   "date": "2026-12-08T08:20:38.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "tnrrpu",
+   "title": "Italy’s economy minister compares big tech debt to the 2008 crisis",
+   "url": "https://thenextweb.com/news/giorgetti-tech-debt-2008-crisis",
+   "summary": "Italy’s economy minister has compared the debt that big tech companies are raising to fund AI with the waves of crisis that have previously spread from the United States. Reuters, which reported the remarks, read them as a reference to the subprime meltdown that set off the 2008 financial crisis. Gi",
+   "date": "2026-12-08T08:19:55.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "TNW",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://thenextweb.com"
+  },
+  {
+   "id": "6v2l14",
+   "title": "再见，加速派：我已经看不清2029年以后的样子",
+   "url": "https://www.huxiu.com/article/4911827.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46379-prod-gptqnf-general-1-1796717643970.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>看不清的202912月7日，a16z的录音棚里，坐在对面的客人叫萨姆·奥特曼。这位把“加速”两个字刻进信仰的OpenAI掌门人，",
+   "date": "2026-12-08T08:16:23.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "49vcs4",
+   "title": "今年AI行业投资的钱都去哪儿了",
+   "url": "https://www.huxiu.com/article/4911823.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/4662-prod-gptqnf-general-1-1796716842557.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>昨天群里大家聊到说，今年 AI 赛道体感上挺冷清的，国内好像没啥大融资。其实今年冒出来三个新晋独角兽，都偏 neolab 路线，钱",
+   "date": "2026-12-08T08:13:59.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1f6afgz",
+   "title": "车企收钱、用户背锅：智驾，德不配位的尴尬",
+   "url": "https://www.huxiu.com/article/4911741.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/08/144227855281.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure>2026年的最后一个月，#多家车企智驾要收费了#冲上热搜。乍看之下，买断的、订阅的与继续免费的，已然形成一次明显的商业模式分流。但是，仔细看背后的利益纠纷点，这件事就拧巴了：软件订阅的利润记在",
+   "date": "2026-12-08T08:13:06.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "5kgywm",
+   "title": "唯一入选《自然》2026年度科学人物的中国人，黄燕萍到底发现了个啥？",
+   "url": "https://www.huxiu.com/article/4911825.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46378-prod-db-general-1-1796717254855.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>今天，《自然》杂志公布年度十大科学人物，十位中有一位中国科学家：中国科学院高能物理研究所研究员黄燕萍，报道给她的称呼是“胶球猎人”。黄燕",
+   "date": "2026-12-08T08:09:12.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "4x65ud",
+   "title": "市场将迎“超级星期三”",
+   "url": "https://www.huxiu.com/article/4911824.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46377-prod-db-general-1-1796717254270.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>对于过去两个交易日市值剧烈蒸发、股价累计重挫逾13%的英伟达而言，眼下正陷入一场前所未有的“生死时速”。据知名海外科技媒体Semafor",
+   "date": "2026-12-08T08:09:05.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "15rt68f",
+   "title": "我才不是大肥鱼——一个B站直播弹幕助手的诞生",
+   "url": "https://www.woshipm.com/ai/6507119.html",
+   "summary": "当AI从提示词工程进化到Agent，产品经理的核心价值不再是调模型，而是定义边界。作者用53轮迭代、10.6万字日志，亲手打造了一个B站弹幕助手，通过“三道闸”设计让AI学会“该闭嘴时闭嘴”。本文不仅复盘了从技术验证到体验打磨的全过程，更分享了AI应用层PM如何用分层策略将不确定性包装成可控，以及如何验收AI的产出。 AI 在我脑海里，一直都是复联里面 JARVIS 的那种形象，只要 Tony 说一句话，JARVIS 就开始响应，摆弄机械臂，协调各种设备，完成工作。 23 年开始，AI 进入对话提示词工程，编辑、运营可以用它们来生成质量不错的文案，网文写手可以用它来快速完成文章写作，甚至拼多多",
+   "date": "2026-12-08T08:04:09.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "1op74x7",
+   "title": "誰說年輕人不看書？連虧 15 年的誠品，誠品 29 歲以下購書暴增 24%、賣破千萬冊創紀錄",
+   "url": "https://www.managertoday.com.tw/articles/view/73544",
+   "summary": "誠品創下成立37年來的新紀錄，銷量首度突破1000萬冊。面對出版不景氣，誠品如何逆勢增加銷量？",
+   "date": "2026-12-08T08:03:23.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "經理人",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.managertoday.com.tw"
+  },
+  {
+   "id": "1mh07ze",
+   "title": "Megaport pauses trading as a security incident hits its cloud unit",
+   "url": "https://thenextweb.com/news/megaport-trading-halt-latitude-security-incident",
+   "summary": "Megaport asked the Australian stock exchange to pause trading in its shares on Tuesday, after a security incident hit Latitude.sh, the cloud platform it bought last year to anchor its AI cloud push. The Brisbane company, founded in 2013 by Bevan Slattery, filed the request at 1:26pm local time, pend",
+   "date": "2026-12-08T08:03:03.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "TNW",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://thenextweb.com"
+  },
+  {
+   "id": "sxs8tx",
+   "title": "QT Sense and DeepCyte to test AI toxicity predictions in live cells",
+   "url": "https://thenextweb.com/news/qt-sense-deepcyte-ai-toxicity-predictions-live-cells",
+   "summary": "QT Sense and DeepCyte will combine live readings from inside human cells with AI to check whether drug safety predictions hold up. The Dutch quantum sensing startup and the US AI toxicology company announced the research collaboration on Tuesday. They want the paired readings to become a benchmark f",
+   "date": "2026-12-08T08:00:20.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "TNW",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://thenextweb.com"
+  },
+  {
+   "id": "1zzggh",
+   "title": "換AI工具不必從頭教起！輝達、OpenAI、微軟與Notion聯手推「可互通情境」標準",
+   "url": "https://www.bnext.com.tw/article/93400/nvidia-openai-microsoft-notion-interoperable-context",
+   "summary": "輝達、OpenAI、微軟與Notion發公開信，承諾擴大支援「可互通情境」標準，讓指令、技能與知識庫能跨AI代理共用，降低換工具重教成本。",
+   "date": "2026-12-08T07:59:32.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "1k2svdf",
+   "title": "字节、阿里前员工做了个 AI 陪伴 App，不到50万日活，月收入却超千万美元",
+   "url": "https://www.woshipm.com/chuangye/6507050.html",
+   "summary": "日活用户还不到 50 万，月度经常性收入已经做到 1700 万美元，而且已经实现盈利。字节、阿里前员工做的 Tipsy Chat，把 AI 陪伴做成可以自选模型、按记忆容量计费的故事平台。 今天分享的是一款 AI 陪伴类产品，这个赛道大家并不陌生。市场对 AI 陪伴应用的评价褒贬不一，但依旧不断有新的产品跑出来，今天分享的是：Tipsy Chat，https://tipsy.chat/ 今年10月，曾经在 AI 陪伴这个赛道最受关注的创业公司/鼻祖 Character.AI，在拥有约 1,200万月活用户的情况下，申请了破产保护。 而与此同时，一家由字节、阿里前员工创办的中国 AI 公司，却在",
+   "date": "2026-12-08T07:55:51.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "1n4mzp0",
+   "title": "三星、LG、SK 績效教練的 PXR 工作法：3 步驟讓成果穩定不出錯",
+   "url": "https://www.managertoday.com.tw/books/view/73546",
+   "summary": "知道很多，不代表能把事情做好。韓國績效管理專家柳朗道提出 PXR 創造成果流程：預覽、因果執行、審視，把做事方法變成可反覆使用的工作系統，讓表現不再忽好忽壞，累積能帶著走的職涯競爭力。",
+   "date": "2026-12-08T07:55:49.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "經理人",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.managertoday.com.tw"
+  },
+  {
+   "id": "1mdsbzp",
+   "title": "馬斯克合併夢碎！特斯拉與SpaceX終止談判，為何股價先漲反成致命傷？",
+   "url": "https://www.bnext.com.tw/article/93399/tesla-spacex-merger-talks-end-valuation",
+   "summary": "特斯拉與SpaceX於12月7日正式終止合併談判，主因雙方估值與溢價條件談不攏，加上中德監管與美國國會變數。消息一出，特斯拉股價單日重挫逾10%。",
+   "date": "2026-12-08T07:51:23.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "1op74xa",
+   "title": "花 2 年打通 10 大系統！研華用雙 AI 代理助攻業務陌生開發，救回 46% 潛在商機",
+   "url": "https://www.managertoday.com.tw/articles/view/73547",
+   "summary": "陌生需求總被擱置？研華用AI讀懂對話、辨識商機，再依規則交給業務跟進，從未處理紀錄中找出近半值得追的需求，讓業務省下時間，把握更多成交機會。",
+   "date": "2026-12-08T07:46:57.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "經理人",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.managertoday.com.tw"
+  },
+  {
+   "id": "1x841yj",
+   "title": "The New York Times sues Musk’s SpaceXSI over Grok’s AI training",
+   "url": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training",
+   "summary": "The New York Times has sued Elon Musk’s SpaceX (SpaceX Super Intelligence LLC), accusing the company of training its Grok chatbot on millions of Times articles it had no permission to use. The paper filed the complaint in federal court in San Francisco on Monday. The complaint brings two claims, cop",
+   "date": "2026-12-08T07:45:57.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "TNW",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://thenextweb.com"
+  },
+  {
+   "id": "1n8wyx6",
+   "title": "豆包，又找到了一条赚钱路子？",
+   "url": "https://www.woshipm.com/ai/6507123.html",
+   "summary": "豆包的业务范围越来越广了。 前段时间，豆包打通了电商购物、本地生活团购，现在连演唱会门票都能买了。 有媒体报道，豆包App近期打通了演出票务服务，用户在对话窗口询问演唱会相关信息，就可以查询场次、选择票价档位、下单支付，无需跳转其他App。 但媒体报道也未必靠谱，很多都是道听途说瞎报道，那怪哥高低不得验证下？于是就拿周杰伦演唱会试试看。 结果发现，周杰伦的演唱会无法在豆包购买。。。 但怪哥还是不死心，于是又拿二哥王力宏演唱会为例进行了实测，发现可以购买，但也需要抢票，底层则由抖音生活服务的票务体系提供支持。 也就是说，只有在抖音平台上架的票务服务商的演唱会才能购买，那其实就很受限了，毕竟很多演",
+   "date": "2026-12-08T07:44:16.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "w1mp82",
+   "title": "别再对AI下死命令了，试试”松弛式协作”",
+   "url": "https://www.woshipm.com/ai/6507077.html",
+   "summary": "大多数人把AI当工具，习惯下死命令，却陷入自我重复的困局。本文提出“松弛式协作”：思维上敢过招，情绪上敢示弱。通过“西瓜王国”项目实践，揭示如何在与AI的碰撞中拓展认知边界，并将这种弹性带入团队协作，打破工具与陪伴的割裂。 你有没有发现，现在大多数人跟AI协作的方式，特别像在训下属？ “给我生成三个方案””用STAR法则重写”——全是命令式。 但”下死命令”只是表象。背后其实藏着认知闭环、情绪紧绷，甚至团队协作的隐形卡点。 在这篇文章里，我想聊聊什么是真正的”松弛式协作”：它不只是换种方式和AI对话，更是一种认知弹性的训练，能让你在创意探索、团队评审中都更从容。 但下死命令这种方式，为什么不够",
+   "date": "2026-12-08T07:43:17.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "1ildkr8",
+   "title": "“中国羽绒服之王”，盯上了夏天的生意",
+   "url": "https://www.huxiu.com/article/4911814.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46375-prod-gptqnf-general-1-1796715619787.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>波司登也想学安踏。11月30日，上海市市场监管局经营者集中公示栏披露，波司登创始人高德康及其关联实体，拟收购运动品牌乐卡克（Le",
+   "date": "2026-12-08T07:42:10.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "yj2jth",
+   "title": "汽车人作死清单",
+   "url": "https://www.huxiu.com/article/4911806.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/4654-prod-gptqnf-general-1-1796715156779.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>12月了，2026快结束了。当汽车行业的空气里全年弥漫着一股焦灼气息时，大家终于不得不承认：靠着粗放式扩张和盲目砸钱躺着数钱的黄金",
+   "date": "2026-12-08T07:38:42.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "10gyz08",
+   "title": "Personal Agent：哪些需求跑通了，哪些问题还没解决？| AI 100 闭门会",
+   "url": "https://www.huxiu.com/article/4911809.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-article-cover/202612/08/-1-prod-57815-gptqnv2-1.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>11月24日，豆包旗下的个人AI助理“小豆”开启公测。用户授权后，它可以连上飞书和日历，跟进待办、主动提醒。12月2日，ChatGPT也开始向英国和欧盟的付费用户开",
+   "date": "2026-12-08T07:38:12.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1mf11vx",
+   "title": "Claude封锁国产算力，中国开源AI却已反向拿下美国市场",
+   "url": "https://www.woshipm.com/ai/6507054.html",
+   "summary": "Claude 对中国自研芯片与 MindSpore 相关请求的拒答率约 80%，而美国企业开源模型预算有 89% 流向中国模型。成本、部署方式和数据控制，正在改写模型采购。 一边是美国闭源模型对中国硬件开发请求的定向拒答，另一边却是美国企业正在把更多预算投向中国开源模型。看起来矛盾的两件事，背后其实指向同一个现实：模型能不能进入真实生产环境，最终要看成本、部署方式、数据控制和工程可用性。 一组公开测试显示，Claude 面对普通软件编程任务的拒答率约为 7%，但当任务涉及中国自主研发的 AI 加速芯片和 MindSpore 深度学习框架时，直接拒答比例升到 80%。与此同时，美国企业的开源模型",
+   "date": "2026-12-08T07:38:02.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "1v8qydv",
+   "title": "Sam Altman对话a16z：我们正站在奇点前夜，AI该以什么速度自我进化？",
+   "url": "https://www.woshipm.com/ai/6506961.html",
+   "summary": "12 月初 OpenAI 联合七家公司呼吁加快迁移到抗量子计算的加密标准，理由之一是模型的数学能力进步比预想快，可能先找到现有密码体系的漏洞。Altman 在 a16z 的对话里说，社会可能会、也确实会想限制模型比人强多少。 “未来已经来了，只是分布得还不太均匀。”——威廉·吉布森，《神经漫游者》 手机银行转账、登录公司的后台，背后都有一套平时看不见的加密系统。给这套系统换代，不像手机上更新一个 App。银行换了，和它交换数据的机构也得跟上；新旧系统还得并行一段时间，不能为了换系统让转账停下来。 这是一件原本就要做、现在得提早动手的事。12 月初，OpenAI 与多家公司呼吁加快迁移到能抵御量",
+   "date": "2026-12-08T07:36:45.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "1harymq",
+   "title": "为什么国货难处品牌——品牌不是被竞争杀死的：国货的两个自毁动作",
+   "url": "https://www.huxiu.com/article/4911812.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46374-prod-db-general-1-1796715274515.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>今天我在广州出去逛了你个商场，货架上的国货密度不低，但能让人不假思索掏钱的品牌不多。这个落差不是货架落差，是心智落差。先把账本摊开。据壹",
+   "date": "2026-12-08T07:36:38.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1sluway",
+   "title": "大周期向上，小周期出清：具身智能进入“分化元年”",
+   "url": "https://www.woshipm.com/embodied/6506969.html",
+   "summary": "具身智能行业正经历冰火两重天：一边是融资收紧、多家明星公司破产解散，一边是智元创新等头部玩家狂揽数十亿融资。本文深度剖析行业从「投资驱动」转向「订单驱动」的新叙事逻辑，揭示资本退潮后谁在裸泳，以及头部企业如何抢占工业制造、高危作业等刚需场景。 最近一段时间，具身智能行业，反差感越来越强，颇有点冰火两重天的意思。 一边是行业融资变难了。 据不完全统计，从2025年到现在，行业多家公司走向破产、解散或停止运营。名单里不全是无名之辈：比如，累计融资超50亿元的达闼机器人，再比如成立不到一年估值5亿美元的盈合机器人。 变化的背后，投资人的态度也明显更谨慎，具身智能讲故事抢融资的阶段，似乎要结束了。 可",
+   "date": "2026-12-08T07:32:52.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "3fqs9",
+   "title": "WorkBuddy被反超？AI办公Agent的真相在这里",
+   "url": "https://www.woshipm.com/ai/6506967.html",
+   "summary": "QuestMobile 的报告说千问办公 10 月月活 4600 万，反超 WorkBuddy 的 3600 万，但多端未去重、口径没拉齐，和两家官方披露的日活对不上。拨开数据看，多模型接入、模型限免、送积分这三件事，三家 AI 办公 Agent 已经拉齐了。 最近的AI 办公 Agent 的市场数据很有意思。 12 月 1 日，QuestMobile 《2026中国办公AI Agent行业研究报告》中给出的数据显示。 在2026年10月，办公Agent多端协同合计月活跃用户规模统计中。 阿里的千问办公月活超4600 万，突然干到了第一。 比第二的腾讯WorkBuddy的 3600万，高出 1",
+   "date": "2026-12-08T07:32:35.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "5fqrmb",
+   "title": "美股23小時交易上路：台積電盤中多了美國報價，台股是否跟進延長？",
+   "url": "https://www.thenewslens.com/article/271601",
+   "summary": "12月7日，美股夜盤與台股零股新制同日上路，台股當天重挫2,077點。美股夜盤和台股盤中重疊3個半小時，台股要不要延長交易，金管會12月仍說持續評估中。",
+   "date": "2026-12-08T07:31:00.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "1xty6mv",
+   "title": "短剧的尽头是包饺子？广电总局连发两份声明，把短剧分成4档！",
+   "url": "https://www.woshipm.com/ai/6506965.html",
+   "summary": "11 月广电总局连发两份管理提示，把微短剧分成 A、B、C、D 四档，只有 A、B 能进推荐池，C 档不进池、只留自然传播。配套的 11 条负面清单直接卡算法，同质化量产、情绪钩子、纯充值冲榜都被点名。 不知道你想过没有：一部剧，审也过了，播也能播，就是永远上不了首页，没人推，没人看。 以前这叫玄学，现在有官方说法了。11 月，广电总局网络视听司连发两份《管理提示》，把微短剧分成 A、B、C、D 四档，只有 A、B 两档能进推荐池。 两份提示的原文我逐条啃完了，做成自查清单放在后面，建议先收藏。 01 短剧分4档，只有两档有流量 11 月 4 号，广电总局网络视听司发布《管理提示（加强微短剧算",
+   "date": "2026-12-08T07:30:55.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "1e0m7fm",
+   "title": "2026营销Agent盘点：前两层杀成红海，第三层几乎空仓，这家公司靠出单分账四个月ARR破千万",
+   "url": "https://www.woshipm.com/chuangye/6506957.html",
+   "summary": "AI 营销今年赚到钱的公司分三层，前两层卖工具、卖效率已经杀成红海，第三层按成交结果分账的座位几乎还空着。中国团队 K2 Lab 的 Moras 不收订阅费也不收算力费，帮达人见到真订单才分账，公测四个多月 ARR 做到 1000 万美元。 2026 年都快过完了，真要盘点哪些 AI 应用从客户口袋里掏到了大钱，除了写代码，跑得最快的大概就是营销。原因很直白，营销本来就是互联网生意里离预算最近、试错周期最短的地方，一条广告管不管用，今天放出去明天就能看到数据。 但把今年市面上最热闹的 AI 营销产品摊开来看，它们其实只分三层，而且彼此的账单完全不一样。第一层是内容生成层，卖的是工具，按订阅和 ",
+   "date": "2026-12-08T07:28:05.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "2k6ug0",
+   "title": "UK social media ban for under-16s will start in 2027",
+   "url": "https://thenextweb.com/news/uk-under-16-social-media-ban-2027",
+   "summary": "Children under 16 in the UK will no longer be able to hold social media accounts from 26 May 2027, under plans the government confirmed on Monday. The date puts a firm deadline on a ban ministers first announced in June. Until now, the government had pinned the start only to spring 2027, and it [&he",
+   "date": "2026-12-08T07:26:42.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "TNW",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://thenextweb.com"
+  },
+  {
+   "id": "1vori3l",
+   "title": "2027年提升EDM邮件打开率的11个技巧",
+   "url": "https://www.woshipm.com/share/6506939.html",
+   "summary": "每花 1 美元在邮件营销上，35% 的公司能拿回 10 到 36 美元，但创意再好，邮件没被打开就等于零。全球平均打开率 39.64%，真正该拿来对比的，是自己过去三到六个月的数据。 每花 1 美元在邮件营销上，35% 的公司能拿回 10 到 36 美元，EDM邮件表现常常好过付费社交。但创意再好，邮件没被打开就等于零。 先看你在什么位置： 打开率的计算并不复杂，用打开数除以成功送达数，再乘以 100%。 计算公式： 邮件打开率 = (邮件打开次数 ÷ 邮件送达次数) × 100% GetResponse 分析了 44 亿封邮件，全球平均打开率 39.64%。地区差异很大，欧洲常在 43% 左",
+   "date": "2026-12-08T07:25:00.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "chf6df",
+   "title": "挑布、理單都有AI幫手！51年紡織廠旭榮養出上百支AI代理，董事長：再不AI就BI",
+   "url": "https://www.bnext.com.tw/article/93398/new-wide-group-textile-ai-agent-egenthub",
+   "summary": "旭榮紡織建置EgentHub平台導入AI代理，先建術語詞庫再讓AI處理訂單，董事長黃冠華認為AI長關鍵在溝通協調，未來比拚人機結合能力。",
+   "date": "2026-12-08T07:22:06.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "hkjjh0",
+   "title": "财务司库的产品化重构：AI驱动的端到端资金事件模型",
+   "url": "https://www.woshipm.com/ai/6506971.html",
+   "summary": "司库项目上线后沦为报表工具，根源在于把司库理解为“管钱的系统”而非“管业务事件的系统”。本文从八条业务链切入，拆解司库如何嵌入端到端流程，并厘清AI在其中的边界：只做翻译与建议，不做资金决策。结合国资委DRP新规，给出可落地的架构约束与产品设计思路。 我见过不少司库项目，上线时演示得很漂亮，半年后却退回成一套报表工具。原因很少出在技术选型上。真正的问题是建设团队把司库理解成一个”管钱的系统”，于是忙着接银行、建资金池、做余额看板，却没有回答一个更根本的问题：企业内部到底有哪些动作会改变资金，这些动作发生在哪里，谁有权让它们发生。 答案不在财务系统里，在业务链上。 销售签下一份合同，账期就定了；",
+   "date": "2026-12-08T07:21:50.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "zhnvvh",
+   "title": "二奢B端系统拆解：免费ERP底座与私域双通道如何防超卖？",
+   "url": "https://www.woshipm.com/share/6506953.html",
+   "summary": "二手奢侈品非标品赛道，通用进销存软件为何频频失灵？本文以众奢小程序为样本，拆解其免费ERP底座、双通道解耦架构与履约风控设计，为B端非标品SaaS产品经理提供三点可复用的架构启发。 做标品电商看重SKU标准化与爆款转化，到了二手奢侈品这类一物一码、一品一况的非标赛道，B端系统的底层逻辑完全不同。过去几年，全国二手奢侈品回收寄卖门店和个人二奢买手数量持续增加，但大量商家依然停留在Excel表格记账、微信相册发图、多平台手动改库存的原始阶段。本文以2026年上线的数字化二奢交易平台众奢（核心载体为众奢微信小程序）为实体样本，从产品经理视角拆解一套非标品B端系统如何把进销存管理、私域小程序商城与同行",
+   "date": "2026-12-08T07:21:33.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "z6dcvq",
+   "title": "国产大模型，榨干每一滴算力",
+   "url": "https://www.huxiu.com/article/4911807.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46372-prod-gptqnf-general-1-1796714056208.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>以尽可能少的算力硬件，打造尽可能强大的模型，一直是中国AI大模型公司的共同追求。如今，这场带有些许无奈的集体求索，有了新的突破。",
+   "date": "2026-12-08T07:16:06.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "l2zzc0",
+   "title": "天下第一财神庙前卖彩票，今年最邪门的生意诞生了",
+   "url": "https://www.huxiu.com/article/4911799.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46371-prod-gptqnf-general-1-1796714001424.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>“天下第一财神庙”聚集了全国百万信众，如果把这些人的欲望汇聚在一起，能孵化出多大的生意？拜完杭州“天下第一财神庙”，真的能发财吗",
+   "date": "2026-12-08T07:15:05.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "un9pfz",
+   "title": "蓝色起源首轮融资，火箭开始靠客户养产能",
+   "url": "https://www.huxiu.com/article/4911800.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46370-prod-db-general-1-1796713882967.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>一家成立二十多年、从未进行外部融资的公司，第一次向外部股东开口，就拿到超过100亿美元。股东名单里，除了贝索斯、Coatue和一批金融机",
+   "date": "2026-12-08T07:12:59.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "16g20nu",
+   "title": "深耕消费者洞察和产品策略：必备的50大心理学原理",
+   "url": "https://www.woshipm.com/share/6506923.html",
+   "summary": "手段—目的链、自我决定理论、社会认同，50 个心理学原理拆成定义、案例、启示三块，逐条落到产品策略。做消费者洞察不能只研究用户想要什么产品，还要追问他想通过这个产品获得什么结果。 做消费者洞察和产品策略，一定要深度研究消费者。 研究消费者为何产生需求、如何感知价值、如何做出决策、如何形成情感偏好，以及为什么持续购买。这些行为的背后，都跟心理学相关。 对人的理解越深，需求洞察就越本质，产品定义就越精准。 接下来我将把跟消费者洞察和产品策略直接相关的心理学原理进行拆解，拆解的逻辑是“定义+案例+启示”。 用大白话把定义讲清楚，然后用对应的案例来加深理解，最后是讲对消费者洞察和产品策略有什么启示。 ",
+   "date": "2026-12-08T07:12:53.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "vxvbkh",
+   "title": "“活人微死”的老牌基金公司",
+   "url": "https://www.huxiu.com/article/4911802.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46369-prod-gptqnf-general-1-1796713782274.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>最近有家基金公司，让路人甲不由自主联想起“活人微死”这个词。缘由是某家上市公司发了一个公告：董事长暂不能履职。一时间，坊间传言四",
+   "date": "2026-12-08T07:11:49.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "vakii8",
+   "title": "豆包，又找到了一条赚钱路子？",
+   "url": "https://www.huxiu.com/article/4911801.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46368-prod-db-general-1-1796713766679.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>豆包的业务范围越来越广了。前段时间，豆包打通了电商购物、本地生活团购，现在连演唱会门票都能买了。有媒体报道，豆包App近期打通了演出票务",
+   "date": "2026-12-08T07:11:01.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "j42lf8",
+   "title": "Parke Holiday 2026: The Internet’s Favorite Sweatshirt Gets Festive in Final Drop of the Year",
+   "url": "https://www.hollywoodreporter.com/lifestyle/shopping/parke-holiday-drop-2026-christmas-mockneck-sweatshirt-price-1236771719",
+   "summary": "The seasonal drop also features fleece blankets, stockings, waffle knits and lots of loungewear for adults and kids alike.",
+   "date": "2026-12-08T07:10:31.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "gmxdkl",
+   "title": "AI股重挫中突圍！Meta「AI電子雞」Muse Charm打造AI代理新入口",
+   "url": "https://news.cnyes.com/news/id/6684174",
+   "summary": "Meta AI掌上型裝置Muse Charm上周末開賣，售價299美元，可與AI代理Muse互動。 Meta股價周一逆勢漲3.98%至650.60美元，分析師看好年終購物季銷售潛力。 分析師指其搶在OpenAI與蘋果前上市，但AI代理實際購物交易占比仍微乎其微。",
+   "date": "2026-12-08T07:10:09.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1flx0en",
+   "title": "2027跨年去哪玩？全台跨年晚會卡司、地點、時間總整理，北中南東跨年活動一次看",
+   "url": "https://www.bnext.com.tw/article/93390/2027-taiwan-new-year-eve-countdown",
+   "summary": "2027跨年卡司陸續公布，張惠妹今年不演出！本文整理並持續更新全台跨年活動、熱門藝人演出地點、演唱會時間、煙火及YouTube直播資訊。",
+   "date": "2026-12-08T07:02:56.000Z",
+   "firstSeen": "2026-12-08T05:26:28.391Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "1wtaz24",
+   "title": "美国户外老牌，在韩国翻红后“杀进”中国",
+   "url": "https://www.huxiu.com/article/4911786.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/08/141526850222.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure>出品｜虎嗅商业消费组作者｜刘纾含编辑｜苗正卿题图｜滔搏无论是山系穿搭还是 Gorpcore 风，穿着登山外套“进城办事”已经是国内三五年内最火的潮流之一。如今，户外圈又来了个 61 岁的“新人",
+   "date": "2026-12-08T07:01:15.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1booxfa",
+   "title": "Reuters Institute’s Nic Newman on how publishers should respond to AI challengers",
+   "url": "https://voices.media/reuters-institutes-nic-newman-on-how-publishers-should-respond-to-ai-challengers",
+   "summary": "Nic Newman, Senior Research Associate at the Reuters Institute for the Study of Journalism (RISJ), closed our 2026 Publisher Summit … The post Reuters Institute’s Nic Newman on how publishers should respond to AI challengers appeared first on MediaVoices.",
+   "date": "2026-12-08T07:00:30.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "MEDIAVOICES",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://voices.media"
+  },
+  {
+   "id": "n11ssc",
+   "title": "一家开在写字楼里面的服装店，一年能做到1000万",
+   "url": "https://www.woshipm.com/share/6506916.html",
+   "summary": "不开在黄金地段，靠 15 个同城短视频矩阵号获客，把到店客人全部沉淀进私域，按 40% 产品、20% 咨询的比例发朋友圈，会员复购率做到 95%，一年一千万，一家店做整座城市的生意。 一家开在写字楼里面的服装店，一年能做到一千万，会员复购率高达 95%。她到底是怎么做的？ 很多实体老板还在靠门店过路客等死，而这位老板娘，就是把同城短视频 + 私域玩明白了。 她不靠黄金地段，而是靠 15 个短视频矩阵号获客。 短视频分成两类， 一类是人设视频，拍店铺日常、客户见证、个人观点，用来建立客户信任； 另一类是获客短视频，拿出高性价比单品做钩子，吸引同城顾客联系到店。 视频固定三段式结构：开头抓眼球，中",
+   "date": "2026-12-08T07:00:18.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "7ezkqb",
+   "title": "山姆·奥特曼最新访谈：作为技术加速派，为什么我现在主张给AI智力设上限",
+   "url": "https://www.huxiu.com/article/4911417.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/4638-prod-gptqnf-general-1-1796713352368.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>当硅谷最具代表性的技术加速主义者开始讨论“给AI设上限”，往往意味着行业底层已经发生了某种实质性变化。2026年12月，OpenA",
+   "date": "2026-12-08T07:00:00.000Z",
+   "firstSeen": "2026-12-07T03:48:11.418Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "5fqr0b",
+   "title": "「引清兵入關」一語成讖？盧秀燕北上輔選蔣萬安的三重政治盤算",
+   "url": "https://www.thenewslens.com/article/271591",
+   "summary": "本文旨在剖析盧秀燕出任蔣萬安競選主委的政治盤算。此舉被視為其競逐2028總統大位的多重佈局，意在削弱黨內對手、謀取黨權並鞏固地方實力，是一場複雜的權力競合。",
+   "date": "2026-12-08T07:00:00.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "uzjbmf",
+   "title": "鸿蒙智行的下一个百万，卡在中端车和分网",
+   "url": "https://www.huxiu.com/article/4910719.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/05/195005026715.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure>12月5日晚，深圳湾体育中心“春茧”，鸿蒙星光盛典开场。在鸿蒙盛典现场，我看到余承东坐在观众席，手里举着最新款Pura X，机身上接着一支长焦镜头套件。舞台响起赵传的《给所有知道我名字的人》时",
+   "date": "2026-12-08T06:58:48.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "j53k59",
+   "title": "Claude用户投奔谷歌，反重力再烂都挡不住",
+   "url": "https://www.huxiu.com/article/4911796.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46367-prod-db-general-1-1796712889835.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>产品差不耽误模型卖得好，谷歌最近抢了不少Anthropic的生意。第三方AI编程工具T3 Code的数据显示，过去几周，谷歌的模型调用份",
+   "date": "2026-12-08T06:57:04.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "13wmh5d",
+   "title": "跟三星大不同！張忠謀留下的另類董事會有何特色？獨掌大權的魏哲家將面臨哪些治理考驗？",
+   "url": "https://www.bnext.com.tw/article/93379/bn374-tsmc-66-69",
+   "summary": "張忠謀交棒後，魏哲家帶領台積電走向全球。從海外設廠到產能分配，當每個決定都牽動更多利害關係，張忠謀留下的董事會制度可能遇到什麼挑戰？",
+   "date": "2026-12-08T06:43:19.000Z",
+   "firstSeen": "2026-12-08T02:19:47.115Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "132bnoj",
+   "title": "French quantum startup Quobly raises €25M more and eyes a 2030 stock market listing",
+   "url": "https://thenextweb.com/news/quobly-25m-series-a-extension",
+   "summary": "French quantum computing startup Quobly has raised another €25M, taking its Series A round to €140M, and is considering stock market listings in the US and Europe around 2030, chief executive Maud Vinet told Reuters. The extension brings in asset manager ISALT, Singapore’s ALC Capital, and the Frenc",
+   "date": "2026-12-08T06:42:44.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "TNW",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://thenextweb.com"
+  },
+  {
+   "id": "gmxdhx",
+   "title": "8.2兆美元！AI發債潮顛覆美債市格局 投資級公司債規模1986年來首超MBS",
+   "url": "https://news.cnyes.com/news/id/6684147",
+   "summary": "美投資級公司債面值8.2兆美元，首度超越MBS約8.1兆美元，為1986年來首見。 Alphabet、微軟、亞馬遜、Meta為AI資料中心大舉發債，推升公司債供給並壓抑房貸融資。 小摩估高評等債供給2027年達2.1兆美元；30年房貸利率7.21%，MBS供給趨平。",
+   "date": "2026-12-08T06:40:12.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1q7wh3f",
+   "title": "Uber與Uber Eats攜手中華航空展開台灣獨家策略合作，打通叫車、外送與航空哩程生態圈",
+   "url": "https://mashdigi.com/china-airlines-uber-eats-partnership",
+   "summary": "2027年下半年啟動外送與叫車累積華航哩程並推全球首架聯名彩繪機…閱讀全文：Uber與Uber Eats攜手中華航空展開台灣獨家策略合作，打通叫車、外送與航空哩程生態圈",
+   "date": "2026-12-08T06:30:17.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
+  },
+  {
+   "id": "1twq9dp",
+   "title": "明星 AI 分身不是拿到就能用：奧美、CAA 如何管理廣告授權與審核權限？",
+   "url": "https://techorange.com/2026/12/08/ogilvy-caa-ai-echo",
+   "summary": "廣告代理商奧美（Ogilvy）近期攜手好萊塢經紀公司 Creative Artists Agency（CAA），正式推出 AI 廣告製作系統「Echo」。讓品牌能在取得藝人授權的前提下，運用演員、運動員及知名創作者的 AI 數位分身製作廣告。（編按：根據《Marketing Brew》12/7 最新訪談，奧美目前正籌備相關專案，最快有望於本月推出首批廣告。） 相較於市場上既有的 AI 名人行銷案例，Echo 更值得關注之處，在於建立一套數位肖像授權與內容審核機制，讓明星能掌握自身 AI 分身的商業使用範圍，同時協助品牌提高廣告素材的產製效率。奧美預估，透過這套系統，單支素材的平均製作成本有望降",
+   "date": "2026-12-08T06:30:00.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
+  },
+  {
+   "id": "5fqqzf",
+   "title": "「誰來買晶片」到「誰在用算力」：美國新規如何衝擊泰國資料中心與台廠布局",
+   "url": "https://www.thenewslens.com/article/271582",
+   "summary": "美國11月19日起要求先進AI晶片進入泰國等東南亞四國須逐案取得許可，泰國發展研究所（TDRI）警告，BOI核准的42項資料中心投資案恐受波及，泰國自身的監管規則卻仍未定案。業者多半暫停觀望，台灣AI伺服器代工影響有限，但非美系訂單可能遞延，東協的資料中心版圖面臨重整。",
+   "date": "2026-12-08T06:25:00.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "1n12oy",
+   "title": "2027跨年煙火哪裡看？淡水、101、全台煙火時間及直播資訊懶人包",
+   "url": "https://www.bnext.com.tw/article/93395/2027-taiwan-new-year-fireworks",
+   "summary": "2027跨年煙火哪裡看？整理全台煙火時間、地點、秒數排名，以及淡水八里、台北101、桃園、新竹煙火最佳觀賞地點、交通及直播資訊。",
+   "date": "2026-12-08T06:22:18.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "1op74v9",
+   "title": "別再誇孩子「懂事」！教養教練警告：這種讚美，會養出討好型人格的孩子",
+   "url": "https://www.managertoday.com.tw/articles/view/73520",
+   "summary": "誇孩子很好帶、要他抱親戚，可能讓孩子學會討好。輔導過 200 多個家庭的教養教練點名 6 個父母習慣，建議允許孩子說不、別用付出施壓，父母也要親自示範設界線。",
+   "date": "2026-12-08T06:20:54.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "經理人",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.managertoday.com.tw"
+  },
+  {
+   "id": "1640gj0",
+   "title": "Gemini 4 Live Translate上線！Google翻譯搭配任何耳機，就能聽懂70多種語言：教學一次看",
+   "url": "https://www.bnext.com.tw/article/93396/gemini-4-live-translate-google-translate-headphones",
+   "summary": "Google翻譯App導入Gemini 4 Live Translate，搭配一般耳機就能即時翻譯70多種語言。本文整理4步驟操作教學。",
+   "date": "2026-12-08T06:01:45.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "hg4ymc",
+   "title": "K-pop Girl Group NewJeans to Return As A Duo, Hybe Shares Updates on Remaining Members",
+   "url": "https://www.hollywoodreporter.com/music/music-news/k-pop-girl-group-newjeans-duo-new-album-members-update-1236771720",
+   "summary": "The girl group has been at the center of a lengthy legal battle between the members of the group and their label Ador, a sublabel of Korean entertainment giant Hybe.",
+   "date": "2026-12-08T06:01:37.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "cdbhac",
+   "title": "Jon Stewart Roasts Chuck Schumer’s Tearful Retirement Speech: ‘What the F—?’",
+   "url": "https://www.thewrap.com/culture-lifestyle/culture/jon-stewart-roasts-chuck-schumers-tearful-retirement-speech-the-daily-show",
+   "summary": "\"You've been in office 50 years but now you're going to take the last two years to work on the plan?\" the late night host quips The post Jon Stewart Roasts Chuck Schumer’s Tearful Retirement Speech: ‘What the F—?’ appeared first on TheWrap.",
+   "date": "2026-12-08T05:50:26.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "gmxdhw",
+   "title": "股市賣壓難掩長期強勁需求 摩根大通：AI超級周期遠未完結",
+   "url": "https://news.cnyes.com/news/id/6684146",
+   "summary": "摩根大通稱AI股回檔僅是市場重置，AI超級周期仍完好 估超大規模雲端商資本支出今年9,000億美元，2027年增至1.7兆 AWS、Google Cloud、Azure AI積壓訂單逾1.5兆，供應與基建成瓶頸",
+   "date": "2026-12-08T05:40:04.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "5fqrmc",
+   "title": "超強聖嬰年「大雪」暖如夏，疾管署籲持續登革熱防治",
+   "url": "https://www.thenewslens.com/article/271602",
+   "summary": "因應聖嬰現象，預期暖冬將提高病媒蚊孳生風險。為降低登革熱傳播威脅，建議民眾應持續清除室內外積水容器，落實孳生源管理。",
+   "date": "2026-12-08T05:40:00.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "i9spv",
+   "title": "法國Tefal在台推出首款迷你空氣清淨機Pure Air Mini「小泡福」，主攻小宅與桌面移動淨化需求",
+   "url": "https://mashdigi.com/tefal-pure-air-mini-pt1520",
+   "summary": "重量不到1公斤、支援CADR 85 m³/h與21.5 dB(A)靜音運轉…閱讀全文：法國Tefal在台推出首款迷你空氣清淨機Pure Air Mini「小泡福」，主攻小宅與桌面移動淨化需求",
+   "date": "2026-12-08T05:38:30.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
+  },
+  {
+   "id": "19r2svc",
+   "title": "號稱全球最高人形機器人！成都「鴻鵠 II」身高 2.05 公尺、負載逾 50 公斤，瞄準基建重載作業",
+   "url": "https://techorange.com/2026/12/08/tallest-humanoid-robot-for-construction",
+   "summary": "中國成都人形機器人創新中心（CHRIC）於 2026 年 12 月 7 日對外公布全尺寸雙足人形機器人「鴻鵠 II」（又稱鴻鵠-2，Honghu-2）。根據《Robot Daily》報導，該機型身高達 2.05 公尺、重量 100 公斤，負載能力超過 50 公斤。CHRIC 宣稱其為目前全球最高的全尺寸雙足人形機器人，且負載能力居中國同類產品之首。 《Robot Daily》觀察，與近年人形機器人產業普遍向一般人體身高靠攏的趨勢不同，鴻鵠 II 選擇放大機身尺寸，將目標鎖定於重型工業、倉儲物流與大型基礎建設工地。不過，外媒也指出，目前官方公布的各項性能數據均缺乏第三方測試驗證，且續航與交貨時程",
+   "date": "2026-12-08T05:33:55.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
+  },
   {
    "id": "192gyeh",
    "title": "MiniMax 开源 MFlashKV 加速组件 AI 长上下文推理成本可降逾九成",
@@ -968,6 +1852,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-CN",
    "site": "https://www.pingwest.com"
+  },
+  {
+   "id": "6ab1jw",
+   "title": "黃仁勳證實與北京有「非公開協議」，外媒指 DeepSeek 靠 Mellanox 彌補 H800 限制",
+   "url": "https://techorange.com/2026/12/08/nvidia-mellanox-china-deal-deepseek",
+   "summary": "NVIDIA 2020 年收購以色列網通公司 Mellanox 時，與北京達成的非公開協議，本週有了新的關注點。《CBS News》與《TechCrunch》於美國時間 12/7 相繼報導，中國 AI 新創 DeepSeek 2024 年發表的 V3 模型，是以較低階的 NVIDIA 晶片搭配 Mellanox 的高速網路技術訓練；《TechCrunch》分析，不受限制的 Mellanox 技術，看來讓中國實驗室繞過了 NVIDIA 晶片的銷售限制，並把這件事放進美國晶片出口管制漏洞的脈絡中討論。 協議內容在美國時間 12/2 曝光：美國眾議院美中戰略競爭特別委員會主席穆勒納爾（John Mo",
+   "date": "2026-12-08T05:22:58.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
   },
   {
    "id": "j1ivas",
@@ -1175,7 +2071,7 @@ window.NEWS_DATA = {
   },
   {
    "id": "1v1pd0y",
-   "title": "換 AI 代理不必再從頭來過？OpenAI、微軟、NVIDIA 加入 Notion 互通倡議",
+   "title": "換 AI 代理不必重建脈絡？OpenAI、微軟、NVIDIA 加入 Notion 互通倡議",
    "url": "https://techorange.com/2026/12/08/interoperable-context-ai-agents",
    "summary": "於美國時間 12/7，生產力軟體新創 Notion 與 OpenAI、微軟、NVIDIA 聯名發表公開信，以「Interoperable Context」（可互通脈絡）為名組成工作小組，承諾擴大支援讓脈絡（context）在不同 AI 代理（AI agent）之間互通的標準。脈絡指的是讓 AI 代理派上用場的資訊。公開信寫道，可互通的脈絡「讓客戶能自由地在自己選擇的 AI 工具之間分享資訊」，但信中沒有公布具體規格與時程。 《The Next Web》指出，AI 代理如今能連續運作數天到數月，累積大量資料；使用者換用其他代理時，常得把同樣的指令、文件與脈絡再交給新代理一次。對同時導入多種 AI",
    "date": "2026-12-08T04:17:42.000Z",
@@ -1215,18 +2111,6 @@ window.NEWS_DATA = {
    "url": "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer",
    "summary": "金管會12月7日宣布，預計2027年第1季底將網銀非約定轉帳簡訊OTP逐步退場，研議改以人臉、指紋等生物辨識強化驗證，並將資安列為2027年金檢重點。",
    "date": "2026-12-08T04:05:38.000Z",
-   "firstSeen": "2026-12-08T05:26:28.391Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "1flx0en",
-   "title": "2027跨年去哪玩？全台跨年晚會卡司、地點、時間總整理，北中南東跨年活動一次看",
-   "url": "https://www.bnext.com.tw/article/93390/2027-taiwan-new-year-eve-countdown",
-   "summary": "2027跨年卡司陸續公布，張惠妹今年不演出！本文整理並持續更新全台跨年活動、熱門藝人演出地點、演唱會時間、煙火及YouTube直播資訊。",
-   "date": "2026-12-08T04:01:21.000Z",
    "firstSeen": "2026-12-08T05:26:28.391Z",
    "source": "數位時代",
    "tier": "A",
@@ -1412,18 +2296,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "1op74tl",
-   "title": "2027報稅免稅額、扣除額一次看：基本生活費調高至22萬元，年薪多少免繳稅？",
-   "url": "https://www.managertoday.com.tw/articles/view/73506",
-   "summary": "財政部公告 115 年度每人基本生活費調高至 22 萬元，加上免稅額、扣除額、級距上調與未成年子女免稅額加成 5 成，明年 5 月報稅一次上路。整理新舊金額、免繳稅門檻試算，以及遺產稅、贈與稅免稅額調整重點。",
-   "date": "2026-12-08T03:41:18.000Z",
-   "firstSeen": "2026-12-08T05:26:28.391Z",
-   "source": "經理人",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.managertoday.com.tw"
   },
   {
    "id": "9xu20h",
@@ -2590,6 +3462,18 @@ window.NEWS_DATA = {
    "site": "https://www.thewrap.com"
   },
   {
+   "id": "1xw2p3f",
+   "title": "Rochester Biz Journal redesigns website",
+   "url": "https://talkingbiznews.com/media-news/rochester-biz-journal-redesigns-website",
+   "summary": "Rochester Business Journal, a BridgeTower Media publiation, launched a redesigned RBJ.net on Friday, reorganizing its coverage around eight content pillars. A story on its website states, “‘You’ll notice RBJ.net looks a little different this week,’ said Ben Jacobs, RBJ’s Associate Publisher & Editor",
+   "date": "2026-12-07T23:19:31.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "Talking Biz News",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://talkingbiznews.com"
+  },
+  {
    "id": "tmsofq",
    "title": "车企写好了剧本，网友改了结局",
    "url": "https://www.huxiu.com/article/4911663.html",
@@ -2600,6 +3484,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "t5vomj",
+   "title": "BBC News taps Marsh as Middle East biz correspondent",
+   "url": "https://talkingbiznews.com/media-news/bbc-news-taps-marsh-as-middle-east-biz-correspondent",
+   "summary": "BBC News has named Nick Marsh as its Middle East business correspondent, based in Dubai. He will be hosting business coverage on the BBC News channel, as well as reporting live and on location for key stories across TV, radio and digital platforms. Marsh was most recently based in the BBC’s Asia bus",
+   "date": "2026-12-07T23:14:04.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "Talking Biz News",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://talkingbiznews.com"
   },
   {
    "id": "szhvdh",
@@ -2624,6 +3520,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "16kwfbr",
+   "title": "Bloomberg reporter Lipschultz joins Morgan Stanley",
+   "url": "https://talkingbiznews.com/media-news/bloomberg-reporter-lipschultz-joins-morgan-stanley",
+   "summary": "Bloomberg senior reporter Bailey Lipschultz has joined Morgan Stanley as a vice president of corporate communications. He covered the stock market and helped lead equity capital markets coverage in the Americas. He spent his last day last month covering the Anthropic initial public offering. Lipschu",
+   "date": "2026-12-07T23:06:20.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "Talking Biz News",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://talkingbiznews.com"
   },
   {
    "id": "gmwqvy",
@@ -2710,6 +3618,18 @@ window.NEWS_DATA = {
    "site": "https://www.socialmediatoday.com"
   },
   {
+   "id": "1p8tss7",
+   "title": "ForbesBLK editorial lead Young departs",
+   "url": "https://talkingbiznews.com/media-news/forbesblk-editorial-lead-young-departs",
+   "summary": "Jabari Young, editorial lead for ForbesBLK, has left the publication to become president of sports partnerships at Superfan Health. He had been with Forbes since June 2022, joining the magazine from CNBC. Young joined CNBC in October 2019 and previously covered the NBA and San Antonio Spurs for The ",
+   "date": "2026-12-07T22:31:20.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "Talking Biz News",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://talkingbiznews.com"
+  },
+  {
    "id": "1ffs9p3",
    "title": "Lionsgate Vice Chair Michael Burns on Sale Chatter: ‘We Like Our Position From a Standpoint of Scarcity’",
    "url": "https://www.thewrap.com/industry-news/deals-ma/lionsgate-legendary-takeover-michael-burns-response",
@@ -2732,6 +3652,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1bu0uyp",
+   "title": "Bloomberg hires WSJ autos reporter Felton",
+   "url": "https://talkingbiznews.com/media-news/bloomberg-hires-wsj-autos-reporter-felton",
+   "summary": "Bloomberg News has hired Wall Street Journal autos reporter Ryan Felton in its Detroit bureau. Felton’s Journal reporting focuses on Ford Motor, auto safety, and policy governing Chinese cars in the U.S. Before joining the Journal, Felton was an investigative reporter at Consumer Reports, where he c",
+   "date": "2026-12-07T22:23:06.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "Talking Biz News",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://talkingbiznews.com"
   },
   {
    "id": "gmwqpc",
@@ -3034,6 +3966,18 @@ window.NEWS_DATA = {
    "site": "https://news.cnyes.com"
   },
   {
+   "id": "194xczn",
+   "title": "FT journalists escalate fight over return to office",
+   "url": "https://talkingbiznews.com/media-news/ft-journalists-escalate-fight-over-return-to-office",
+   "summary": "Journalists at the Financial Times have escalated a row over management plans to order staff back to the office four days a week, reports Mark Sweney of The Guardian. Sweney reports, “Acas, the government-backed workplace conciliation service, the final stage under the FT and National Union of Journ",
+   "date": "2026-12-07T19:30:28.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "Talking Biz News",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://talkingbiznews.com"
+  },
+  {
    "id": "i1rri0",
    "title": "Florida’s pension sells $3.4B of stocks over AI concentration fears",
    "url": "https://thenextweb.com/news/florida-pension-sells-3-4b-stocks-ai-concentration-risk",
@@ -3238,6 +4182,30 @@ window.NEWS_DATA = {
    "site": "https://thenextweb.com"
   },
   {
+   "id": "7bw8w",
+   "title": "Reuters union reaches tentative three-year deal",
+   "url": "https://talkingbiznews.com/media-news/reuters-union-reaches-tentative-three-year-deal",
+   "summary": "Reuters’ unionized journalists averted a strike on Monday after reaching a tentative contract agreement after a year of management negotiations, reports Benjamin Lindsay of The Wrap. Lindsay reports, “The newly proposed contract touts a 12% wage increase over three years, sets new standards for disc",
+   "date": "2026-12-07T18:10:59.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "Talking Biz News",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://talkingbiznews.com"
+  },
+  {
+   "id": "17htip7",
+   "title": "WSJ hires Gorman to cover Congress",
+   "url": "https://talkingbiznews.com/media-news/wsj-hires-gorman-to-cover-congress",
+   "summary": "The Wall Street Journal has hired Reese Gorman as a reporter covering Congress. He has been covering politics at the Washington Sun and previously worked at The Daily Beast. He also worked at The Washington Examiner as a congressional reporter. He was a state politics reporter at The Frontier in Okl",
+   "date": "2026-12-07T18:04:41.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "Talking Biz News",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://talkingbiznews.com"
+  },
+  {
    "id": "1qj00mk",
    "title": "US Supreme Court turns away Intel and Google patent review challenge",
    "url": "https://thenextweb.com/news/supreme-court-intel-google-patent-review-challenge",
@@ -3296,6 +4264,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1ajpaka",
+   "title": "Saturday Night Live spoofs Bloomberg Television",
+   "url": "https://talkingbiznews.com/media-news/snl-spoofs-bloomberg-television",
+   "summary": "In a skit on Saturday Night Live on Dec. 5, Bloomberg Television is spoofed. In this Cut for Time sketch, a talk show host (Andrew Dismukes) discusses finance news with a panel of guests (Amanda Seyfried, Kenan Thompson, Jane Wickline).",
+   "date": "2026-12-07T17:15:53.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "Talking Biz News",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://talkingbiznews.com"
   },
   {
    "id": "pmbi7c",
@@ -3740,6 +4720,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "63zrnj",
+   "title": "Bloomberg seeks North Asia tech team leader",
+   "url": "https://talkingbiznews.com/biz-news-help-wanted/bloomberg-seeks-north-asia-tech-team-leader",
+   "summary": "Bloomberg News is one of the biggest financial and business news organizations in the world. We lead the way in breaking news and providing analysis on financial markets, from intraday coverage through to in-depth features. We are known for our quality, accuracy and ability to deliver news investors",
+   "date": "2026-12-07T15:33:17.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
+   "source": "Talking Biz News",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://talkingbiznews.com"
   },
   {
    "id": "1pq2br8",
@@ -4822,18 +5814,6 @@ window.NEWS_DATA = {
    "site": "https://www.woshipm.com"
   },
   {
-   "id": "13wmh5d",
-   "title": "跟三星大不同！張忠謀留下的另類董事會有何特色？獨掌大權的魏哲家將面臨哪些治理考驗？",
-   "url": "https://www.bnext.com.tw/article/93379/bn374-tsmc-66-69",
-   "summary": "張忠謀交棒後，魏哲家帶領台積電走向全球。從海外設廠到產能分配，當每個決定都牽動更多利害關係，張忠謀留下的董事會制度可能遇到什麼挑戰？",
-   "date": "2026-12-07T09:35:20.000Z",
-   "firstSeen": "2026-12-08T02:19:47.115Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
    "id": "12ld7r2",
    "title": "Adding Stats & Quotes Barely Moved AI Citations, Study Finds",
    "url": "https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401",
@@ -5612,18 +6592,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.ifanr.com/"
-  },
-  {
-   "id": "7ezkqb",
-   "title": "山姆奥特曼最新访谈：作为技术加速派，为什么我现在主张给AI 智力设上限",
-   "url": "https://www.huxiu.com/article/4911417.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/07/46188-prod-db-general-1-1796611672750.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>当硅谷最具代表性的技术加速主义者开始讨论“给AI设上限”，往往意味着行业底层已经发生了某种实质性变化。2026年12月，OpenAI首席",
-   "date": "2026-12-07T02:49:50.000Z",
-   "firstSeen": "2026-12-07T03:48:11.418Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
   },
   {
    "id": "6roro2",
@@ -9964,6 +10932,18 @@ window.NEWS_DATA = {
    "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
    "date": "2026-12-04T18:00:00.000Z",
    "firstSeen": "2026-12-08T05:26:28.391Z",
+   "source": "STRATECHERY",
+   "tier": "S",
+   "lang": "en",
+   "site": "https://stratechery.com"
+  },
+  {
+   "id": "1xz3wkn",
+   "title": "Agent Questions",
+   "url": "https://stratechery.com/?p=21527",
+   "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+   "date": "2026-12-04T18:00:00.000Z",
+   "firstSeen": "2026-12-08T09:17:43.678Z",
    "source": "STRATECHERY",
    "tier": "S",
    "lang": "en",
@@ -22688,498 +23668,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "12j1ddh",
-   "title": "Fuse Media Acquires mitú, Adding Social Reach to Its Streaming Business",
-   "url": "https://www.adweek.com/media/fuse-media-acquires-mitu",
-   "summary": "The eight-figure deal brings Fuse's CTV and FAST operation together with mitú's social brands for English-first and bilingual Latinos.",
-   "date": "2026-12-01T09:14:59.000Z",
-   "firstSeen": "2026-12-02T02:01:59.857Z",
-   "source": "Adweek",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.adweek.com"
-  },
-  {
-   "id": "1vi0mar",
-   "title": "AWS 推 Quick 辦公三件套迎戰微軟、Google：AI 代理有自己的游標，可與員工共編檔案",
-   "url": "https://techorange.com/2026/12/01/aws-quick-ai-office-suite",
-   "summary": "Amazon Web Services（AWS）在 re:Invent 大會前夕於拉斯維加斯發表三款從零打造的 AI 原生辦公應用程式：Quick Docs（文件）、Quick Sheets（試算表）與 Quick Slides（簡報），整合於旗下職場 AI 助理「AWS Quick」（原名 Amazon Quick Suite）之中。這三款應用將直接挑戰微軟 Microsoft 365 與 Google Workspace 在企業生產力工具領域的地位；其中 Quick Docs 將於 2026 年 12 月開放客戶預覽，Quick Sheets 與 Quick Slides 則預計於 202",
-   "date": "2026-12-01T09:12:51.000Z",
-   "firstSeen": "2026-12-02T02:01:59.857Z",
-   "source": "TechOrange",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://buzzorange.com/techorange/"
-  },
-  {
-   "id": "5fqq1k",
-   "title": "世界愛滋日：終結愛滋病只差最後一哩路，低成本長效新藥抵非洲，卻遇美國大砍援助",
-   "url": "https://www.thenewslens.com/article/271444",
-   "summary": "12月1日世界愛滋日，年打兩針、價格僅40美元的長效HIV預防學名藥正式抵達非洲，帶來終結疫情的曙光；然而美國大幅削減國際援助造成43億美元資金缺口，聯合國警告2027年感染人數恐再度攀升。",
-   "date": "2026-12-01T09:10:00.000Z",
-   "firstSeen": "2026-12-02T02:01:59.857Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "1ovjt9a",
-   "title": "后 AI 时代，创造力即生产力",
-   "url": "https://www.ifanr.com/1697035",
-   "summary": "当制造不再是少数人掌握的手艺，制造就能成为每个人的生产力#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "date": "2026-12-01T09:08:54.000Z",
-   "firstSeen": "2026-12-02T02:01:59.857Z",
-   "source": "爱范儿",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.ifanr.com/"
-  },
-  {
-   "id": "5fqq2h",
-   "title": "夏莉絲幼兒園8童遭摔地、踢踹、罰睡走廊，檢方認未達凌虐程度依強制罪起訴2教保員",
-   "url": "https://www.thenewslens.com/article/271454",
-   "summary": "夏莉絲幼兒園兩名教保員因不當對待幼童，遭北檢依強制罪起訴。檢方認定其行為逾越合理管教，但未達凌虐程度，故未以傷害罪論處。檢方請求法院依《兒少法》加重其刑，全案進入司法程序。",
-   "date": "2026-12-01T09:03:00.000Z",
-   "firstSeen": "2026-12-02T02:01:59.857Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqpys",
-   "title": "GDP上修反成期中敗選替罪羔羊？川普感恩節「假數據」指控背後的政治盤算",
-   "url": "https://www.thenewslens.com/article/271413",
-   "summary": "川普指控第三季GDP上修晚了三個星期，但公布日2月就已排定，白宮選前還拿3.4%當政績。數字之爭的核心，是誰該為共和黨的選舉失利負責。",
-   "date": "2026-12-01T09:00:00.000Z",
-   "firstSeen": "2026-12-02T02:01:59.857Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "1oenia1",
-   "title": "Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar]",
-   "url": "https://www.searchenginejournal.com/local-seo-in-2027-which-kpis-should-guide-your-strategy/599515",
-   "summary": "Learn how AI discovery changes local SEO priorities and which visibility KPIs to track beyond rankings. Join Alchemer on December 15 at 2 PM ET. The post Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar] appeared first on Search Engine Journal.",
-   "date": "2026-12-01T08:45:01.000Z",
-   "firstSeen": "2026-12-02T02:01:59.857Z",
-   "source": "Search Engine Journal",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.searchenginejournal.com"
-  },
-  {
-   "id": "1l2mlvz",
-   "title": "蘋果與 BBC、CNN 等出版商簽約供 Siri AI 引用，據報依內容使用多寡付費",
-   "url": "https://techorange.com/2026/12/01/apple-siri-ai-news-publisher-deals",
-   "summary": "蘋果美國時間 11/30 宣布，與《美聯社》、《BBC》、《CNN》、《衛報》、《華盛頓郵報》等新聞出版商建立商業合作，把這些媒體的報導整合進 Siri AI 的回答。今年 8 月傳出的授權洽談有了結果；據科技媒體《The Information》引述兩位知情人士，蘋果會從預留的資金池付款，依出版商內容被使用的多寡分配。 蘋果在聲明中強調，與出版商的合作「擴大了 Siri AI 從網路為使用者提供準確、即時資訊的能力，同時延續蘋果長期對新聞業的支持」。不過，合約條款與使用量的計算方式至今都沒有公開；歐洲廣播聯盟去年協調的國際研究也發現，其他主流 AI 助理回答新聞時，逾三成有嚴重的來源問題。 ",
-   "date": "2026-12-01T08:29:11.000Z",
-   "firstSeen": "2026-12-02T02:01:59.857Z",
-   "source": "TechOrange",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://buzzorange.com/techorange/"
-  },
-  {
-   "id": "1bbe6vu",
-   "title": "Amazon Leo 低軌衛星架構曝光，遠傳為台灣授權經銷商",
-   "url": "https://www.inside.com.tw/article/43049-amazon-leo-leo-satellite-architecture-aws-gateways-fet-taiwan-authorized-reseller",
-   "summary": "Amazon Leo 已有近 400 顆衛星在軌，規劃部署逾 3200 顆，地面閘道站與 AWS 以專屬光纖直連。台灣由遠傳擔任授權經銷商，服務時程與資費尚未公布。",
-   "date": "2026-12-01T08:01:00.000Z",
-   "firstSeen": "2026-12-02T02:01:59.857Z",
-   "source": "INSIDE",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.inside.com.tw"
-  },
-  {
-   "id": "5ircu4",
-   "title": "傳 SpaceX 與 Tesla 合併談判逼近，全股票交易可能成史上最大企業合併",
-   "url": "https://www.inside.com.tw/article/43050-spacex-tesla-merger-talks-advance-all-stock-record-deal-musk-special-committees",
-   "summary": "據報導，SpaceX 與 Tesla 的合併談判持續推進，可能以全股票方式由 SpaceX 吸收 Tesla，合併市值約 3.4 兆美元，宣布時間最快 12 月，也可能延到 2027 年初。",
-   "date": "2026-12-01T07:54:00.000Z",
-   "firstSeen": "2026-12-02T02:01:59.857Z",
-   "source": "INSIDE",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.inside.com.tw"
-  },
-  {
-   "id": "jbpu38",
-   "title": "矽谷的快速試錯哲學，在 Physical AI 世界行不通？AWS re:Invent 揭實體 AI 商轉挑戰",
-   "url": "https://www.inside.com.tw/article/43052-aws-reinvent-2026-physical-ai-safety-and-scaling",
-   "summary": "駕駛座上空無一人，Physical AI 如何贏得人類信任？",
-   "date": "2026-12-01T07:50:00.000Z",
-   "firstSeen": "2026-12-02T02:01:59.857Z",
-   "source": "INSIDE",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.inside.com.tw"
-  },
-  {
-   "id": "5fqq1i",
-   "title": "亞馬遜要把AI晶片賣給輝達的客戶，川普力挺的「貝比魯斯」得先過國會這一關",
-   "url": "https://www.thenewslens.com/article/271442",
-   "summary": "亞馬遜準備把自研AI晶片Trainium賣進別家機房，同一天川普在白宮力挺剛復職的黃仁勳。對手在市場搶客戶，輝達執行長的去留與晶片能賣給誰，卻由華府決定。",
-   "date": "2026-12-01T07:22:00.000Z",
-   "firstSeen": "2026-12-02T02:01:59.857Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqq1o",
-   "title": "西班牙大選變天、瑞典社民黨組閣失敗，歐盟左派政府為何幾乎「團滅」？",
-   "url": "https://www.thenewslens.com/article/271448",
-   "summary": "歐洲中間偏左政黨接連失去政權，分析認為，無法讓選民在生活中感受到具體的改善，左派陣營又日漸分裂，讓右派得以聯手極右派執政，歐盟內部的權力分布也隨之向中間偏右的歐洲人民黨傾斜。",
-   "date": "2026-12-01T07:21:00.000Z",
-   "firstSeen": "2026-12-02T02:01:59.857Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "192gvzd",
-   "title": "OpenAI 提出超级智能发展两项原则 主张建立行业共享安全标准",
-   "url": "https://www.pingwest.com/w/320077",
-   "summary": "OpenAI 近日发布文章，阐述该公司对超级智能发展的核心主张，提出两项塑造行业标准的基本原则，并呼吁各前沿实验室共同建立超级智能的通用安全规范。",
-   "date": null,
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192gvzc",
-   "title": "Anthropic 提出前沿 AI 监管框架并披露多项自愿安全措施",
-   "url": "https://www.pingwest.com/w/320076",
-   "summary": "Anthropic 首席执行官 Dario Amodei 近日发表署名文章，提出前沿 AI 监管政策框架，并披露公司已采取的一系列自愿性安全措施。",
-   "date": null,
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "1yvteqt",
-   "title": "Claude Dispatch 行動指揮功能停用，12 月 7 日起分階段由新版 Projects 接手",
-   "url": "https://www.inside.com.tw/article/43058-anthropic-retiring-claude-dispatch-december-7-projects-beta-copy-download-data",
-   "summary": "Anthropic 通知使用者將停用 Claude Dispatch，12 月 7 日起分階段關閉，並由新版 Projects 提供手機遠端傳訊息的功能，使用者需自行保存記憶與聊天紀錄。",
-   "date": "2026-12-01T07:12:00.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "INSIDE",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.inside.com.tw"
-  },
-  {
-   "id": "gm9m2d",
-   "title": "AI算力神話首現裂痕！GPU租賃價急挫 輝達晶片需求與定價權面臨考驗",
-   "url": "https://news.cnyes.com/news/id/6676632",
-   "summary": "GPU伺服器供應商忙清庫存，縮短交期、下調報價，3至5年租約價格已跌30%至40%。 Ornn數據顯示，11月8日至24日B200晶片時薪跌8.8%；Haight Street Compute撮合會賣方59%、買方23%。 租金走弱恐壓縮雲端業者利潤、延後下單，進一步影響英偉達成長與議價權。",
-   "date": "2026-12-01T07:10:11.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "aidewm",
-   "title": "零售信贷底层数据模型拆解：全业务实体、属性与关系，支撑贷前贷中贷后全链路落地",
-   "url": "https://www.woshipm.com/pd/6503048.html",
-   "summary": "零售信贷业务系统割裂、字段混乱、规则冲突？本文作为系列收官篇，深度拆解统一可复用的业务实体数据模型，覆盖客户、产品、账户、借据、担保组等核心实体，适配信用卡、自营贷、联合贷、抵押贷、金融租赁全场景，为贷前贷中贷后全链路智能化运营提供底层支撑。 本系列已循序渐进完成零售信贷全业务体系搭建，先后落地全品类资产认知、混合担保风险管控、全生命周期贷后运营三大核心板块，形成完整的业务方法论体系。 前三篇内容聚焦业务流程与运营规则，解决了“业务怎么做”的问题。本篇作为系列底层收官篇，深度下沉至数据底层，搭建统一、可复用、全覆盖、高适配的零售信贷业务实体数据模型，解决多业务系统割裂、字段混乱、规则冲突的行业",
-   "date": "2026-12-01T07:08:57.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "1xe5et",
-   "title": "Inside The Economist, Reach and Prospect magazine’s experiments with third-party newsletter platforms",
-   "url": "https://voices.media/inside-the-economist-reach-and-prospect-magazines-experiments-with-third-party-newsletter-platforms",
-   "summary": "Publishers and platforms haven’t always ‘played well’ together, but there are opportunities to reach new readers inside third-party ecosystems. Our … The post Inside The Economist, Reach and Prospect magazine’s experiments with third-party newsletter platforms appeared first on MediaVoices.",
-   "date": "2026-12-01T07:00:27.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "MEDIAVOICES",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://voices.media"
-  },
-  {
-   "id": "5fqnmh",
-   "title": "名字有「電」就環保？市售汽機車動力大拆解，別被「電驅、油電」話術騙了",
-   "url": "https://www.thenewslens.com/article/271184",
-   "summary": "車名有「電」，不代表電力是主要動力。電推、電驅機車本質仍是燃油機車，能效只比汽油版多7.6%；真正以電力取代燃油的，是純電動汽機車。",
-   "date": "2026-12-01T07:00:00.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "1bb2w6e",
-   "title": "French quantum startup Quandela raises €130M for fault-tolerant roadmap",
-   "url": "https://thenextweb.com/news/quandela-130m-fault-tolerant-quantum",
-   "summary": "French startup Quandela has raised €130 million to speed up its journey to a fault-tolerant quantum computer, one that catches and corrects its own errors as it runs. The round brings in new investors including Equans, Habert Dassault Finance, ALC Capital, Firgun Ventures, King William Street, and 5",
-   "date": "2026-12-01T07:00:00.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "TNW",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://thenextweb.com"
-  },
-  {
-   "id": "168dy97",
-   "title": "台積電下一戰是「記憶體牆」！光靠先進製程已不夠，王智立解析AI如何改寫晶圓代工模式",
-   "url": "https://www.bnext.com.tw/article/93287/bn374-tsmc-46-49",
-   "summary": "過去，半導體產業多由同一家公司包辦晶片設計與製造，台積電卻選擇專做晶圓代工，不與客戶競爭。如今，AI算力競賽會動搖它的商業模式嗎？",
-   "date": "2026-12-01T06:47:14.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "gm9ntq",
-   "title": "受晶片熱潮推動 南韓11月出口翻倍 創下歷史新高",
-   "url": "https://news.cnyes.com/news/id/6676866",
-   "summary": "南韓11月出口年增100.2%至1,216.4億美元，創單月新高，並連續18個月成長。 半導體出口暴增264.9%至629.8億美元、電腦增410.3%，AI基礎設施與資料中心需求帶動。 南韓11月貿易順差486.1億美元，對中國、美國、東南亞出口皆倍增。",
-   "date": "2026-12-01T06:40:06.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "acphn5",
-   "title": "a16z 合伙人复盘十年投资：因为太担心没壁垒，我们错过了太多好公司",
-   "url": "https://www.woshipm.com/chuangye/6503331.html",
-   "summary": "a16z 合伙人 Martin Casado 和经济学教授 Andrey Fradkin 聊了五十分钟，把「壁垒」这个词拆开：十年里因为太担心没壁垒，a16z 错过了 CoreWeave 和一批前沿模型公司。 这两年只要在硅谷听融资路演，几乎每一份 BP 里都会出现那几个熟悉的词：网络效应、数据飞轮、长期壁垒。投资人听完故事，最习惯反问的一句也是，如果明天巨头下场抄你，你靠什么守住江山？可你真把这把尺子拿去量 OpenAI、Anthropic 或者 CoreWeave，会发现它们在起步那几年，纸面上几乎全都不及格。模型隔几个月就被对手追平，算力谁有钱都能买，听起来哪一样都不够稳妥。 最近，a1",
-   "date": "2026-12-01T06:36:22.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "1sycbbi",
-   "title": "字节上线全模态音频模型Seed Audio 1.5，音频创作也终于迎来了它的Seedance。",
-   "url": "https://www.woshipm.com/ai/6503329.html",
-   "summary": "字节上线全模态音频模型 Seed Audio 1.5，视频、图片、文字都能当输入，一次生成对白、音效、配乐并原生分轨，最长六分钟。作者拿视频翻译、参考配音、音频分离三个场景实测了一遍。 昨天，字节正式上线了他们最新的音频模型，Seed Audio 1.5。 音频模型可能大家关注的不是很多，因为过去确实基本都是生成配音之类的，但这次这个模型，确实是一个断代的升级。 因为，这是字节第一个全模态的音频模型，在体验完以后，我愿尊称为，音频领域的Seedance，对做视频的小伙伴加持巨大。 真的，感觉自从今年2月Seedance之后，字节在多模态这块真的起飞了。。。 对比起上一代的1.0，这一代的See",
-   "date": "2026-12-01T06:31:01.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "17lfo99",
-   "title": "腾讯上线「WorkRally」硬刚即梦：视频生成0积分！",
-   "url": "https://www.woshipm.com/ai/6503319.html",
-   "summary": "腾讯把 WorkRally 从机构量产工具改成了所有创作者都能用的 AI 工作台，视频生成 0 积分。作者把腾讯和字节两边的时间线捋了一遍，用六个维度比了产品和流水线，说清硬刚到底硬在哪。 即梦一家独大很久了，腾讯终于把竞品搞出来了！ 但是，但是，把两家的动作捋一遍才发现，事情比“出个竞品”有意思得多：腾讯这颗子半年前就埋下了，最近升级完才面向所有创作者亮牌；字节那边也没闲着——两边其实都在往“一站式”卷！硬刚不是营销话术。 WorkRally 新用户也能申请体验积分把流水线跑一遍，即梦免费积分也能画图攒素材……主打一个，你站哪边？我建议先看完这篇再定。 它是个啥、能干啥、实操怎么跑、跟即梦比",
-   "date": "2026-12-01T06:29:19.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "933of3",
-   "title": "AI 设计之道：让界面走向“隐形”。",
-   "url": "https://www.woshipm.com/ucd/6503229.html",
-   "summary": "十多年前 Golden Krishna 写过一本书：最好的界面就是没有界面。作者啃完英文版，把里面「一切都可以用 App 解决吗」「让技术退到幕后」的观点，配上 CNN 标题、脚踢开后备箱、洗衣机面板这些案例重新讲了一遍，也给做 AI 界面的人提了个问题。 最近我读完了这本书：《The Best Interface is No Interface》，中文可译作《最好的界面就是没有界面》，作者是 Golden Krishna，曾在 Google 参与 Android 系统的设计工作。这本书出版于 2015 年，但放在十多年后今天，里面的一些观念依旧很有指导意义。 本书至今尚无中文译本，因此鲜少在",
-   "date": "2026-12-01T06:24:23.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "i652ui",
-   "title": "WorkBuddy上线「云电脑」，任务终于可多端同步了",
-   "url": "https://www.woshipm.com/ai/6503235.html",
-   "summary": "豆包工作、千问办公都上了云电脑，WorkBuddy 桌面端此前一直没有，APP 上跑的任务在电脑上看不到。现在桌面端的云电脑模式开始灰测，入口放在名称和版本号下方，和本地电脑并列切换，定时任务也留了云端位。文中拆了云电脑是什么、和本地有何区别。 相比豆包工作、千问办公。 WorkBuddy PC 版上一直少一个「云电脑」模式。 豆包工作，上线没多久后，就增加了「云电脑」。 千问办公上线没多久后，也加上了。 但是 WorkBuddy 「云电脑」模式，一直只存在 WorkBuddy APP 上。 WorkBuddy 桌面端，一直没有。 这就会导致一个问题，WorkBuddy APP 上使用云电脑执",
-   "date": "2026-12-01T06:23:01.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "dbrx6k",
-   "title": "台積電美國廠給她正職，她卻選擇來台灣！美籍實習生兩度進台積電，看見什麼彩蛋？",
-   "url": "https://www.bnext.com.tw/article/93274/tsmc-intern-isabella-scalia",
-   "summary": "曾在台積電亞利桑那州廠實習的白秀文，婉拒了當時的正職機會，直接飛來台灣深造。如今她進到新竹研發部門，這2次實習，對她有哪些不一樣的啟發？",
-   "date": "2026-12-01T06:22:12.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "10rn2yh",
-   "title": "Canadian government detects suspected AI-assisted cyberattack",
-   "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-   "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
-   "date": "2026-12-01T06:21:51.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "NPR",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.npr.org"
-  },
-  {
-   "id": "1ytoy7a",
-   "title": "AI 破解後量子加密基礎？Claude 協助發現晶格密碼學重大突破，比特幣與以太幣不受影響",
-   "url": "https://www.inside.com.tw/article/43057-anthropic-claude-lattice-cryptography-breakthrough-bitcoin-ethereum-safe",
-   "summary": "一篇由 Anthropic 的 Claude 協助產出的論文，指向晶格密碼學可能出現重大突破，至於加密貨幣，多位研究人員表示比特幣與以太幣不受影響。",
-   "date": "2026-12-01T06:20:00.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "INSIDE",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.inside.com.tw"
-  },
-  {
-   "id": "gm9nsw",
-   "title": "ChatGPT爆紅以來最大資金危機！傳OpenAI的200億美元融資遇阻 IPO推遲至明年上半年",
-   "url": "https://news.cnyes.com/news/id/6676859",
-   "summary": "Anthropic上月完成逾1000億美元IPO後，OpenAI投資人憂心估值與融資能力，上市計畫也延至明年上半年 OpenAI將募資目標自300億美元、1.4兆估值下修至200億、1.25兆，但仍難敲定 市場質疑OpenAI，Q3含股權激勵營運虧損約135億美元，高於Anthropic的5.67億",
-   "date": "2026-12-01T06:05:35.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "16bg8cf",
-   "title": "银行正加速上新大额存单",
-   "url": "https://www.huxiu.com/article/4909854.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/01/45363-prod-gptqnf-general-1-1796104808032.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>近日，中国人民银行公布《大额存单管理办法》，将个人大额存单门槛降至10万元并扩宽转让渠道。财联社记者了解到，近期以中小银行为代表",
-   "date": "2026-12-01T06:01:37.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "15o5fa6",
-   "title": "品胜召回近1.2万个充电宝、疑涉低价B级电芯，昔日巨头为何掉队？",
-   "url": "https://www.huxiu.com/article/4909853.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/01/45362-prod-db-general-1-1796104794362.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>“以前买充电宝看到品胜两个字，基本就不用再挑了，谁能想到现在连品胜也出问题了？”11月27日，深圳市市场监督管理局官网发布消息称，广东品",
-   "date": "2026-12-01T06:01:33.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1yher04",
-   "title": "Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm?",
-   "url": "https://www.searchenginejournal.com/remove-negative-search-results-erase-spa/594582",
-   "summary": "A client just sent you a link they want gone. Here's when to handle it yourself, when to call a lawyer, and more. The post Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm? appeared first on Search Engine Journal.",
-   "date": "2026-12-01T06:00:14.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "Search Engine Journal",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.searchenginejournal.com"
-  },
-  {
-   "id": "gm9nsv",
-   "title": "馬來西亞要求美方提供輝達AI晶片進口商名單 以配合落實出口管制",
-   "url": "https://news.cnyes.com/news/id/6676858",
-   "summary": "馬來西亞要求美方提供境內進口輝達AI晶片公司清單，稱有助執行先進技術流向管制。 部長Johari Abdul Ghani指馬國不清楚誰在進口晶片，盼供應商落實KYC並提供獲准採購名單。 美方已將7家涉轉移高階運算設備實體列入實體清單，馬國並禁資料中心業者向黑名單企業供租用或託管服務。",
-   "date": "2026-12-01T06:00:07.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "lbuaxk",
-   "title": "如何做【送礼场景】的生意增量？（2026年版）",
-   "url": "https://www.woshipm.com/operate/6503189.html",
-   "summary": "生意增长的底层公式是 GMV 等于购买人群乘购买频次乘客单价，送礼场景恰好能同时抬高这三个变量：买的人和用的人可以不是同一个，每个要表达心意的时刻都是一次购买契机，心意和面子又撑起了溢价空间。难点在于让送的人愿意买、收的人觉得好。 生意增长的底层公式是GMV=购买人群×购买频次×客单价。送礼场景，可以提升这三大关键变量。 送礼让更多人买，买的人和用的人可以不是同一个人，这就解决了用户增量的问题。 送礼让人多买，每一个需要表达心意的时刻（社交场景），都是一次购买契机，这样就解决了频次的问题。 送礼更容易让人花更多的钱，送礼送的是心意和面子，这就为产品溢价提高了上限。 但要提升这三大变量，就要解决",
-   "date": "2026-12-01T05:59:59.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "13q903f",
-   "title": "厉娜：网友催着签，又催着换",
-   "url": "https://www.huxiu.com/article/4909850.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/01/45360-prod-db-general-1-1796102735355.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>11月5日，厉娜发了一条微博：大家喊话的商务接到了。她手中的商务几乎都在断货，品牌方开始排队递合同，月内官宣的商务滚到了18个，从零食、",
-   "date": "2026-12-01T05:50:38.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1u72qls",
-   "title": "Amazon 借 AI 代理重做 Trainium 開發工具，拚 2027 年底對外賣晶片、挑戰 NVIDIA",
-   "url": "https://techorange.com/2026/12/01/amazon-chips-ai-nvidia",
-   "summary": "《Bloomberg》近日報導，Amazon 正準備把自研 AI 晶片賣給其他公司，與 NVIDIA 正面競爭。Amazon 執行長賈西（Andy Jassy）在 10 月的財報電話會議上，首度明確表示 Amazon 要打造規模達數十億美元、對外銷售自研 AI 晶片的事業，在此之前，賈西與其他高層都只曾暗示；創辦人貝佐斯（Jeff Bezos）則表示，這項業務很可能成為 Amazon 的第四根「支柱」，與 Prime 會員、線上市集及 Amazon Web Services（AWS）並列。 負責 Amazon 晶片與 AI 模型業務的 Peter DeSantis 接受《Bloomberg》訪",
-   "date": "2026-12-01T05:45:01.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "TechOrange",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://buzzorange.com/techorange/"
-  },
-  {
-   "id": "uqepgv",
-   "title": "WeatherBug Beat Its Revenue Forecast After Switching Its In-App Server Stack To GAM And Prebid",
-   "url": "https://www.adexchanger.com/publishers/weatherbug-beat-its-revenue-forecast-after-switching-its-in-app-server-stack-to-gam-and-prebid",
-   "summary": "Switching ad servers is a tall task for any publisher, particularly when making the switch is not their choice. For the past decade, WeatherBug used Xandr’s ad server and Xandr’s Prebid Server Premium (PSP) header-bidding wrapper to monetize its mobile weather forecasting app, said Catherine Beattie",
-   "date": "2026-12-01T05:35:57.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "AdExchanger",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.adexchanger.com"
-  },
-  {
-   "id": "14djt5o",
-   "title": "效率在狂奔，判断在原地——AI营销的能力边界，与那个没人愿意算的ROI悖论",
-   "url": "https://www.huxiu.com/article/4909851.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/01/45361-prod-gptqnf-general-1-1796103171192.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>这一段时间我在网络上看到很多营销机构把AI说的神乎其神，今天我写这篇文章来详细说明AI的优势与边界在哪里？助力国产品牌的崛起，使",
-   "date": "2026-12-01T05:34:47.000Z",
-   "firstSeen": "2026-12-01T07:17:47.403Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
   }
  ]
 };
