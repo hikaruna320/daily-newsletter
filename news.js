@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-15T08:08:09.480Z",
+ "generatedAt": "2026-12-15T08:23:15.527Z",
  "keepDays": 7,
  "sources": [
   {
@@ -147,15 +147,6 @@ window.NEWS_DATA = {
    "count": 10
   },
   {
-   "name": "The Media Copilot 電子報",
-   "tier": "A",
-   "lang": "en",
-   "feed": "https://mediacopilot.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403",
-   "count": 0
-  },
-  {
    "name": "TechOrange",
    "tier": "B",
    "lang": "zh-TW",
@@ -180,7 +171,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 32
+   "count": 31
   },
   {
    "name": "woshipm",
@@ -396,6 +387,11 @@ window.NEWS_DATA = {
    "name": "Press Gazette",
    "tier": "A",
    "note": "feed 存在但被 Cloudflare 擋"
+  },
+  {
+   "name": "The Media Copilot 電子報",
+   "tier": "A",
+   "note": "Substack 上的長篇專文，一週約 1~2 篇。從台灣連得上，但 GitHub 主機抓取一律 HTTP 403（Substack 擋機房 IP），2026-12-15 停用"
   },
   {
    "name": "天下雜誌",
@@ -617,8 +613,8 @@ window.NEWS_DATA = {
    "lang": "en",
    "site": "https://mediacopilot.substack.com",
    "feed": "https://mediacopilot.substack.com/feed",
-   "enabled": true,
-   "note": "Substack 上的長篇專文，一週約 1~2 篇"
+   "enabled": false,
+   "note": "Substack 上的長篇專文，一週約 1~2 篇。從台灣連得上，但 GitHub 主機抓取一律 HTTP 403（Substack 擋機房 IP），2026-12-15 停用"
   },
   {
    "tier": "B",
@@ -919,6 +915,30 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "193oxh8",
+   "title": "Foo Fighters, Weezer Celebrate at KROQ’s 35th Almost Acoustic Christmas",
+   "url": "https://www.hollywoodreporter.com/music/music-news/foo-fighters-weezer-sublime-almost-acoustic-christmas-1236777016",
+   "summary": "\"Last time we played this sh** was 20 f***ing years ago,\" Dave Grohl declared at the sold-out event that also featured Sublime, Interpol and Joyce Manor.",
+   "date": "2026-12-15T08:17:23.000Z",
+   "firstSeen": "2026-12-15T08:23:15.527Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "5fqsik",
+   "title": "200多名退伍榮民集資創辦，公館東南亞戲院為何以「東南亞」為名？",
+   "url": "https://www.thenewslens.com/article/271727",
+   "summary": "由200多位榮民共同出資、於1966年創立的公館東南亞戲院，曾為台北市二輪片龍頭之一，現因都更將拆除，為擁有一甲子歲月的文化地標劃下句點。",
+   "date": "2026-12-15T08:06:00.000Z",
+   "firstSeen": "2026-12-15T08:23:15.527Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
    "id": "1n4hk5m",
    "title": "不用 GPT-6.3 Astra 也能制作任意城市文旅宣传大片，提示词已就绪！",
    "url": "https://www.woshipm.com/ai/6510570.html",
@@ -1015,6 +1035,18 @@ window.NEWS_DATA = {
    "site": "https://www.bnext.com.tw"
   },
   {
+   "id": "18kkly",
+   "title": "“紧致提拉”的超声炮美容仪将归入三类医疗器械监管，几家欢喜几家愁？",
+   "url": "https://www.huxiu.com/article/4913652.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/15/47323-prod-db-general-1-1797320055880.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-15T07:37:58.000Z",
+   "firstSeen": "2026-12-15T08:23:15.527Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "1gwwl3a",
    "title": "引領公教體系擁抱 AI 浪潮！宏庭科技取得 Google Cloud 公部門與教育專業認證",
    "url": "https://www.inside.com.tw/article/43181-Microfusion%20Technology",
@@ -1039,6 +1071,18 @@ window.NEWS_DATA = {
    "site": "https://www.woshipm.com"
   },
   {
+   "id": "1migxdf",
+   "title": "宠物衣橱，卷进“高定圈”",
+   "url": "https://www.huxiu.com/article/4913613.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/15/5050-prod-db-general-1-1797318583883.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/a",
+   "date": "2026-12-15T07:27:11.000Z",
+   "firstSeen": "2026-12-15T08:23:15.527Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "gnmrrk",
    "title": "OpenAI推出Skydive功能 語音操控電腦速度提升最高26倍 遠勝人類手動操作",
    "url": "https://news.cnyes.com/news/id/6694060",
@@ -1051,6 +1095,18 @@ window.NEWS_DATA = {
    "site": "https://news.cnyes.com"
   },
   {
+   "id": "1isktwb",
+   "title": "字节跳动，招聘并购员工了",
+   "url": "https://www.huxiu.com/article/4913648.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/15/47320-prod-db-general-1-1797318918066.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-15T07:16:39.000Z",
+   "firstSeen": "2026-12-15T08:23:15.527Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "5fqsje",
    "title": "韓國砸2500億韓元推「全民AI」：國家隊扶植三大巨頭，爆紅新創Pickle卻遭封殺？",
    "url": "https://www.thenewslens.com/article/271734",
@@ -1061,6 +1117,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "1i5a0u2",
+   "title": "“神基”元启的未解之谜",
+   "url": "https://www.huxiu.com/article/4913647.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/15/47319-prod-db-general-1-1797318650614.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=",
+   "date": "2026-12-15T07:13:59.000Z",
+   "firstSeen": "2026-12-15T08:23:15.527Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "205rr8",
@@ -1085,6 +1153,30 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://buzzorange.com/techorange/"
+  },
+  {
+   "id": "1hhz7rt",
+   "title": "梁文锋，来抢机器人的饭碗了",
+   "url": "https://www.huxiu.com/article/4913646.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/15/47318-prod-db-general-1-1797318580560.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-15T07:11:20.000Z",
+   "firstSeen": "2026-12-15T08:23:15.527Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1guoepk",
+   "title": "Apple Watch，苹果第一个被抵制的AI 硬件",
+   "url": "https://www.huxiu.com/article/4913645.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/15/47317-prod-db-general-1-1797318552922.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-15T07:10:48.000Z",
+   "firstSeen": "2026-12-15T08:23:15.527Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "gnm4am",
@@ -1157,6 +1249,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.managertoday.com.tw"
+  },
+  {
+   "id": "9ob3a0",
+   "title": "融资数亿元，华为为何投一家做记忆的公司",
+   "url": "https://www.huxiu.com/article/4913078.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/13/100311235451.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/ai-article-audio/202612/15/p",
+   "date": "2026-12-15T06:44:22.000Z",
+   "firstSeen": "2026-12-15T08:23:15.527Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "1op74vb",
@@ -27005,90 +27109,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://mashdigi.com"
-  },
-  {
-   "id": "1ltvm2h",
-   "title": "中宠股份收监管警示函：7.55亿募资四年累计投入42%",
-   "url": "https://www.huxiu.com/article/4911819.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46376-prod-gptqnf-general-1-1796716570049.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>2026年12月4日，烟台中宠食品股份有限公司收到山东证监局出具的警示函。监管查明公司存在两项违规，一是部分关联交易未按规定履行",
-   "date": "2026-12-08T08:20:38.000Z",
-   "firstSeen": "2026-12-08T09:17:43.678Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "tnrrpu",
-   "title": "Italy’s economy minister compares big tech debt to the 2008 crisis",
-   "url": "https://thenextweb.com/news/giorgetti-tech-debt-2008-crisis",
-   "summary": "Italy’s economy minister has compared the debt that big tech companies are raising to fund AI with the waves of crisis that have previously spread from the United States. Reuters, which reported the remarks, read them as a reference to the subprime meltdown that set off the 2008 financial crisis. Gi",
-   "date": "2026-12-08T08:19:55.000Z",
-   "firstSeen": "2026-12-08T09:17:43.678Z",
-   "source": "TNW",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://thenextweb.com"
-  },
-  {
-   "id": "6v2l14",
-   "title": "再见，加速派：我已经看不清2029年以后的样子",
-   "url": "https://www.huxiu.com/article/4911827.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46379-prod-gptqnf-general-1-1796717643970.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>看不清的202912月7日，a16z的录音棚里，坐在对面的客人叫萨姆·奥特曼。这位把“加速”两个字刻进信仰的OpenAI掌门人，",
-   "date": "2026-12-08T08:16:23.000Z",
-   "firstSeen": "2026-12-08T09:17:43.678Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "49vcs4",
-   "title": "今年AI行业投资的钱都去哪儿了",
-   "url": "https://www.huxiu.com/article/4911823.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/4662-prod-gptqnf-general-1-1796716842557.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>昨天群里大家聊到说，今年 AI 赛道体感上挺冷清的，国内好像没啥大融资。其实今年冒出来三个新晋独角兽，都偏 neolab 路线，钱",
-   "date": "2026-12-08T08:13:59.000Z",
-   "firstSeen": "2026-12-08T09:17:43.678Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1f6afgz",
-   "title": "车企收钱、用户背锅：智驾，德不配位的尴尬",
-   "url": "https://www.huxiu.com/article/4911741.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/08/144227855281.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure>2026年的最后一个月，#多家车企智驾要收费了#冲上热搜。乍看之下，买断的、订阅的与继续免费的，已然形成一次明显的商业模式分流。但是，仔细看背后的利益纠纷点，这件事就拧巴了：软件订阅的利润记在",
-   "date": "2026-12-08T08:13:06.000Z",
-   "firstSeen": "2026-12-08T09:17:43.678Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "5kgywm",
-   "title": "唯一入选《自然》2026年度科学人物的中国人，黄燕萍到底发现了个啥？",
-   "url": "https://www.huxiu.com/article/4911825.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46378-prod-db-general-1-1796717254855.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>今天，《自然》杂志公布年度十大科学人物，十位中有一位中国科学家：中国科学院高能物理研究所研究员黄燕萍，报道给她的称呼是“胶球猎人”。黄燕",
-   "date": "2026-12-08T08:09:12.000Z",
-   "firstSeen": "2026-12-08T09:17:43.678Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "4x65ud",
-   "title": "市场将迎“超级星期三”",
-   "url": "https://www.huxiu.com/article/4911824.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/08/46377-prod-db-general-1-1796717254270.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>对于过去两个交易日市值剧烈蒸发、股价累计重挫逾13%的英伟达而言，眼下正陷入一场前所未有的“生死时速”。据知名海外科技媒体Semafor",
-   "date": "2026-12-08T08:09:05.000Z",
-   "firstSeen": "2026-12-08T09:17:43.678Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
   }
  ]
 };
