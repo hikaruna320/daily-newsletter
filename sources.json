@@ -5,7 +5,7 @@
     { "tier": "S", "name": "Reuters Institute", "lang": "en", "site": "https://reutersinstitute.politics.ox.ac.uk", "feed": "https://reutersinstitute.politics.ox.ac.uk/rss.xml", "enabled": true, "note": "" },
     { "tier": "S", "name": "NiemanLab", "lang": "en", "site": "https://www.niemanlab.org", "feed": "https://www.niemanlab.org/feed/", "enabled": true, "note": "" },
     { "tier": "S", "name": "INMA", "lang": "en", "site": "https://www.inma.org", "feed": "", "enabled": false, "note": "找不到 RSS" },
-    { "tier": "S", "name": "Taiwan Publisher Group", "lang": "zh-TW", "site": "https://publishergroup.tw", "feed": "https://publishergroup.tw/rss/", "enabled": true, "note": 週一的 TPG 週刊＋不定期長文專欄" },
+    { "tier": "S", "name": "Taiwan Publisher Group", "lang": "zh-TW", "site": "https://publishergroup.tw", "feed": "https://publishergroup.tw/rss/", "enabled": true, "note": "Ghost 官方 feed，約每週 2 篇（週一的 TPG 週刊＋不定期長文專欄）。全文免費，「登入／訂閱」只是頁首選單（2026-12-15 抽 5 篇確認）" },
     { "tier": "A", "name": "INSIDE", "lang": "zh-TW", "site": "https://www.inside.com.tw", "feed": "https://www.inside.com.tw/feed/rss", "enabled": true, "note": "" },
     { "tier": "A", "name": "Excellent", "lang": "zh-TW", "site": "https://www.feja.org.tw", "feed": "https://www.feja.org.tw/feed/", "enabled": true, "note": "" },
     { "tier": "A", "name": "數位時代", "lang": "zh-TW", "site": "https://www.bnext.com.tw", "feed": "https://rss.bnextmedia.com.tw/feed/bnext", "enabled": true, "note": "官方 feed，一次只給 3 篇、約涵蓋 40 小時，量少屬正常" },
