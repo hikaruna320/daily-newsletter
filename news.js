@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-15T07:57:36.590Z",
+ "generatedAt": "2026-12-15T08:08:09.480Z",
  "keepDays": 7,
  "sources": [
   {
@@ -28,6 +28,15 @@ window.NEWS_DATA = {
    "ok": true,
    "error": null,
    "count": 30
+  },
+  {
+   "name": "Taiwan Publisher Group",
+   "tier": "S",
+   "lang": "zh-TW",
+   "feed": "https://publishergroup.tw/rss/",
+   "ok": true,
+   "error": null,
+   "count": 15
   },
   {
    "name": "INSIDE",
@@ -460,6 +469,15 @@ window.NEWS_DATA = {
    "feed": "",
    "enabled": false,
    "note": "找不到 RSS"
+  },
+  {
+   "tier": "S",
+   "name": "Taiwan Publisher Group",
+   "lang": "zh-TW",
+   "site": "https://publishergroup.tw",
+   "feed": "https://publishergroup.tw/rss/",
+   "enabled": true,
+   "note": "Ghost 官方 feed，約每週 2 篇（週一的 TPG 週刊＋不定期長文專欄）。全文免費，「登入／訂閱」只是頁首選單（2026-12-15 抽 5 篇確認）"
   },
   {
    "tier": "A",
@@ -901,6 +919,78 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "1n4hk5m",
+   "title": "不用 GPT-6.3 Astra 也能制作任意城市文旅宣传大片，提示词已就绪！",
+   "url": "https://www.woshipm.com/ai/6510570.html",
+   "summary": "GPT-6.3 Astra 做城市文旅宣传片火了，其实不调用视频生成模型也能做：用 Gemini 出静帧，配合 Nano Banana 和 Qwen 写提示词，再用代码完成运动、特效、字幕和配乐，文中给出了完整提示词。 没想到 GPT-6.3 Astra 最出圈的能力是制作城市文旅宣传大片 很多城市的视频都上了热门，大家先欣赏几个 这种视频怎么制作的呢？ 首先排除调用视频生成模型 GPT-6.3 Astra 自然不在话下，它可以纯代码+调用 GPT Image 搞定 但这也不是 GPT-6.3 Astra 专属，毕竟这玩意能力强，但是我的 Plus 属实额度不够 上午干完活儿，再去尝试的时候，",
+   "date": "2026-12-15T08:02:05.000Z",
+   "firstSeen": "2026-12-15T08:08:09.480Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "gnmrti",
+   "title": "AI時代為何還要用底片？柯達重啟「微縮膠卷」搶攻實體備份商機 股價自宣布復產以來漲20%",
+   "url": "https://news.cnyes.com/news/id/6694084",
+   "summary": "柯達宣布2027年重推微縮膠卷，搭配數位儲存協助機構保護檔案、防範AI駭客與資料遺失。 微縮膠卷約2023年停產後因數位威脅升高重新生產，將透過英國Genus重新推出。 消息帶動柯達股價周一漲11.4%至9.17美元，今年來轉漲8.4%，市場也重新檢視資安支出。",
+   "date": "2026-12-15T08:01:15.000Z",
+   "firstSeen": "2026-12-15T08:08:09.480Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "12s28gf",
+   "title": "‘Sunshine Girls’ Review: Netflix’s Thoroughly Generic Coming-of-Age Microdrama",
+   "url": "https://www.hollywoodreporter.com/tv/tv-reviews/sunshine-girls-review-netflix-1236776613",
+   "summary": "Working with 15-minute running times, Rob Fishman and Nuria Anson tell the story of three teen girls starting high school in California.",
+   "date": "2026-12-15T08:01:00.000Z",
+   "firstSeen": "2026-12-15T08:08:09.480Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "15ndrgv",
+   "title": "26倍提速接管键鼠，OpenAI发布 Skydive让ChatGPT实时操作电脑",
+   "url": "https://www.woshipm.com/ai/6510566.html",
+   "summary": "12 月 15 日凌晨 OpenAI 发布电脑操控功能 Skydive：用户只需说出需求，ChatGPT 就能看着屏幕切换应用、写邮件、改图表，甚至在 Adobe Illustrator 里画图，演示中一次点击从 4.66 秒缩到 178 毫秒。 “影响最深远的技术，往往是那些消失于无形的技术。它们融入日常生活的肌理，直至我们再也无法将二者区分开来。”——马克·韦瑟，《21世纪的计算机》 北京时间 12 月 15 日凌晨，OpenAI 发布了电脑操控功能 Skydive。在 Mac 上，用户只需说出需求，ChatGPT 就能看着屏幕切换应用、写邮件、改图表，甚至在 Adobe Illustra",
+   "date": "2026-12-15T07:58:58.000Z",
+   "firstSeen": "2026-12-15T08:08:09.480Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "156v013",
+   "title": "用 AI 裁掉全部产品经理后，他们又开始招人了",
+   "url": "https://www.woshipm.com/pmd/6510558.html",
+   "summary": "AI 能写 PRD、画原型、做竞品分析，于是一些管理者开始动起裁掉产品团队的念头。可真把 AI 放进业务流程后才逐渐意识到，产品经理的价值从来不只是写文档、画原型和整理需求，还有判断与担当。 AI 最擅长的事情，是让你以为自己不再需要人。直到你发现，真正的问题根本不是执行效率。 前段时间，一个话题引起了不少互联网从业者的关注： 用 AI 裁掉全部产品经理后，他们又开始招人了。 乍一听，这似乎是一个有点讽刺的故事。 过去，老板觉得产品经理写 PRD、画原型、整理需求、跟进开发，工作流程繁琐，效率也不够高。 现在有了 AI。 给它一段需求描述，它能生成产品方案；给它一个业务场景，它能输出用户画像；",
+   "date": "2026-12-15T07:56:02.000Z",
+   "firstSeen": "2026-12-15T08:08:09.480Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "emolqr",
+   "title": "6.3 Astra 下场做视频，Seedance 要迎来寒冬了吗？",
+   "url": "https://www.woshipm.com/ai/6510588.html",
+   "summary": "6.3 Astra 不会画画，却在抖音短视频赛道杀疯了。它不生成像素，而是当导演：写分镜、调工具、审片返工，靠 Persistent 模式连轴转打磨成片。当“小模型+文字理解”把成本压到脚底板，专业视频模型 Seedance 们的好日子还能撑多久？ 在上一篇聊 6.3 Astra 写 Blender 代码、给机械臂当大脑的文章里，我原本觉得这波更新主要是在三维工程和具身智能圈子里热闹一下。 结果这阵子晚上刷抖音，发现它在短视频这边闹出来的动静一点也不小：刷着刷着就能碰上好几条标着 6.3 全程做出来的视频。 让我意外的是，这批片子真不像以前那种一眼假的 AI 流水线货。节奏卡得很紧，哪句词配什",
+   "date": "2026-12-15T07:51:32.000Z",
+   "firstSeen": "2026-12-15T08:08:09.480Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
    "id": "gnmsk5",
    "title": "台積電2029先進封裝路線圖拆解：SRAM儲存頻寬最高提升830倍 封裝競賽成AI算力新戰場",
    "url": "https://news.cnyes.com/news/id/6694146",
@@ -983,6 +1073,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "1hhi0n9",
+   "title": "SIRAYA 攜手 Dify、Arize AI、TiDB、RisingWave，拆解 AI Agent 從 POC 到量產的關鍵",
+   "url": "https://techorange.com/2026/12/15/siraya-dify-arize-tidb-risingwave-ai-agent",
+   "summary": "五大國際 AI 大廠解密 AI Agent 應用：從 Workflow、AI 控制層到即時資料層 日前新加坡 AI 公司 SIRAYA 以 AI Agent 為主題，邀請四大國際 AI 公司 Dify、Arize AI、TiDB、RisingWave，舉辦「AI Agent 從 0 到 100 的量產實戰」技術研討會，共同拆解 POC 後最容易卡關的成本、品質與資料三道關卡。 Dify：Agentic Workflow 上線三條件，可預期、可稽核、AI 與資料自主 Dify Regional Manager Alvin Wu 把 Agent 分成兩種：一種是個人 AI Agent，由使用者下指",
+   "date": "2026-12-15T07:11:23.000Z",
+   "firstSeen": "2026-12-15T08:08:09.480Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
   },
   {
    "id": "gnm4am",
@@ -7081,6 +7183,18 @@ window.NEWS_DATA = {
    "site": "https://www.thenewslens.com"
   },
   {
+   "id": "1jlzowm",
+   "title": "Muse 進台灣只到購物車：AI 代理人下單後，誰付錢給 Meta？",
+   "url": "https://publishergroup.tw/meta-muse-taiwan-agent-commerce-fees",
+   "summary": "Muse 12 月 10 日在台灣上線，目前只做到購物車，還不經手付款。在美國，AI 代理人購物已出現不同拆帳方向：Meta 要向商家收交易費，費率尚未公布。Shopify 說商家透過 Meta 結帳不另收費，也在測試付佣金給 AI 代理人開發者，商家可再加碼。台灣商家該先盤點平台預設值與合作條款。",
+   "date": "2026-12-14T05:00:00.000Z",
+   "firstSeen": "2026-12-15T08:08:09.480Z",
+   "source": "Taiwan Publisher Group",
+   "tier": "S",
+   "lang": "zh-TW",
+   "site": "https://publishergroup.tw"
+  },
+  {
    "id": "1yeb4xn",
    "title": "英伟达，转向海外GPU只租不卖模式",
    "url": "https://www.huxiu.com/article/4913279.html",
@@ -8003,6 +8117,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://buzzorange.com/techorange/"
+  },
+  {
+   "id": "17qsm4d",
+   "title": "TPG 週刊 Issue 248 - Meta Zero 之後，留住讀者的是習慣",
+   "url": "https://publishergroup.tw/tpg-weekly-issue-248",
+   "summary": "讀者有沒有不經過 Facebook、不經過 Google，也會直接來看媒體的理由？如果答案只有即時新聞與社群貼文，那正是最依賴平台分發的內容。每家發布商都該找出能讓讀者養成習慣的那一件事。平台流量歸零之後，留得住的只有習慣。",
+   "date": "2026-12-14T00:00:00.000Z",
+   "firstSeen": "2026-12-15T08:08:09.480Z",
+   "source": "Taiwan Publisher Group",
+   "tier": "S",
+   "lang": "zh-TW",
+   "site": "https://publishergroup.tw"
   },
   {
    "id": "5fqrp5",
@@ -26963,78 +27089,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "nech3s",
-   "title": "圖解｜麥肯錫14項技術趨勢：從機器人、半導體到電力，企業導入實體AI前要先評估什麼？",
-   "url": "https://www.bnext.com.tw/article/93402/mckinsey-technology-trends-outlook-2026-physical-ai",
-   "summary": "麥肯錫《2026年技術趨勢展望》指出科技主軸轉向實體世界，機器人採用度僅2分、特定應用半導體達4分，電力與最佳化人才成AI落地瓶頸。",
-   "date": "2026-12-08T08:07:21.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "15rt68f",
-   "title": "我才不是大肥鱼——一个B站直播弹幕助手的诞生",
-   "url": "https://www.woshipm.com/ai/6507119.html",
-   "summary": "当AI从提示词工程进化到Agent，产品经理的核心价值不再是调模型，而是定义边界。作者用53轮迭代、10.6万字日志，亲手打造了一个B站弹幕助手，通过“三道闸”设计让AI学会“该闭嘴时闭嘴”。本文不仅复盘了从技术验证到体验打磨的全过程，更分享了AI应用层PM如何用分层策略将不确定性包装成可控，以及如何验收AI的产出。 AI 在我脑海里，一直都是复联里面 JARVIS 的那种形象，只要 Tony 说一句话，JARVIS 就开始响应，摆弄机械臂，协调各种设备，完成工作。 23 年开始，AI 进入对话提示词工程，编辑、运营可以用它们来生成质量不错的文案，网文写手可以用它来快速完成文章写作，甚至拼多多",
-   "date": "2026-12-08T08:04:09.000Z",
-   "firstSeen": "2026-12-08T09:17:43.678Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "1op74x7",
-   "title": "誰說年輕人不看書？連虧 15 年的誠品，誠品 29 歲以下購書暴增 24%、賣破千萬冊創紀錄",
-   "url": "https://www.managertoday.com.tw/articles/view/73544",
-   "summary": "誠品創下成立37年來的新紀錄，銷量首度突破1000萬冊。面對出版不景氣，誠品如何逆勢增加銷量？",
-   "date": "2026-12-08T08:03:23.000Z",
-   "firstSeen": "2026-12-08T09:17:43.678Z",
-   "source": "經理人",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.managertoday.com.tw"
-  },
-  {
-   "id": "1mh07ze",
-   "title": "Megaport pauses trading as a security incident hits its cloud unit",
-   "url": "https://thenextweb.com/news/megaport-trading-halt-latitude-security-incident",
-   "summary": "Megaport asked the Australian stock exchange to pause trading in its shares on Tuesday, after a security incident hit Latitude.sh, the cloud platform it bought last year to anchor its AI cloud push. The Brisbane company, founded in 2013 by Bevan Slattery, filed the request at 1:26pm local time, pend",
-   "date": "2026-12-08T08:03:03.000Z",
-   "firstSeen": "2026-12-08T09:17:43.678Z",
-   "source": "TNW",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://thenextweb.com"
-  },
-  {
-   "id": "sxs8tx",
-   "title": "QT Sense and DeepCyte to test AI toxicity predictions in live cells",
-   "url": "https://thenextweb.com/news/qt-sense-deepcyte-ai-toxicity-predictions-live-cells",
-   "summary": "QT Sense and DeepCyte will combine live readings from inside human cells with AI to check whether drug safety predictions hold up. The Dutch quantum sensing startup and the US AI toxicology company announced the research collaboration on Tuesday. They want the paired readings to become a benchmark f",
-   "date": "2026-12-08T08:00:20.000Z",
-   "firstSeen": "2026-12-08T09:17:43.678Z",
-   "source": "TNW",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://thenextweb.com"
-  },
-  {
-   "id": "1zzggh",
-   "title": "換AI工具不必從頭教起！輝達、OpenAI、微軟與Notion聯手推「可互通情境」標準",
-   "url": "https://www.bnext.com.tw/article/93400/nvidia-openai-microsoft-notion-interoperable-context",
-   "summary": "輝達、OpenAI、微軟與Notion發公開信，承諾擴大支援「可互通情境」標準，讓指令、技能與知識庫能跨AI代理共用，降低換工具重教成本。",
-   "date": "2026-12-08T07:59:32.000Z",
-   "firstSeen": "2026-12-08T09:17:43.678Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
   }
  ]
 };
