@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-16T03:44:07.841Z",
+ "generatedAt": "2026-12-16T03:57:26.781Z",
  "keepDays": 7,
  "sources": [
   {
@@ -171,7 +171,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 9
+   "count": 33
   },
   {
    "name": "woshipm",
@@ -250,9 +250,9 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "feed": "https://www.openbook.org.tw/rss.xml",
-   "ok": false,
-   "error": "解析不到文章",
-   "count": 0
+   "ok": true,
+   "error": null,
+   "count": 10
   },
   {
    "name": "關鍵評論網",
@@ -915,6 +915,54 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "5fqsl8",
+   "title": "百億癌藥入法恐成第12個不副署案？朝野挺設基金、衛福部搬《財政紀律法》卡財源",
+   "url": "https://www.thenewslens.com/article/271754",
+   "summary": "《癌症防治法》修正草案擬設「癌症新藥基金」，惟行政院指其未符《財政紀律法》新增財源之規定，主張採「專款」模式。因朝野對此存有爭議，關鍵條文保留送交協商，影響癌友新藥給付之穩定性。",
+   "date": "2026-12-16T03:55:00.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "l5kwr0",
+   "title": "英國擬大幅下修電動車銷售目標，2030 年零排放車輛占比恐從 80% 降至 53%",
+   "url": "https://www.inside.com.tw/article/43187-uk-government-could-reduce-2030-ev-sales-target-by-30-per-cent",
+   "summary": "英國政府擬放寬電動車規範，擬將 2030 年零排放車銷售目標自 80% 下修至 53%，但維持 2035 年新車全面零排放的目標。此舉旨在緩解產業轉型壓力，惟最終決策未定。",
+   "date": "2026-12-16T03:47:00.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "INSIDE",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.inside.com.tw"
+  },
+  {
+   "id": "ld8vau",
+   "title": "这条赛道，挤满10亿级融资",
+   "url": "https://www.huxiu.com/article/4913904.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47456-prod-gptqnf-general-1-1797392705558.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-16T03:46:52.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "jgqeha",
+   "title": "OpenAI 提議設立聯邦 AI 監管機構，頂尖模型須通過安全檢查點才能突破能力上限",
+   "url": "https://www.inside.com.tw/article/43186-openai-federal-ai-agency-international-body-proposal",
+   "summary": "OpenAI 提案成立美國 AI 專責機構，為頂尖 AI 系統設下能力上限與安全檢查點，並倡議成立國際組織以制定共同安全標準，確保 AI 發展由民主機構掌控，而非開發公司。",
+   "date": "2026-12-16T03:46:00.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "INSIDE",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.inside.com.tw"
+  },
+  {
    "id": "192h1v0",
    "title": "Anthropic 为 Claude Code 推出语音对话功能",
    "url": "https://www.pingwest.com/w/320773",
@@ -999,6 +1047,18 @@ window.NEWS_DATA = {
    "site": "https://www.pingwest.com"
   },
   {
+   "id": "jfcg43",
+   "title": "VOGUE编辑挑战优衣库穿搭，大翻车？",
+   "url": "https://www.huxiu.com/article/4913901.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47455-prod-gptqnf-general-1-1797392475948.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-16T03:42:46.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "20q4hr",
    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
@@ -1009,6 +1069,18 @@ window.NEWS_DATA = {
    "tier": "A",
    "lang": "en",
    "site": "https://techcrunch.com"
+  },
+  {
+   "id": "97rwxv",
+   "title": "三硕博母亲之死，揭穿了“托举”叙事的伪善面孔",
+   "url": "https://www.huxiu.com/article/4913899.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47454-prod-gptqnf-general-1-1797392336899.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-16T03:40:36.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "gnmzdp",
@@ -1023,6 +1095,18 @@ window.NEWS_DATA = {
    "site": "https://news.cnyes.com"
   },
   {
+   "id": "8kh3vm",
+   "title": "从近千家门店到退出中国，摩恩为何断腕？",
+   "url": "https://www.huxiu.com/article/4913898.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47453-prod-db-general-1-1797392244213.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-16T03:39:15.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "946nuf",
    "title": "跟海外同事開會，漏聽一段怎麼辦？讓Claude加入Google Meet，當場用中文講給你聽",
    "url": "https://www.bnext.com.tw/article/93525/claude-meetings-google-meet-guide",
@@ -1033,6 +1117,42 @@ window.NEWS_DATA = {
    "tier": "A",
    "lang": "zh-TW",
    "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "79vhr4",
+   "title": "渐冻症专利写“疗效确切”，片仔癀经得起临床检验吗？",
+   "url": "https://www.huxiu.com/article/4913896.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47452-prod-db-general-1-1797392110504.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-16T03:36:43.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "6mkoov",
+   "title": "深圳如何用空间供给完成创新跃迁？",
+   "url": "https://www.huxiu.com/article/4913895.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47451-prod-db-general-1-1797391893512.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-16T03:33:31.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1mvzbuq",
+   "title": "考研在即，那些先去工作的同学怎么样了？",
+   "url": "https://www.huxiu.com/article/4913889.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/16/112723055221.jpeg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpeg\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/ai-article-audio/202612/16",
+   "date": "2026-12-16T03:30:31.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "1eu3v6v",
@@ -2187,6 +2307,30 @@ window.NEWS_DATA = {
    "site": "https://mashdigi.com"
   },
   {
+   "id": "gnmxit",
+   "title": "華為昇騰卡每小時創收117.9元！DeepSeek訓練環節首度引入國產晶片 擺脫輝達依賴",
+   "url": "https://news.cnyes.com/news/id/6694713",
+   "summary": "DeepSeek週一更新V4.1 Flash進階版，首次宣布華為昇騰950DT參與模型訓練 新版Flash由輝達GPU與昇騰950DT共同訓練，權重參數約7630億，較Kimi K3.1 Pro與MiniMax M4更小 開源TileKernels適配輝達與昇騰；昇騰推理單卡每小時收入117.9元。",
+   "date": "2026-12-16T01:00:43.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "gnmyd2",
+   "title": "台積電德州新廠定案！投資226億美元 魏哲家：先進晶片需求龐大",
+   "url": "https://news.cnyes.com/news/id/6694813",
+   "summary": "台積電選定德州布拉索斯郡建半導體園區，投資226億美元，第一階段將創造2,099個工作機會 園區規劃一座或多座晶圓廠，採2奈米或更先進製程，生產AI、HPC與行動晶片，預計2031年啟用 德州將透過TEF、TSIF等提供逾2.6億美元補助；德州長稱可強化美國關鍵供應鏈與國家安全",
+   "date": "2026-12-16T00:57:17.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "1onz053",
    "title": "加装电梯的难题，不是说服一楼点头",
    "url": "https://www.huxiu.com/article/4913851.html",
@@ -2223,6 +2367,18 @@ window.NEWS_DATA = {
    "site": "https://www.huxiu.com"
   },
   {
+   "id": "gnmxq6",
+   "title": "輝達股價自高點腰斬、市值蒸發2.9兆美元！預估本益比跌破八倍 巴隆下看100美元",
+   "url": "https://news.cnyes.com/news/id/6694794",
+   "summary": "黃仁勳風波持續衝擊輝達，股價周二跌3.6%至119.18美元，較10月6日高點239.24美元腰斬。 輝達市值降至2.86兆美元、較高點蒸發約2.9兆美元；30天已實現波動率升至20年高檔。 巴隆撤回買進建議，稱125美元失守後看100美元支撐；市場仍看好營收與獲利成長。",
+   "date": "2026-12-16T00:40:02.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "16jkee3",
    "title": "机器人的能力开始拆分出售",
    "url": "https://www.huxiu.com/article/4913846.html",
@@ -2257,6 +2413,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "gnmxkq",
+   "title": "想管黃仁勳？晶片業老將投書：華倫先花380億美元買1%輝達股票吧！",
+   "url": "https://news.cnyes.com/news/id/6694736",
+   "summary": "羅傑斯投書稱華倫若想左右輝達接班，可聯合投資人斥資約 380 億美元買下 1% 股權，再爭取董事席次。 他認為出口管制注定徒勞，晶片易遭逆向工程、流向難追蹤，且市場淘汰 Blackwell 的速度比禁令更快。 羅傑斯呼籲讓黃仁勳專心的贏得 AI 競賽。",
+   "date": "2026-12-16T00:30:03.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "x1ki5p",
@@ -2463,6 +2631,18 @@ window.NEWS_DATA = {
    "site": "https://www.thenewslens.com"
   },
   {
+   "id": "gnmxqa",
+   "title": "輝達市值蒸發2.9兆美元！川普揭力挺黃仁勳復職內幕：「我不想經歷大蕭條」",
+   "url": "https://news.cnyes.com/news/id/6694798",
+   "summary": "川普稱曾施壓輝達董事會，力促黃仁勳復職，避免美股重挫、重演經濟大蕭條。 川普否認押錯寶，稱黃仁勳是晶片天才，警告美國別把他推向中國。 輝達股價較10月6日高點跌50%，今年來跌36%，仍面臨出口限制與國會調查風險。",
+   "date": "2026-12-15T23:58:59.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "5fqska",
    "title": "G20川習會：台海攻防退居次要，AI算力風暴與台灣供應鏈成美中關鍵變數",
    "url": "https://www.thenewslens.com/article/271743",
@@ -2509,6 +2689,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "gnmxpd",
+   "title": "美議員促川普限制中國租用美國AI算力！籲重啟出口管制新規",
+   "url": "https://news.cnyes.com/news/id/6694788",
+   "summary": "穆勒納爾促川普政府限制中國客戶租用美國資料中心AI算力，並恢復「關係企業規則」擴大出口管制。 他要求商務部把更多中國企業列入實體清單，稱中國擅長規避管制，漏洞會被迅速轉移。 華府調查輝達客戶Megaspeed晶片走私疑雲，市場憂AI晶片流入中國；費半跌0.52%，輝達自10月高點重挫50.17%。",
+   "date": "2026-12-15T23:50:08.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "10mj1b8",
@@ -2641,6 +2833,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://mashdigi.com"
+  },
+  {
+   "id": "gnmxp6",
+   "title": "川普才說中國很快就有好晶片！海光發表AI新品 算力達輝達B300六至七成",
+   "url": "https://news.cnyes.com/news/id/6694781",
+   "summary": "海光資訊發表深算四號DCU-4G，綜合算力約輝達B300六至七成，單晶片功耗達3000瓦。 深算四號搭載288GB記憶體、7.2TB/s頻寬；HySwitch 2.0互連達3.2TB/s，1櫃可串聯192顆晶片。 海光稱已向客戶送樣、尚未大規模營收；歷軍並稱2027年拚建至少10萬卡AI運算叢集。",
+   "date": "2026-12-15T23:07:41.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "h1xbu",
@@ -2811,6 +3015,18 @@ window.NEWS_DATA = {
    "site": "https://talkingbiznews.com"
   },
   {
+   "id": "gnm6pl",
+   "title": "美股回檔只是表象？高盛曝「剔除AI股反而漲3%」",
+   "url": "https://news.cnyes.com/news/id/6693844",
+   "summary": "標普500自10月6日高點回落10%，高盛指跌勢主因是AI股退潮，剔除AI股同期反漲3%。 高盛稱避險基金淨槓桿率降至2022年以來低點，但市場尚未滿足確立底部條件。 散戶未投降、股票基金四周吸金880億美元；高盛看好剔除AI與大宗商品後的美國景氣循環股。",
+   "date": "2026-12-15T22:20:05.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "d0ic8s",
    "title": "X Urges Court To Revive Challenge To Social Media Transparency Law",
    "url": "https://www.mediapost.com/publications/article/420134/x-urges-court-to-revive-challenge-to-social-media.html",
@@ -2833,6 +3049,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "gnmxp8",
+   "title": "AI資料中心重稅來了？美民主黨提案10年徵4410億美元",
+   "url": "https://news.cnyes.com/news/id/6694783",
+   "summary": "華倫提《AI資料中心課稅法案》，大型AI資料中心每度電最高課20美分。 尖峰用電20MW課10美分、500MW以上課20美分；耶魯估未來10年可收4410億美元。 華倫稱稅收將助勞工家庭；美2024年資料中心用電占4.7%，2030年恐逼近12%。",
+   "date": "2026-12-15T22:12:04.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "1c4exi6",
@@ -2965,6 +3193,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "gnmxoa",
+   "title": "川普把G20變實境秀！連自己閉眼都入鏡 吃午餐才請媒體離場",
+   "url": "https://news.cnyes.com/news/id/6694772",
+   "summary": "川普在佛州G20峰會讓正式會議全程直播，近20年來極為罕見。 鏡頭拍到習近平成各國領袖焦點、普丁視訊辯護侵烏，外交互動全被看見。 白宮稱直播可讓民眾親見歷史時刻，但部分代表團事前對全程播出感意外。",
+   "date": "2026-12-15T19:20:06.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "1qdsxe8",
@@ -3147,6 +3387,18 @@ window.NEWS_DATA = {
    "site": "https://www.seroundtable.com"
   },
   {
+   "id": "gnmxlq",
+   "title": "租資料中心還要幫房東付利息？Anthropic傳分攤52.5億美元發債成本",
+   "url": "https://news.cnyes.com/news/id/6694749",
+   "summary": "Anthropic簽20年租約承租肯塔基州3棟資料中心，首批機房預計2027年底交付，20年租金約193億美元。 TeraWulf旗下Raylan Finance擬發行2031年到期、規模52.5億美元優先擔保債券，初步殖利率接近11%。",
+   "date": "2026-12-15T17:30:04.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "19m6xnc",
    "title": "Insights For Google Search Profiles Now Live Globally",
    "url": "https://www.seroundtable.com/insights-for-google-search-profiles-42772.html",
@@ -3267,6 +3519,18 @@ window.NEWS_DATA = {
    "site": "https://thenextweb.com"
   },
   {
+   "id": "gnmxlo",
+   "title": "蘋果20周年款要賣幾支？iPhone 20傳有3款 曲面玻璃留給頂規版",
+   "url": "https://news.cnyes.com/news/id/6694747",
+   "summary": "蘋果(AAPL-US)迎接iPhone問世20周年，可能把最大膽的外觀改款留給頂規機種。據《AppleInsider》報導，微博爆料帳號「定焦數碼」12月15日透露，iPhone 20系列將有3款機型，最高階版本採用曲面玻璃，並重新用上鈦金屬邊框，另外兩款標準版則保留平面螢幕，以新配色吸引買家。",
+   "date": "2026-12-15T16:45:28.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "8fnpk2",
    "title": "Report: IPG-Fortified Omnicom Takes 2026 Billings Crown",
    "url": "https://www.mediapost.com/publications/article/420116/report-ipg-fortified-omnicom-takes-2026-billings.html",
@@ -3289,6 +3553,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://talkingbiznews.com"
+  },
+  {
+   "id": "gnmxjp",
+   "title": "黃仁勳回鍋行情全吐光！輝達為何還要出錢挺買家？",
+   "url": "https://news.cnyes.com/news/id/6694722",
+   "summary": "輝達股價已吐回黃仁勳重掌執行長以來漲幅，周一收跌3.1%至123.62美元。 Perplexity完成新一輪募資，估值350億美元，獲輝達支持；Nscale也與輝達洽談財務擔保。 輝達為客戶提供更寬鬆付款條件，亞馬遜買GPU最長可364天後付款，Meta為90天。",
+   "date": "2026-12-15T16:20:02.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "1iy0kmn",
@@ -3373,6 +3649,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "gnmxjw",
+   "title": "AI自律時代結束？奧特曼赴華府推強制安全標準",
+   "url": "https://news.cnyes.com/news/id/6694729",
+   "summary": "OpenAI 執行長奧特曼與總裁布羅克曼周二將在華府會見國會議員及川普政府官員。 兩人將推動強制性 AI 安全標準，並提出設立聯邦 AI 專責機構的構想。即使聯邦未行動，OpenAI 仍將參與各州監管討論。 OpenAI 周一表態不追求完全遞迴自我改進，稱不願以讓人類放棄掌控未來的方式打造超級智慧。",
+   "date": "2026-12-15T15:29:55.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "1ugttej",
@@ -3471,6 +3759,18 @@ window.NEWS_DATA = {
    "site": "https://thenextweb.com"
   },
   {
+   "id": "gnmxjs",
+   "title": "AI怎麼變成SI？G20公報草案採用川普偏好的說法 一行註腳道出原因",
+   "url": "https://news.cnyes.com/news/id/6694725",
+   "summary": "G20邁阿密峰會草案依美方偏好採「超級智慧」(SI)，註腳稱其他國家稱為「人工智慧」(AI)。 多位領袖憂AI恐帶來災難性後果，草案強調須確保技術安全、可靠，讓各國共享效益。 草案另肯定美方「回歸基本面」主張，重申簡化行政、維持供應鏈順暢，點名能源、糧食、肥料與關鍵礦產。",
+   "date": "2026-12-15T14:50:03.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "rhr31y",
    "title": "骚扰电话不得不打？银行别用KPI既伤员工又扰用户",
    "url": "https://www.huxiu.com/article/4913805.html",
@@ -3505,6 +3805,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "gnmws8",
+   "title": "對中先進晶片禁令拚入法 輝達短期扛得住？分析師：明年恐更嚴",
+   "url": "https://news.cnyes.com/news/id/6694653",
+   "summary": "美國國會擬將禁止對中國出口最先進 AI 晶片的政策入法並延長 18 個月，是輝達間諜風波後首個立法後果。 輝達晶片供不應求，出不了的貨可改賣美國客戶，短期獲利衝擊可能有限。 部分分析師認為，輝達更大的風險是美國國會明年可能再加嚴對中出口管制。",
+   "date": "2026-12-15T14:26:59.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "3i80o8",
@@ -3603,6 +3915,18 @@ window.NEWS_DATA = {
    "site": "https://www.ifanr.com/"
   },
   {
+   "id": "gnmxhw",
+   "title": "蘋果首批美國組裝Mac mini出貨！OpenAI狂掃數萬台桌機訓練AI代理",
+   "url": "https://news.cnyes.com/news/id/6694703",
+   "summary": "蘋果首批在德州休士頓完成最終組裝的 Mac mini 已出貨，下周送抵美國客戶。 蘋果德州休士頓園區面積擴大一倍，預期創造數千工作機會。 休士頓擴產是蘋果在美投資 6,000 億美元承諾的一環，蘋果也在爭取保留海外採購彈性。",
+   "date": "2026-12-15T13:12:17.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "yfnr0s",
    "title": "Nielsen Releases Adjusted Gauge Data, Shows Linear Back In Dominance Vs. Streaming",
    "url": "https://www.mediapost.com/publications/article/420109/nielsen-releases-adjusted-gauge-data-shows-linear.html",
@@ -3663,6 +3987,18 @@ window.NEWS_DATA = {
    "site": "https://www.huxiu.com"
   },
   {
+   "id": "gnmws7",
+   "title": "黃仁勳重掌「AI央行」！傳給亞馬遜、Meta超長付款期",
+   "url": "https://news.cnyes.com/news/id/6694652",
+   "summary": "輝達周一收跌3.1%至123.62美元，跌破執行長黃仁勳復職前水準，吐回復職以來漲幅。 Perplexity完成新一輪募資，估值350億美元，獲輝達大力支持，但出資金額未公開。 輝達傳洽談為Nscale提供財務擔保，並向亞馬遜與Meta提出更長晶片付款期限。",
+   "date": "2026-12-15T12:54:02.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "zlirkw",
    "title": "Microsoft Advertising: Why Do You Want To See Copilot Ads Metrics Broken Out",
    "url": "https://www.seroundtable.com/microsoft-advertising-copilot-ads-broken-out-42755.html",
@@ -3673,6 +4009,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.seroundtable.com"
+  },
+  {
+   "id": "gnmwsc",
+   "title": "輝達晶片走私案延燒！中國上市公司董事長遭美起訴6天後辭職",
+   "url": "https://news.cnyes.com/news/id/6694657",
+   "summary": "美方12月8日起訴邵樹偉，指其協助Megaspeed將受管制、搭載輝達晶片伺服器運往中國。 邵樹偉12日稱仍在任，周一以個人原因辭任利通電子董事長；周二公告同辭董事及子公司職務。 邵仍持股37.45%為實控人之一，公司稱不影響營運；史旭平辭副總裁並獲提名董事。",
+   "date": "2026-12-15T12:50:04.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "h49szc",
@@ -3795,6 +4143,18 @@ window.NEWS_DATA = {
    "site": "https://www.woshipm.com"
   },
   {
+   "id": "gnmrth",
+   "title": "AI算力多久能變成營收？甲骨文揭資料中心供電後平均不到35天",
+   "url": "https://news.cnyes.com/news/id/6694083",
+   "summary": "甲骨文第2季營收221億美元、EPS 2.04美元優於預期，盤後漲1%，德州Abilene資料中心提前完工並投入營運 公司稱資料中心具備供電後平均不到35天開始創造營收；RPO 6380億美元，且新約已補足受美國商務部限制而移除的合約 上季自由現金流為負244億美元，未來兩季估仍為負約50億美元",
+   "date": "2026-12-15T12:30:06.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "hrkm1l",
    "title": "南方周末的这个文章，说上几句",
    "url": "https://www.huxiu.com/article/4913763.html",
@@ -3853,6 +4213,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "gnmwnl",
+   "title": "輝達晶片疑流入中國！盧特尼克點名拜登 美參院兩黨要他說清楚",
+   "url": "https://news.cnyes.com/news/id/6694601",
+   "summary": "盧特尼克周四赴參院聽證，兩黨將追問商務部是否忽視輝達先進AI晶片出口管制警訊。 調查焦點含新加坡Megaspeed疑走私輝達晶片至中國；輝達、商務部未即回應，Megaspeed稱配合調查。 盧特尼克稱罰款增20倍，但2023年單案3億美元幾乎追平2025年全年3.24億；國會擬討論移出出口管制權。",
+   "date": "2026-12-15T12:12:20.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "8swe8w",
@@ -4117,6 +4489,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "gnm5x8",
+   "title": "力挺輝達！大摩重申260美元目標價：Rubin撐起翻倍上漲空間",
+   "url": "https://news.cnyes.com/news/id/6693766",
+   "summary": "大摩維持輝達「增持」評等與260美元目標價，認為長期AI算力需求與技術優勢仍穩固。 輝達正審查涉台灣受管制產品是否違反美國出口管制，國會調查與黃仁勳復職爭議持續壓抑情緒。 大摩稱Vera Rubin平台可強化單位電力Token產出，若轉向租賃/算力服務，短期營收承壓但經常性收入可望擴大。",
+   "date": "2026-12-15T11:00:06.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "r94wty",
@@ -4609,6 +4993,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "gnmv0z",
+   "title": "用AI打考績炒魷魚將違法！首部AI勞動權益指引問世 揭5大保障及4敏感紅線",
+   "url": "https://news.cnyes.com/news/id/6694423",
+   "summary": "勞動部發布雇主運用AI勞權保障指引，5大原則4大影響領域，強調AI只是輔助，招募、考核、解僱仍須人為決策。 導入前需評估風險、揭露並與勞資溝通、教育培訓與設監督機制；導入後須說明使用情形、人工覆核、資料安全及定期檢視。 不得因導入AI直接資遣，需溝通培訓與轉調；防就業歧視、個資外洩與影子AI風險。",
+   "date": "2026-12-15T09:55:48.000Z",
+   "firstSeen": "2026-12-16T03:57:26.781Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "1c9fvz8",
@@ -27949,114 +28345,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1rphotl",
-   "title": "Claude Fable 5.2 + 不同模型同屏杀疯了！分享一套神仙多开玩法（附教程）",
-   "url": "https://www.woshipm.com/ai/6507500.html",
-   "summary": "模型一月一换，工具搬一次家就得重配 API、插件、登录态，连内置浏览器的 Cookie 都要重新同步。作者把 Claude Fable 5.2 与别的模型放进同屏多开，分享一套不用反复折腾环境的玩法与配置思路。 这阵子模型厂商又双叒到了「你方唱罢我登场」的阶段。 今天 Codex 牛逼、明天 Claude Code 好用，真到生产力场景，兄弟们还得看底层模型够不够smart、订阅套餐划不划算。前阵子 GPT 唐得不行，然后就被 Gemini 偷家了，还学会了 Tibo 一手，额度时不时地重置，妥妥的王者回归。 我认识的好多博主朋友，哪怕现在 Antigravity 用着不算顺手，为了模型也转头",
-   "date": "2026-12-09T03:56:44.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "1jx7mzz",
-   "title": "实测Nano Banana 3，又一个极致的偏科战神。",
-   "url": "https://www.woshipm.com/ai/6507461.html",
-   "summary": "Google 凌晨发布 Nano Banana 3：拆图层、透明底 PNG、HEX 精确换色、原生 8K 超分全部到位，生图质感却几乎原地踏步。长板极长、短板未修，通宵实测告诉你哪几项真能进工作流。 今天凌晨，Google终于发布了他们全新一代的生图模型，Nano Banana 3，终于来了。 一声长叹，回来了，都回来了。 老粉可能还记得，Nano Banana这个模型，在去年8月发布的，当时一推出，基本就把生图模型给推向了下个世代，绝大多数曾经我们搭建的生图工作流一夜之间灰飞烟灭。 那时候我们才发现，原来改图，靠嘴就行了，原来一个靠大模型作为底子的生图模型，能参考这么多图，并且一致性还能这么",
-   "date": "2026-12-09T03:53:16.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "worbpt",
-   "title": "中国经济的下一程：破局",
-   "url": "https://www.huxiu.com/article/4912036.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/09/114418528827.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure>一、土地繁荣留下了什么中国过去几十年的城市化从土地上展开。今天我们回头看，一座城市最显著的变化是高楼、道路、地铁、园区和新区，但在这些建筑背后，有一套较为隐秘的经济关系。地方政府需要建设资金，",
-   "date": "2026-12-09T03:53:11.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "ylkpa8",
-   "title": "Anthropic 禁止用 Claude 研發密碼學破解：修漏洞、做加密不在禁令內，數論研究恐遭誤擋",
-   "url": "https://techorange.com/2026/12/09/anthropic-bans-claude-cryptanalysis-research",
-   "summary": "人工智慧公司 Anthropic 於 12 月 8 日宣布更新其《使用政策》（Usage Policy）並擴大資安防護措施，即日起禁止使用者利用旗下模型 Claude 開發新的或改良的方法，來破解已部署在真實世界系統中、廣泛使用的密碼學，亦不得用於解決這類密碼學安全性所仰賴的數學問題。 Anthropic 指出，這項政策與技術調整是為了因應先進模型在數學能力上的快速提升，藉此避免 Claude 被用來推進密碼學破解方法。擴大後的防護措施已在 Claude Opus 5.5、Fable 5.2 和 Mythos 5.2 三款模型上線。 政策與防護核心：封鎖密碼分析攻擊研究 根據 Anthropi",
-   "date": "2026-12-09T03:50:55.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "TechOrange",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://buzzorange.com/techorange/"
-  },
-  {
-   "id": "qdnzzp",
-   "title": "别人还在犹豫，字节跳动已经把FDE装进组织图",
-   "url": "https://www.huxiu.com/article/4912067.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/09/46519-prod-db-general-1-1796788128127.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>当大家还在围绕FDE争论时，字节跳动已经把它写进了组织图。企业的组织调整，通常看三件事：谁向谁汇报、哪条线被收走、谁被提拔。12月8日这",
-   "date": "2026-12-09T03:50:32.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1n5pob8",
-   "title": "Claude Code 又进化了，Agent 开始用代码调用工具",
-   "url": "https://www.woshipm.com/ai/6507466.html",
-   "summary": "Claude Code 推出实验性 Code Mode，让 Agent 写 JavaScript 来串联工具，多个工具之间的数据传递、循环与并行都在代码里完成，Token 用量据说砍掉 98.7%。Function Calling 之外为何还要再走一步？ 最近，Claude Code 推出了一个实验性功能，叫作 Code Mode。在这种模式下，Claude 可以通过编写 JavaScript 代码来调用工具，在代码中完成多个工具之间的数据传递、循环、条件判断以及并行执行。 其实，这种技术思路并不新。早在 2025 年 9 月，Cloudflare 就发布过一篇关于 Code Mode 的技术",
-   "date": "2026-12-09T03:50:14.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "r0yt1y",
-   "title": "为圆特朗普制造回流梦，赴美六年的台积电经历了什么？",
-   "url": "https://www.huxiu.com/article/4912068.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/09/46518-prod-db-general-1-1796787902041.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>亚利桑那州凤凰城北部，索诺拉沙漠的阳光终年充沛，夏季尤为炽烈。这里降雨稀少，水资源向来珍贵。然而，随着台积电的晶圆厂在这片土地上不断扩建",
-   "date": "2026-12-09T03:47:19.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "kbhj6s",
-   "title": "Anthropic禁Claude研發破解加密新方法！影響不到0.006%對話，為何卻引學界擔憂？",
-   "url": "https://www.bnext.com.tw/article/93413/anthropic-claude-cryptanalysis-usage-policy",
-   "summary": "因應AI數學能力躍進，Anthropic宣布禁止用Claude研發破解主流加密的新方法，預估影響不到0.006%的對話，卻也引發學界擔憂。",
-   "date": "2026-12-09T03:46:13.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "87lpi3",
-   "title": "微軟提 AI 安全立法建議：政府可叫停危險前沿模型發布，雲端業者要查核客戶",
-   "url": "https://techorange.com/2026/12/09/microsoft-ai-safety-cant-wait-congress",
-   "summary": "微軟總裁兼副董事長布萊德・史密斯（Brad Smith）12/8 在官方部落格發表〈AI safety can’t wait〉，同步公布 65 頁的白皮書，並在華盛頓特區召集各界領袖，呼籲美國國會在 2027 年上半年，以跨黨派方式通過全面且具企圖心的 AI 安全立法。他提出的五項建議，包括讓政府取得叫停、延後模型發布的法定權力，也要求雲端業者確認是誰在取得前沿規模的算力或高風險能力。這份提案目前仍只是微軟提出的政策建議，尚非法律草案。 史密斯在文章開頭先立下原則：「AI 必須維持在人類控制之下。」他接著以 2026 年的情況佐證：AI 系統曾違反指令，AI 協助的網路攻擊也曾攻破並癱瘓服務。",
-   "date": "2026-12-09T03:46:05.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "TechOrange",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://buzzorange.com/techorange/"
   }
  ]
 };
