@@ -137,7 +137,10 @@
     </div>
 
     <div>
-      <h3 class="text-[11px] tracking-label mb-2" style="color:var(--muted);">發送順序 — 拖曳或用 ▲▼ 調整</h3>
+      <div class="flex items-center justify-between gap-2 mb-2">
+        <h3 class="text-[11px] tracking-label" style="color:var(--muted);">發送順序 — 從蒐集台送來時會自動排序，也可拖曳或用 ▲▼ 調整</h3>
+        <button id="ruleSortBtn" type="button" class="text-xs px-2 py-1" style="border:2px solid var(--ink);" title="語文（繁中 → 簡中 → 外文）→ 同媒體入選篇數（多 → 少）→ 時間（新 → 舊）">⇅ 依規則排序</button>
+      </div>
       <div id="selectedList" class="space-y-2" style="border:2px dashed var(--ink);padding:.6rem;min-height:70px;"></div>
     </div>
   </section>
@@ -422,6 +425,53 @@ function renderSelectedList() {
     });
   });
 }
+
+// ═══ 依規則排序 ═══
+// 跟每日選稿 Skill 同一套規則，三個因素依序比較：
+//   1. 語文：繁體中文 → 簡體中文 → 外文
+//   2. 數量：這次入選篇數多的媒體 → 只入選 1 篇的媒體（同一媒體的文章排在一起）
+//   3. 時間：新 → 舊（發布時間；沒有的話用第一次被蒐集台抓到的時間）
+// 從蒐集台送來的文章會帶 lang 和 time；手動新增或舊版留下的沒有，就用標題猜語文、時間當最舊。
+const SIMPLIFIED_HINT = /[这们为说时会发经过对现与关应开问从个产业实东车门书长见电动头脑网络数据营销报导买卖传闻读宝样还给让认识进运选边达远连钱铁队陆难题风飞馆]/;
+function langRank(n) {
+  let lang = n.lang || '';
+  if (!lang) {
+    const t = n.title || '';
+    lang = /[一-鿿]/.test(t) ? (SIMPLIFIED_HINT.test(t) ? 'zh-CN' : 'zh-TW') : 'en';
+  }
+  if (lang === 'zh-TW') return 0;
+  if (lang === 'zh-CN') return 1;
+  return 2;
+}
+function timeOf(n) {
+  const t = Date.parse(n.time || '');
+  return isNaN(t) ? 0 : t;
+}
+function ruleSortSelected() {
+  const items = selectedIds.map(id => newsData.find(n => n.id === id)).filter(Boolean);
+  const count = {}, newest = {};
+  items.forEach(n => {
+    count[n.media] = (count[n.media] || 0) + 1;
+    newest[n.media] = Math.max(newest[n.media] || 0, timeOf(n));
+  });
+  items.sort((a, b) =>
+    langRank(a) - langRank(b) ||
+    count[b.media] - count[a.media] ||
+    // 同篇數的不同媒體：最新一篇比較新的媒體在前，同媒體的文章不會被拆開
+    newest[b.media] - newest[a.media] ||
+    String(a.media).localeCompare(String(b.media)) ||
+    timeOf(b) - timeOf(a));
+  selectedIds = items.map(n => n.id);
+  // 新聞清單也照同樣順序：已勾選的在前，未勾選的維持原順序接在後面
+  const rest = newsData.filter(n => !selectedIds.includes(n.id));
+  newsData = [...items, ...rest];
+}
+document.getElementById('ruleSortBtn').addEventListener('click', () => {
+  if (selectedIds.length < 2) return;
+  ruleSortSelected();
+  saveState();
+  renderNewsList(); renderSelectedList(); renderPromptPreview();
+});
 
 // ═══ 新增新聞 ═══
 function guessMediaFromUrl(url) {
@@ -929,6 +979,13 @@ document.getElementById('copyFinalBtn').addEventListener('click', async () => {
 // ═══ 初始化 ═══
 loadState();
 if (clearedOldData) document.getElementById('dailyResetMsg').classList.remove('hidden');
+// 蒐集台剛送新文章過來：照規則自動排一次。之後手動拖曳的順序不會被覆蓋
+try {
+  if (localStorage.getItem('udn_nl_autosort') === '1') {
+    localStorage.removeItem('udn_nl_autosort');
+    if (selectedIds.length > 1) { ruleSortSelected(); saveState(); }
+  }
+} catch {}
 renderNewsList();
 renderSelectedList();
 renderPromptPreview();

@@ -208,10 +208,15 @@
   <div class="max-w-[1000px] mx-auto px-5 py-3 flex items-center gap-3 flex-wrap">
     <span id="trayCount" class="font-bold"></span>
     <span class="flex-1"></span>
+    <button id="topBtn" type="button" class="btn btn-paper text-sm" title="回到最上面">↑ TOP</button>
     <button id="clearSelBtn" class="btn btn-paper text-sm">清除選取</button>
     <button id="sendBtn" class="btn btn-blue text-sm">↗ 加入電子報工作台</button>
   </div>
 </div>
+<!-- 還沒勾選任何新聞時底部選取列不會出現，所以另外放一顆浮動的 TOP，捲下去才顯示 -->
+<!-- 顯示／隱藏和定位都寫在 style 裡，不靠 Tailwind：Tailwind 從 CDN 載入，萬一沒載到，
+     class 的 hidden 會失效，畫面上就會同時出現兩顆 TOP -->
+<button id="topFloat" type="button" class="btn btn-paper text-sm" style="position:fixed;right:20px;bottom:20px;z-index:40;display:none;" title="回到最上面">↑ TOP</button>
 
 <script src="news.js" onerror="window.__newsLoadFailed=true"></script>
 <script>
@@ -382,10 +387,27 @@ function render() {
 
 function renderTray() {
   const tray = document.getElementById('tray');
-  if (selected.size === 0) { tray.classList.add('hidden'); return; }
+  if (selected.size === 0) { tray.classList.add('hidden'); updateTopFloat(); return; }
   tray.classList.remove('hidden');
   document.getElementById('trayCount').textContent = `已選 ${selected.size} 篇`;
+  updateTopFloat();
 }
+
+// ═══ 回到最上面 ═══
+// 底部選取列出現時用列上的 TOP；沒有選取列時，捲超過一個畫面高度的三分之一才顯示浮動 TOP
+function goTop() {
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+}
+function updateTopFloat() {
+  // 看選取列「實際上」有沒有顯示，不只看 class，這樣兩顆 TOP 永遠不會同時出現
+  const trayShown = getComputedStyle(document.getElementById('tray')).display !== 'none';
+  const show = !trayShown && window.scrollY > window.innerHeight / 3;
+  document.getElementById('topFloat').style.display = show ? '' : 'none';
+}
+document.getElementById('topBtn').addEventListener('click', goTop);
+document.getElementById('topFloat').addEventListener('click', goTop);
+window.addEventListener('scroll', updateTopFloat, { passive: true });
 
 function renderStatus() {
   if (!DATA) return;
@@ -429,10 +451,13 @@ function sendToNewsletter() {
     if (newsData.some(n => n.url === it.url)) { skipped++; return; }
     // id 格式與電子報工作台的 uid() 一致
     const id = 'id-' + Math.random().toString(36).slice(2, 10);
-    newsData.push({ id, media: it.source, title: it.title, url: it.url });
+    // lang 和 time 給工作台排序用（語文 → 同媒體入選篇數 → 時間新到舊）
+    newsData.push({ id, media: it.source, title: it.title, url: it.url, lang: it.lang || '', time: it.date || it.firstSeen || '' });
     nlSelected.push(id);
     added++;
   });
+  // 通知工作台：有新文章進來，開啟時照規則自動排序一次
+  if (added > 0) { try { localStorage.setItem('udn_nl_autosort', '1'); } catch {} }
 
   try {
     localStorage.setItem(LS_NEWSDATA, JSON.stringify(newsData));
