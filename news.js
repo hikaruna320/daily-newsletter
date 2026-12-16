@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-16T04:14:13.997Z",
+ "generatedAt": "2026-12-16T05:30:38.433Z",
  "keepDays": 7,
  "sources": [
   {
@@ -16,9 +16,9 @@ window.NEWS_DATA = {
    "tier": "S",
    "lang": "en",
    "feed": "https://reutersinstitute.politics.ox.ac.uk/rss.xml",
-   "ok": false,
-   "error": "fetch failed",
-   "count": 0
+   "ok": true,
+   "error": null,
+   "count": 10
   },
   {
    "name": "NiemanLab",
@@ -63,7 +63,7 @@ window.NEWS_DATA = {
    "feed": "https://rss.bnextmedia.com.tw/feed/bnext",
    "ok": true,
    "error": null,
-   "count": 5
+   "count": 7
   },
   {
    "name": "虎嗅网",
@@ -160,9 +160,9 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "feed": "https://mashdigi.com/feed/",
-   "ok": false,
-   "error": "HTTP 415",
-   "count": 0
+   "ok": true,
+   "error": null,
+   "count": 10
   },
   {
    "name": "鉅亨網",
@@ -270,7 +270,7 @@ window.NEWS_DATA = {
    "feed": "https://www.managertoday.com.tw/rss",
    "ok": true,
    "error": null,
-   "count": 3
+   "count": 4
   },
   {
    "name": "品玩",
@@ -349,9 +349,9 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "feed": "https://voices.media/feed/",
-   "ok": false,
-   "error": "HTTP 415",
-   "count": 0
+   "ok": true,
+   "error": null,
+   "count": 30
   },
   {
    "name": "LatAm Journalism Review",
@@ -915,6 +915,234 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "16f0ipz",
+   "title": "國泰CUBE卡2027權益｜全聯、7-11改方案，想拿回饋怎麼刷？懶人包一次看",
+   "url": "https://www.bnext.com.tw/article/93530/cathay-cube-card-2027-h1-benefits",
+   "summary": "國泰世華CUBE卡公布2027年上半年權益，玩數位、趣旅行、集精選、全支付4大方案調整指定通路，本文一次整理相關調整細節。",
+   "date": "2026-12-16T05:16:02.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "kp8mzo",
+   "title": "They See Me Pre-Rollin‘ (They Hatin‘); Meta’s Agentic Shopping Subsidies",
+   "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-16122026",
+   "summary": "Nobody Wants This Roblox is rolling out pre-roll ads, and developers are rolling their eyes. Earlier this week, the online gaming platform announced that it was introducing pre-roll ads, initially just to a small number of users playing free-to-play games. The ads will be skippable after five second",
+   "date": "2026-12-16T05:03:33.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "AdExchanger",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.adexchanger.com"
+  },
+  {
+   "id": "z9xglh",
+   "title": "SAG-AFTRA Members Ratify 2026 Netflix Agreements for Increased Residuals",
+   "url": "https://www.thewrap.com/industry-news/labor-unions/sag-aftra-members-ratify-2026-netflix-agreements-for-increased-residuals",
+   "summary": "The agreements deliver an estimated $33 million in increased residuals The post SAG-AFTRA Members Ratify 2026 Netflix Agreements for Increased Residuals appeared first on TheWrap.",
+   "date": "2026-12-16T05:01:59.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "yv9k3w",
+   "title": "Marketers seeking distinctive ads mull limits of creator-led production",
+   "url": "https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production",
+   "summary": "Brands are paying more for creators to produce their ads, but can they balance the hands-off approach recommended for influencers with the need for consistent, distinctive branding in creative?",
+   "date": "2026-12-16T05:01:00.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "Digiday",
+   "tier": "A",
+   "lang": "en",
+   "site": "https://digiday.com"
+  },
+  {
+   "id": "swoexn",
+   "title": "Why Dentsu’s iProspect sees PMPs taking 70% of programmatic spend for some clients",
+   "url": "https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients",
+   "summary": "Sell-side decisioning is starting to speed things up and Dentsu’s iProspect plans to go a lot further on it next year,",
+   "date": "2026-12-16T05:01:00.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "Digiday",
+   "tier": "A",
+   "lang": "en",
+   "site": "https://digiday.com"
+  },
+  {
+   "id": "1qq37x5",
+   "title": "The retail winners and losers of the U.S. housing market crisis",
+   "url": "https://digiday.com/marketing/the-retail-winners-and-losers-of-the-us-housing-market-crisis",
+   "summary": "The National Association of Retailers reported that November sales of previously owned homes fell 6.2% month over month.",
+   "date": "2026-12-16T05:01:00.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "Digiday",
+   "tier": "A",
+   "lang": "en",
+   "site": "https://digiday.com"
+  },
+  {
+   "id": "5fqsim",
+   "title": "美中貿易休戰，AI安全不能休兵：從G20川習互動，看台灣的下一張AI王牌",
+   "url": "https://www.thenewslens.com/article/271729",
+   "summary": "川普在G20拋出AI安全護欄之問，習近平未回應。關稅可談、AI安全難換，台灣除了造晶片，更應建立驗證AI行為的能力與產業。",
+   "date": "2026-12-16T05:00:00.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "gnnjee",
+   "title": "美銀12月調查：全球基金經理人逆勢增配股票 AI泡沫成頭號尾部風險",
+   "url": "https://news.cnyes.com/news/id/6695029",
+   "summary": "56%基金經理預期未來半年至少一家超大規模雲端商將削減AI資本支出，較10月30%明顯升高 12月受訪者股票淨超配升至51%，偏好美股與新興市場；全球半導體股最擁擠交易占比降至24%，美元做多登頂 基金經理現金部位降至3.5%觸發美銀賣出訊號，Michael Hartnett稱風險資產調整恐未結束",
+   "date": "2026-12-16T04:52:34.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "u7pi14",
+   "title": "台積電德州新廠拍板！投資226億美元落腳布拉索斯郡，初步規畫1座2奈米廠",
+   "url": "https://www.bnext.com.tw/article/93524/tsmc-texas-brazos-county-2nm-fab",
+   "summary": "台積電選定德州布拉索斯郡設廠，預計投資226億美元，初步規畫興建1座2奈米廠。德州提供逾2.61億美元補助，學區已通過減稅協議，郡稅減免仍待表決。",
+   "date": "2026-12-16T04:36:55.000Z",
+   "firstSeen": "2026-12-16T04:14:13.997Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "pnzaj1",
+   "title": "Intern Claims She Had Affair With Ethan Klein That Ended H3 Podcast",
+   "url": "https://www.thewrap.com/culture-lifestyle/culture/tamara-joseph-ethan-klein-affair-ended-h3-podcast",
+   "summary": "\"I am ashamed of what happened with Ethan, but I am not a monster,\" writes Tamara Joseph The post Intern Claims She Had Affair With Ethan Klein That Ended H3 Podcast appeared first on TheWrap.",
+   "date": "2026-12-16T04:34:49.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "6gx4x8",
+   "title": "Hollywood’s Most Notable Deaths of 2026",
+   "url": "https://www.hollywoodreporter.com/lists/notable-deaths-2026-hollywood-entertainment",
+   "summary": "Dolly Parton, Patrick Stewart, Catherine O’Hara, Tim Curry, James Van Der Beek, Robert Duvall, Eric Dane, James Tolkan and Michael Caine are among the entertainment legends the industry lost this year.",
+   "date": "2026-12-16T04:33:56.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "jv91vu",
+   "title": "台股「鬼故事」愈多，愈容易跌過頭？富邦投顧看2027年高點上看5萬5，點名8大選股方向",
+   "url": "https://www.bnext.com.tw/article/93529/taiwan-stock-2027-outlook-fubon-55000-eight-sectors",
+   "summary": "Fed升息壓抑股市，富邦投顧董事長陳奕光仍看好AI效益與資金動能，估2027年台股高點上看5萬5，點名AI資安、太空衛星等8大選股方向。",
+   "date": "2026-12-16T04:25:54.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "15fjw8l",
+   "title": "610亿美元估值，Anduril靠什么赚钱",
+   "url": "https://www.huxiu.com/article/4913912.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47463-prod-db-general-1-1797394906852.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-16T04:24:24.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "j1iw51",
+   "title": "從公開資料挖出獨家故事：數據報導的實戰方法論",
+   "url": "https://feja.org.tw/84399",
+   "summary": "在公開資料庫日益普及的今天，政治獻金、公司登記、政府標案與立法院議事紀錄早已人人可查。然而，當資料不再稀缺，媒體該如何從大家手裡都有的素材中，挖出別人沒看見的深度報導？",
+   "date": "2026-12-16T04:23:55.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "Excellent",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.feja.org.tw"
+  },
+  {
+   "id": "1a4mtud",
+   "title": "資安大廠也遭 NemesIIS 入侵：趨勢科技修補時發現合作夥伴入口網站帳密外洩",
+   "url": "https://techorange.com/2026/12/16/trend-micro-nemesiis-partner-portal-breach",
+   "summary": "資安大廠趨勢科技 12/15 在日本官網發布公告，證實旗下一台 Microsoft IIS 網頁伺服器遭重大漏洞 NemesIIS 攻擊，合作夥伴入口網站使用者的帳號、密碼等資料外洩。趨勢科技表示，漏洞公開後，公司已在集團內找出超過 5 萬項可能受影響的資產並立即採取防護，出事的伺服器則是在修補過程中才發現遭入侵。 趨勢科技的遭遇並非個案。微軟在美國時間 12/8 修補 NemesIIS 至今約一週，持續追蹤攻擊的資安業者 Huntress 提醒，修補能補上漏洞，卻不會移除攻擊者先前留下的東西；部分攻擊者竊取的 ASP.NET 機器金鑰，更可能讓他們在伺服器修補後再回來。 趨勢科技外洩了什麼？",
+   "date": "2026-12-16T04:22:50.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
+  },
+  {
+   "id": "14s936c",
+   "title": "中国女装，被越南“反超”了",
+   "url": "https://www.huxiu.com/article/4913911.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47461-prod-db-general-1-1797394649976.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=",
+   "date": "2026-12-16T04:19:25.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "144ya43",
+   "title": "转转，转错了算盘",
+   "url": "https://www.huxiu.com/article/4913910.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47460-prod-db-general-1-1797394289181.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-16T04:13:40.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "nyg3ju",
+   "title": "算力上天：需求与技术风险",
+   "url": "https://www.huxiu.com/article/4913908.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47458-prod-db-general-1-1797394128586.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-16T04:11:26.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "nb5ahl",
+   "title": "马斯克把三星墙脚挖塌了",
+   "url": "https://www.huxiu.com/article/4913907.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47459-prod-db-general-1-1797394135669.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-16T04:11:02.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "gnmxpa",
    "title": "川習閉門晚宴長達156分鐘！AI護欄成焦點",
    "url": "https://news.cnyes.com/news/id/6694785",
@@ -925,6 +1153,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1n4mztk",
+   "title": "主管本來就是孤獨的，要和部屬保持距離？小心陷入「指示型領導者」的管理陷阱",
+   "url": "https://www.managertoday.com.tw/books/view/73595",
+   "summary": "當主管收到的全是好消息，最該擔心的，或許是第一線那些沒人提起的小失誤。部屬從什麼時候開始報喜不報憂？答案可能藏在你上一次聽到壞消息時的反應裡。",
+   "date": "2026-12-16T04:07:56.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "經理人",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.managertoday.com.tw"
   },
   {
    "id": "bc4dn0",
@@ -961,18 +1201,6 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "u7pi14",
-   "title": "台積電德州新廠拍板！投資226億美元落腳布拉索斯郡，初步規畫1座2奈米廠",
-   "url": "https://www.bnext.com.tw/article/93524/tsmc-texas-brazos-county-2nm-fab",
-   "summary": "德州州長艾波特宣布台積電選定德州農工大學所在的布拉索斯郡設廠，投資226億美元、初步規畫1座2奈米廠，州府補助逾2.61億美元，減稅程序仍待核准。",
-   "date": "2026-12-16T03:53:11.000Z",
-   "firstSeen": "2026-12-16T04:14:13.997Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
   },
   {
    "id": "l5kwr0",
@@ -1273,6 +1501,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "x8tr1k",
+   "title": "Google推出音樂模型Lyria 4、升級Google Flow創意代理，將音樂生成與影音製作推進協作共創",
+   "url": "https://mashdigi.com/google-lyria-4-flow-ai-music",
+   "summary": "Lyria 4支援45秒至5分鐘分段編曲與局部修改，Google Flow則開放最長60秒多鏡頭影音企劃與剪輯…閱讀全文：Google推出音樂模型Lyria 4、升級Google Flow創意代理，將音樂生成與影音製作推進協作共創",
+   "date": "2026-12-16T03:00:56.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
   },
   {
    "id": "gnmz8d",
@@ -3027,6 +3267,18 @@ window.NEWS_DATA = {
    "site": "https://talkingbiznews.com"
   },
   {
+   "id": "1kz0795",
+   "title": "TikTok adds AI-powered promotions agent",
+   "url": "https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990",
+   "summary": "<p>The platform&rsquo;s new Promi tool is designed to offer account-specific guidance for advertisers regarding goals, budgets and more.</p>",
+   "date": "2026-12-15T22:34:16.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
+  },
+  {
    "id": "1dfp5xv",
    "title": "Broadway Box Office: Dolly Parton Musical Gets Strong $1.5 Million Start",
    "url": "https://www.hollywoodreporter.com/lifestyle/arts/broadway-box-office-dolly-parton-musical-1236777695",
@@ -3195,6 +3447,18 @@ window.NEWS_DATA = {
    "site": "https://digiday.com"
   },
   {
+   "id": "1w31mmd",
+   "title": "Snapchat shares 2026 usage data",
+   "url": "https://www.socialmediatoday.com/news/snapchat-shares-2026-usage-data/885984",
+   "summary": "<p>The platform said audio calls and video calls were up year over year and that voice notes were also gaining traction.</p>",
+   "date": "2026-12-15T21:37:51.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
+  },
+  {
    "id": "194l4r0",
    "title": "CoStar’s Wilbert departing for PR job",
    "url": "https://talkingbiznews.com/media-news/costars-wilbert-departing-for-pr-job",
@@ -3205,6 +3469,30 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://talkingbiznews.com"
+  },
+  {
+   "id": "1cc061i",
+   "title": "YouTube shares stats on connected TV usage in 2026",
+   "url": "https://www.socialmediatoday.com/news/youtube-shares-stats-on-connected-tv-usage-in-2026/885980",
+   "summary": "<p>The platform said that people watched more than 2 billion hours of Shorts each month and more than 900 million hours of podcasts.</p>",
+   "date": "2026-12-15T21:20:26.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
+  },
+  {
+   "id": "10z740e",
+   "title": "LinkedIn launches new Premium Company Page plans",
+   "url": "https://www.socialmediatoday.com/news/linkedin-launches-new-premium-company-page-plans/885979",
+   "summary": "<p>The two additional tiers are designed to help businesses take better advantage of leadership posts and engagement opportunities.</p>",
+   "date": "2026-12-15T21:17:15.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
   },
   {
    "id": "457od6",
@@ -3241,6 +3529,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "bnha0",
+   "title": "Snap Inc. executive says ad impressions will matter less than experiences in 2027",
+   "url": "https://www.socialmediatoday.com/news/snap-inc-executive-says-ad-impressions-will-matter-less-than-experiences-i/885974",
+   "summary": "<p>President of the Americas Mary Ann Belliveau said artificial intelligence tools have made grabbing attention less valuable for brands than motivating users to take action.</p>",
+   "date": "2026-12-15T19:43:40.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
   },
   {
    "id": "gnmxoa",
@@ -4441,6 +4741,18 @@ window.NEWS_DATA = {
    "tier": "A",
    "lang": "en",
    "site": "https://www.poynter.org"
+  },
+  {
+   "id": "1pcdf5i",
+   "title": "28.98 万元起！问界 M7 又更新了，而且是大更新",
+   "url": "https://www.ifanr.com/1701851",
+   "summary": "还是那辆 M7，但又不是那辆 M7。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "date": "2026-12-15T11:12:01.000Z",
+   "firstSeen": "2026-12-16T05:30:38.433Z",
+   "source": "爱范儿",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.ifanr.com/"
   },
   {
    "id": "g7pyca",
@@ -27925,342 +28237,6 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.adexchanger.com"
-  },
-  {
-   "id": "egz6e",
-   "title": "美國大型銀行數位貨幣先求整合：千億美元級銀行 71% 優先設計互通系統，為何要先接得上同業？",
-   "url": "https://techorange.com/2026/12/09/big-banks-interoperable-digital-money",
-   "summary": "代幣化存款與穩定幣陸續走進銀行，美國大型銀行在數位貨幣上的優先事項之一，是讓這些貨幣能在機構之間互通。會計師事務所 KPMG 與 Forbes Insights 今年 5 月為年度銀行科技調查訪問 200 位美國銀行主管，發現資產 1,000 億美元以上機構的受訪主管中，71% 優先設計代幣化存款與穩定幣的互通系統。 KPMG 的數據也顯示，銀行對數位資產的投入依規模出現落差。放到全體受訪者，優先設計互通系統的比例只有 24%；過半（56%）受訪銀行更表示，未來 3 年不打算優先整合數位資產。 數位資產進入銀行科技議程，大型銀行把互通列入支付轉型 這份調查的受訪者中，C-suite 高階主管占",
-   "date": "2026-12-09T05:23:21.000Z",
-   "firstSeen": "2026-12-09T21:44:43.767Z",
-   "source": "TechOrange",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://buzzorange.com/techorange/"
-  },
-  {
-   "id": "gmy8ns",
-   "title": "AI界年底終局之戰開打！OpenAI新模型GPT-6.3疑曝灰度測試 速度更快、成本不到對手一半",
-   "url": "https://news.cnyes.com/news/id/6685572",
-   "summary": "爆料者稱發現GPT-Saffron、GPT-Marigold代號，外界推測對應未發布的GPT-6.3 Astra與Sol 測試顯示Astra做3D直升機場景耗時60分、成本4.2美元，勝Claude Opus 5.6的66分、9.8美元 業界估年底AI模型將在3D視覺、前端與程式碼生成掀起新一輪競爭",
-   "date": "2026-12-09T05:20:05.000Z",
-   "firstSeen": "2026-12-09T21:44:43.767Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "5fqrne",
-   "title": "從印尼副總統學歷爭議看台灣選舉制度：候選人的文憑，誰查核、誰更正？",
-   "url": "https://www.thenewslens.com/article/271617",
-   "summary": "本文藉印尼副總統因學歷資格請辭，對比台灣論文爭議。前者觸及法律參選門檻，後者則挑戰選舉公報資訊的可信度。文章剖析制度差異，倡議建立即時更正機制，確保選民能掌握真實資訊。",
-   "date": "2026-12-09T05:20:00.000Z",
-   "firstSeen": "2026-12-09T21:44:43.767Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "1ovlk76",
-   "title": "极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意",
-   "url": "https://www.ifanr.com/1699901",
-   "summary": "比卖出 100 万辆车更难的，是守住价格。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "date": "2026-12-09T05:15:09.000Z",
-   "firstSeen": "2026-12-09T21:44:43.767Z",
-   "source": "爱范儿",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.ifanr.com/"
-  },
-  {
-   "id": "tyey4n",
-   "title": "艾邁斯歐司朗賦予車用密封智慧表面多段數位「觸覺」",
-   "url": "https://mashdigi.com/ams-osram-as7100-optical-force-sensor",
-   "summary": "單一圖示即可區分輕按、中度按壓與重按多層次操作…閱讀全文：艾邁斯歐司朗賦予車用密封智慧表面多段數位「觸覺」",
-   "date": "2026-12-09T05:10:28.000Z",
-   "firstSeen": "2026-12-09T21:44:43.767Z",
-   "source": "mashdigi",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://mashdigi.com"
-  },
-  {
-   "id": "fnydv4",
-   "title": "微軟AI安全白皮書呼籲2027年上半年立法，提出五大治理步驟與雲端KYC機制",
-   "url": "https://mashdigi.com/microsoft-ai-safety-brad-smith-2027-legislation",
-   "summary": "主張將「可互通上下文」與「代理式治理」納入法規與跨國合作框架…閱讀全文：微軟AI安全白皮書呼籲2027年上半年立法，提出五大治理步驟與雲端KYC機制",
-   "date": "2026-12-09T05:10:24.000Z",
-   "firstSeen": "2026-12-09T21:44:43.767Z",
-   "source": "mashdigi",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://mashdigi.com"
-  },
-  {
-   "id": "192gz60",
-   "title": "World Labs 发布世界模型 Atlas 技术报告 统一场景重建与生成",
-   "url": "https://www.pingwest.com/w/320409",
-   "summary": "据 unite.ai 报道，World Labs 发布世界模型 Atlas 技术报告，介绍该系统如何通过视图合成以统一方式处理场景重建与生成。",
-   "date": null,
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192gz5z",
-   "title": "AI 员工公司 viktor.com 获 1 亿美元融资 估值达 20 亿美元",
-   "url": "https://www.pingwest.com/w/320408",
-   "summary": "据 thenextweb 报道，AI 员工产品 Viktor 的开发公司 viktor.com 宣布完成 1 亿美元 B 轮融资，估值达 20 亿美元，由 DST Global 领投，Accel、Balderton、QuantumLight 及多位知名投资人跟投。",
-   "date": null,
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192gz5y",
-   "title": "Suno 拟新增 AI 音乐人工参与标识 顺应流媒体标注新规",
-   "url": "https://www.pingwest.com/w/320407",
-   "summary": "据 superintelligencenews 报道，AI 音乐生成平台 Suno 宣布计划为含人工参与的曲目增设新标识，以区分人机共创作品与完全由 AI 生成的音乐。",
-   "date": null,
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192gz5w",
-   "title": "MiniMax 发布 Agent Harness 技术报告 MiniMax Code 核心代码开源",
-   "url": "https://www.pingwest.com/w/320405",
-   "summary": "MiniMax 在发布旗舰模型 M4 后，针对开发者高频使用 AI 编程助手的核心痛点，发布 Agent Harness 完整技术报告，并将核心代码按 MIT 协议全面开源。",
-   "date": null,
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192gz5v",
-   "title": "Google 推出新一代 AI 图像模型 Nano Banana 3 强化精准编辑与多轮一致性",
-   "url": "https://www.pingwest.com/w/320404",
-   "summary": "Google 正式发布新一代图像模型 Nano Banana 3，称其为迄今性能最佳的图像模型，重点提升用户创作的精准度与控制力。",
-   "date": null,
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192gz5t",
-   "title": "千寻智能开源具身基础模型 Spirit v1.8 数据效能与真机操作能力双提升",
-   "url": "https://www.pingwest.com/w/320402",
-   "summary": "千寻智能官方宣布，面向全球开源新一代具身基础模型 Spirit v1.8，同步开放模型权重、推理代码及微调工具。",
-   "date": null,
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192gz5s",
-   "title": "Anthropic 更新 Claude 使用政策 限制密码分析相关研究",
-   "url": "https://www.pingwest.com/w/320401",
-   "summary": "据 The infomation 报道，Anthropic 宣布更新 Claude 使用政策并扩展网络安全防护措施，禁止所有用户利用 Claude 开发新的或改进现有的密码破解方法，以及求解广泛使用的密码技术赖以保障安全的数学问题。相关限制涵盖现行标准加密算法、后量子加密算法及安全通信协议的设计，适用于包括网络安全验证计划（Cyber Verification Program）成员在内的全部用户。",
-   "date": null,
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "j81ww6",
-   "title": "Google Wants To Reinvent The Search Ad Wheel; Amazon Is Losing The AI Shopping Race",
-   "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-09122026",
-   "summary": "Something New Under The Sun Bad news for advertisers with Privacy Sandbox PTSD: Google is experimenting with changes to its ad platform again. This time, it’s “reinventing the advertising experience” within Google Search, Nick Fox, Google’s SVP of knowledge and information, tells Fortune. Which make",
-   "date": "2026-12-09T05:03:19.000Z",
-   "firstSeen": "2026-12-09T21:44:43.767Z",
-   "source": "AdExchanger",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.adexchanger.com"
-  },
-  {
-   "id": "9nw6s2",
-   "title": "Future of TV Briefing: CTV ads need to stop being graded like Google & Meta",
-   "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta",
-   "summary": "This week’s Future of TV Briefing looks at why platforms like Google and Meta have dogged performance marketers’ evaluations of CTV.",
-   "date": "2026-12-09T05:01:00.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "Digiday",
-   "tier": "A",
-   "lang": "en",
-   "site": "https://digiday.com"
-  },
-  {
-   "id": "1efke48",
-   "title": "Butler/Till will put a fifth of its buying through agents next year, under supervision",
-   "url": "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision",
-   "summary": "Agents should handle about 10% of the employee-owned agency’s media buying by January and twice that by December.",
-   "date": "2026-12-09T05:01:00.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "Digiday",
-   "tier": "A",
-   "lang": "en",
-   "site": "https://digiday.com"
-  },
-  {
-   "id": "feltjm",
-   "title": "OpenAI is paying advertisers to help ChatGPT Ads hit its first year numbers",
-   "url": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers",
-   "summary": "The AI company wants marketers’ leftover Q4 budget and it’ll pay up to $300,000 in credits for it.",
-   "date": "2026-12-09T05:01:00.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "Digiday",
-   "tier": "A",
-   "lang": "en",
-   "site": "https://digiday.com"
-  },
-  {
-   "id": "stcuaf",
-   "title": "What Disney’s Marvel movie deal with Kai Cenat could mean for creator streaming",
-   "url": "https://digiday.com/media/what-disneys-marvel-movie-deal-with-kai-cenat-could-mean-for-creator-streaming",
-   "summary": "Mega creator Kai Cenat will stream Marvel movies ahead of Avengers: Doomsday in deal that could change streaming, licensing, and more.",
-   "date": "2026-12-09T05:01:00.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "Digiday",
-   "tier": "A",
-   "lang": "en",
-   "site": "https://digiday.com"
-  },
-  {
-   "id": "gmy8ka",
-   "title": "AI網攻擔憂加劇！川普周三召集科技、金融巨頭開圓桌會議 共商AI時代基礎設施防護",
-   "url": "https://news.cnyes.com/news/id/6685538",
-   "summary": "川普AI工作小組週三將在白宮開網安圓桌，邀戴蒙、所羅門等華爾街與關鍵產業領袖出席。 FBI警告AI助長網攻，駭客可更易探測漏洞、竊取數據，銀行、醫療、能源與國安資料都受威脅。 白宮7日發布12個月「安全港」備忘錄，鼓勵企業自願通報網安事件，降低披露漏洞法律責任。",
-   "date": "2026-12-09T05:00:32.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "5fqqtx",
-   "title": "高市涉台言論風波後：日本並未走向一致抗中，四種外交路線與世代斷層悄然浮現",
-   "url": "https://www.thenewslens.com/article/271522",
-   "summary": "日本民調顯示，日中交流中斷未凝聚社會共識。支持與反對交流者皆訴諸「安全保障」，反映深層矛盾。民意因外交路線與世代差異而分裂，使日本對中政策缺乏一致方向，立場高度分歧。",
-   "date": "2026-12-09T05:00:00.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "gmy9ch",
-   "title": "Netflix今年重挫逾36%逼近52週低點 28億分手費美化獲利 華爾街激辯價值陷阱",
-   "url": "https://news.cnyes.com/news/id/6685610",
-   "summary": "Netflix股價今年重挫逾36%，8日收59.46美元，市場爭論是價值陷阱或撿便宜機會。 華納兄弟探索改嫁派拉蒙天舞後支付28億美元分手費，美化Netflix首季淨利82.77%，但營益成長較弱。 Netflix下修2026年廣告營收至約27億美元，市場聚焦明年1月財報驗證廣告與觀看時數能否回溫。",
-   "date": "2026-12-09T04:50:02.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "li920w",
-   "title": "Google 推出 Nano Banana 3！Gemini 支援圈選修圖、去背與自訂品牌風格",
-   "url": "https://www.inside.com.tw/article/43124-google-gemini-nano-banana-3-image-editor",
-   "summary": "Google 推出新一代 AI 圖片生成模型 Nano Banana 3，同步改版 Gemini 圖片編輯介面，支援局部修圖、指定色碼與字型、自訂設計風格，Google AI Pro 與 Ultra 訂閱者一次最多可生成 10 個圖片版本。",
-   "date": "2026-12-09T04:49:00.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "INSIDE",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.inside.com.tw"
-  },
-  {
-   "id": "gmy715",
-   "title": "美光庫藏股禁令周三到期 分析師估一年買回市值15%股票、走勢「神似」當年蘋果",
-   "url": "https://news.cnyes.com/news/id/6685393",
-   "summary": "美光兩年庫藏股禁令將於周三到期，10月已將回購授權提高至352億美元。 Melius估美光未來12個月可回購市值15%股票，三年內最多註銷50%流通股。 分析師稱若本益比升至目前三倍以上，未來兩年股價可能上漲80%。",
-   "date": "2026-12-09T04:40:04.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "1js9o8t",
-   "title": "Salesforce揭示「Agentic Enterprise」代理式企業轉型與ROI變現路徑",
-   "url": "https://mashdigi.com/salesforce-agentic-enterprise-roi-ai",
-   "summary": "集結國泰世華銀行、研華、ViewSonic、Q Burger、foodpanda與台灣虎航分享實戰案例…閱讀全文：Salesforce揭示「Agentic Enterprise」代理式企業轉型與ROI變現路徑",
-   "date": "2026-12-09T04:37:00.000Z",
-   "firstSeen": "2026-12-09T21:44:43.767Z",
-   "source": "mashdigi",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://mashdigi.com"
-  },
-  {
-   "id": "1tuz8sy",
-   "title": "用Claude发现一颗新的矮行星，00后博士生只用了一条Prompt",
-   "url": "https://www.huxiu.com/article/4912082.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/09/46528-prod-db-general-1-1796790326350.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>AI for science已经拓展到太阳系第九行星搜索了……多伦多大学的天体物理学博士生Nolan Koblischke，给Claud",
-   "date": "2026-12-09T04:27:14.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1t7ofqp",
-   "title": "益客食品：9亿定增，鸡链补课还是周期押注",
-   "url": "https://www.huxiu.com/article/4912081.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/09/46527-prod-gptqnf-general-1-1796790297701.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>2026年12月7日，益客食品发布2026-067号公告，更新了深交所审核问询函的回复修订稿。公司计划向特定对象发行股票募资不超",
-   "date": "2026-12-09T04:26:46.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1czpo21",
-   "title": "Alexandria Ocasio-Cortez Shuts Down GOP Senator’s Claim She Never Passed a Bill",
-   "url": "https://www.thewrap.com/media-platforms/politics/alexandria-ocasio-cortez-shuts-down-gop-senator-claim-she-never-passed-a-bill",
-   "summary": "\"What’s funny about that is Bernie Moreno voted for my geothermal permitting bill just last week,\" AOC claps back The post Alexandria Ocasio-Cortez Shuts Down GOP Senator’s Claim She Never Passed a Bill appeared first on TheWrap.",
-   "date": "2026-12-09T04:26:33.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "1d1696g",
-   "title": "发射市场的四道关，复飞成功只是第一道",
-   "url": "https://www.huxiu.com/article/4912079.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/09/46526-prod-db-general-1-1796789670189.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>《从投资驱动走向2C驱动——商业航天发展阶段的反思》专题目录第一部分商业航天的钱是什么钱第二部分商业航天的三条赛道2-1发射市场的四道关",
-   "date": "2026-12-09T04:16:03.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
   }
  ]
 };
