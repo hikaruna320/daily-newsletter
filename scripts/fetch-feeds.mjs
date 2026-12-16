@@ -1,5 +1,5 @@
 // 每日抓取 sources.json 裡啟用的 RSS，輸出 news.js 供收集平台讀取。
-// 零套件相依，只用 Node 20 內建的 fetch，降低日後維護成本。
+// 零套件相依，只用 Node 內建的 fetch（GitHub Actions 上跑 Node 24），降低日後維護成本。
 import { readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -33,6 +33,9 @@ function decodeEntities(s) {
     .replace(/&nbsp;/g, ' ')
     .replace(/&#(\d+);/g, (_, d) => String.fromCharCode(Number(d)))
     .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCharCode(parseInt(h, 16)))
+    // 網頁（不是 feed）常用具名的引號、破折號，例如 Nieman Lab 推薦頁的短評
+    .replace(/&(ldquo|rdquo|lsquo|rsquo|mdash|ndash|hellip|rarr);/g, (_, n) =>
+      ({ ldquo: '“', rdquo: '”', lsquo: '‘', rsquo: '’', mdash: '—', ndash: '–', hellip: '…', rarr: '→' })[n])
     .replace(/&amp;/g, '&'); // 必須最後處理，否則會把 &amp;lt; 解成 <
 }
 
@@ -166,6 +169,81 @@ async function fetchFeed(src) {
   }
 }
 
+// ── 轉推型來源：Nieman Lab「What We're Reading」 ──
+// 每則是 Nieman Lab 編輯推薦別家媒體的文章，feed 只有標題、沒有摘要。
+// 推薦頁上才有編輯短評、原文網址和原文媒體（「Axios / Sara Fischer」），
+// 所以 sources.json 設了 "enrich": "niemanlab-reading" 的來源，要逐篇打開推薦頁補上。
+// 只處理新文章：上一份 news.js 已經補過（有 origUrl）的直接沿用，一天只多開幾頁。
+// 補失敗不影響其他來源，下次執行再試。（2026-12-16 新增）
+const ENRICH_CONCURRENCY = 3;
+
+const firstMatch = (s, re) => {
+  const m = String(s).match(re);
+  return m ? m[1] : '';
+};
+
+function extractNiemanReading(html) {
+  // 主推薦在 rsc-wwr-full 區塊。頁面下方「同一天其他推薦」也用 rsc-wwr 的 class，
+  // 所以只取 rsc-wwr-full 到 rsc-wwr-fullmeta 之間，避免拿到別篇的資料。
+  const block = firstMatch(html, /<div class="rsc-wwr [^"]*rsc-wwr-full[^"]*">([\s\S]*?)<div class="rsc-wwr-fullmeta"/i);
+  if (!block) return null;
+  // 大標題 <h1> 本身就是連到原文的連結
+  const origUrl = decodeEntities(firstMatch(block, /<h1 class="rsc-wwr-hed">\s*<a href="([^"]+)"/i)).trim();
+  if (!/^https?:\/\//i.test(origUrl)) return null;
+  const flag = clean(firstMatch(block, /<div class="rsc-wwr-flag">([\s\S]*?)<\/div>/i));
+  const comment = clean(
+    firstMatch(block, /<div class="rsc-wwr-body">([\s\S]*?)<\/div>/i)
+      .replace(/<span class="rsc-wwr-by"[\s\S]*?<\/span>/i, ''), // 去掉結尾的編輯署名「—SS」
+  );
+  return { origUrl, origMedia: flag.split(' / ')[0].trim(), comment };
+}
+
+async function fetchText(url) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
+  try {
+    const res = await fetch(url, {
+      headers: { ...HEADERS, Accept: 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8' },
+      signal: ctrl.signal,
+      redirect: 'follow',
+    });
+    return res.ok ? await res.text() : '';
+  } catch {
+    return '';
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function enrichNiemanReading(src, items, previousById) {
+  const todo = [];
+  for (const raw of items) {
+    const prev = previousById.get(hashId(normalizeUrl(raw.url)));
+    if (prev && prev.origUrl) {
+      raw.summary = prev.summary;
+      raw.origUrl = prev.origUrl;
+      raw.origMedia = prev.origMedia;
+    } else {
+      todo.push(raw);
+    }
+  }
+  let ok = 0;
+  await mapLimit(todo, ENRICH_CONCURRENCY, async (raw) => {
+    try {
+      const x = extractNiemanReading(await fetchText(raw.url));
+      if (!x) return;
+      raw.origUrl = x.origUrl;
+      raw.origMedia = x.origMedia;
+      // 蒐集台的灰色摘要：「原文媒體｜編輯短評」，一眼看出原文在哪家（例如 Bloomberg 要付費）
+      raw.summary = [x.origMedia, x.comment].filter(Boolean).join('｜').slice(0, 300);
+      ok++;
+    } catch {
+      // 這一篇補不到就算了，保留 feed 原本的資料
+    }
+  });
+  console.log(`     ${src.name}：新補短評 ${ok}/${todo.length} 篇，沿用 ${items.length - todo.length} 篇`);
+}
+
 // 併發上限，避免一次打太多站台
 async function mapLimit(list, limit, fn) {
   const results = new Array(list.length);
@@ -222,6 +300,10 @@ async function main() {
   for (const it of previous.items || []) byId.set(it.id, it);
 
   for (const { src, items } of fetched) {
+    if (src.enrich === 'niemanlab-reading' && items.length) await enrichNiemanReading(src, items, byId);
+  }
+
+  for (const { src, items } of fetched) {
     for (const raw of items) {
       const url = normalizeUrl(raw.url);
       const id = hashId(url);
@@ -238,6 +320,8 @@ async function main() {
         tier: src.tier,
         lang: src.lang,
         site: src.site,
+        // 轉推型來源才有：原文網址與原文媒體（見 enrichNiemanReading）
+        ...(raw.origUrl ? { origUrl: raw.origUrl, origMedia: raw.origMedia } : {}),
       });
     }
   }
