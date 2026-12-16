@@ -4,6 +4,7 @@
     { "tier": "S", "name": "STRATECHERY", "lang": "en", "site": "https://stratechery.com", "feed": "https://stratechery.passport.online/feed/rss/WXErCixRoZzZJcHe3Cu94k", "enabled":  true, "note": "用 Passport 的免費版 feed" },
     { "tier": "S", "name": "Reuters Institute", "lang": "en", "site": "https://reutersinstitute.politics.ox.ac.uk", "feed": "https://reutersinstitute.politics.ox.ac.uk/rss.xml", "enabled": true, "note": "" },
     { "tier": "S", "name": "NiemanLab", "lang": "en", "site": "https://www.niemanlab.org", "feed": "https://www.niemanlab.org/feed/", "enabled": true, "note": "" },
+    { "tier": "S", "name": "NiemanLab What We're Reading", "lang": "en", "site": "https://www.niemanlab.org/reading/", "feed": "https://www.niemanlab.org/reading/feed/", "enabled": true, "note": "Nieman Lab 編輯推薦的他站文章，平日每天約 3～7 則。每則頁面只有標題、一句短評和「→」原文連結，feed 沒有摘要。選稿時網址、媒體名稱、付費牆都以原文為準（2026-12-16 新增）" },
     { "tier": "S", "name": "INMA", "lang": "en", "site": "https://www.inma.org", "feed": "", "enabled": false, "note": "找不到 RSS" },
     { "tier": "S", "name": "Taiwan Publisher Group", "lang": "zh-TW", "site": "https://publishergroup.tw", "feed": "https://publishergroup.tw/rss/", "enabled": true, "note": "Ghost 官方 feed，約每週 2 篇（週一的 TPG 週刊＋不定期長文專欄）。全文免費，「登入／訂閱」只是頁首選單（2026-12-15 抽 5 篇確認）" },
     { "tier": "A", "name": "INSIDE", "lang": "zh-TW", "site": "https://www.inside.com.tw", "feed": "https://www.inside.com.tw/feed/rss", "enabled": true, "note": "" },
