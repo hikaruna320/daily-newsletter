@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-16T03:57:26.781Z",
+ "generatedAt": "2026-12-16T04:14:13.997Z",
  "keepDays": 7,
  "sources": [
   {
@@ -16,9 +16,9 @@ window.NEWS_DATA = {
    "tier": "S",
    "lang": "en",
    "feed": "https://reutersinstitute.politics.ox.ac.uk/rss.xml",
-   "ok": true,
-   "error": null,
-   "count": 10
+   "ok": false,
+   "error": "fetch failed",
+   "count": 0
   },
   {
    "name": "NiemanLab",
@@ -63,7 +63,7 @@ window.NEWS_DATA = {
    "feed": "https://rss.bnextmedia.com.tw/feed/bnext",
    "ok": true,
    "error": null,
-   "count": 4
+   "count": 5
   },
   {
    "name": "虎嗅网",
@@ -160,9 +160,9 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "feed": "https://mashdigi.com/feed/",
-   "ok": true,
-   "error": null,
-   "count": 10
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "鉅亨網",
@@ -270,7 +270,7 @@ window.NEWS_DATA = {
    "feed": "https://www.managertoday.com.tw/rss",
    "ok": true,
    "error": null,
-   "count": 2
+   "count": 3
   },
   {
    "name": "品玩",
@@ -349,9 +349,9 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "feed": "https://voices.media/feed/",
-   "ok": true,
-   "error": null,
-   "count": 30
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "LatAm Journalism Review",
@@ -915,6 +915,42 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "gnmxpa",
+   "title": "川習閉門晚宴長達156分鐘！AI護欄成焦點",
+   "url": "https://news.cnyes.com/news/id/6694785",
+   "summary": "川普與習近平在佛州邁阿密晚宴 2小時36分，首要議題是 AI 安全護欄，會後未公布具體成果。 川普稱若中國不設 AI 護欄，美國也不能單方面限制；美中已原則同意討論先進AI安全架構但未建立正式機制。 美中貿易休兵協議明年1月10日到期，葛里爾看好期限前展延；川普稱中國增購黃豆、訂250架波音。",
+   "date": "2026-12-16T04:09:28.000Z",
+   "firstSeen": "2026-12-16T04:14:13.997Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "bc4dn0",
+   "title": "Anthropic 如何管理 4.3 萬個 AI 代理？能將數年工程縮至 5 個月，也有團隊單日請求核准逾 6 萬次",
+   "url": "https://techorange.com/2026/12/16/anthropic-report-agent-open-tasks-rise",
+   "summary": "當許多企業還在探索如何用 AI 輔助日常文書時，Claude 開發商 Anthropic 內部的運作模式已經大幅轉變。根據 Anthropic 旗下研究團隊 The Anthropic Institute 於 2026 年 12 月 15 日發布的報告《Evidence from scaling agents at Anthropic》，截至 10 月，該公司最常用的內部代理平台上，任一時刻同時運作的 AI 代理約有 4.3 萬（43,000）個，數量已是今年秋季約 5,300 名員工的 8 倍。 更值得企業決策者與技術團隊關注的是，這些 AI 代理不再只是處理單調的例行公事。根據 Anthr",
+   "date": "2026-12-16T04:06:42.000Z",
+   "firstSeen": "2026-12-16T04:14:13.997Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
+  },
+  {
+   "id": "1op751u",
+   "title": "「天上掉下金條，也要有能力撿」群聯接得住 AI 紅利，靠的是 6 年前的長線投資",
+   "url": "https://www.managertoday.com.tw/articles/view/73596",
+   "summary": "群聯 2026 年前 3 季營收達 1949.35 億元，年增 290%，已超越去年全年。執行長潘健成說，這份成績來自 6 年前就開始投入的企業級 SSD，以及工程師自發研發的「平民版 AI」aiDAPTIV。他的經營哲學是：看得遠、沉得住氣，天上掉下金條時，才有能力撿。",
+   "date": "2026-12-16T04:03:41.000Z",
+   "firstSeen": "2026-12-16T04:14:13.997Z",
+   "source": "經理人",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.managertoday.com.tw"
+  },
+  {
    "id": "5fqsl8",
    "title": "百億癌藥入法恐成第12個不副署案？朝野挺設基金、衛福部搬《財政紀律法》卡財源",
    "url": "https://www.thenewslens.com/article/271754",
@@ -925,6 +961,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "u7pi14",
+   "title": "台積電德州新廠拍板！投資226億美元落腳布拉索斯郡，初步規畫1座2奈米廠",
+   "url": "https://www.bnext.com.tw/article/93524/tsmc-texas-brazos-county-2nm-fab",
+   "summary": "德州州長艾波特宣布台積電選定德州農工大學所在的布拉索斯郡設廠，投資226億美元、初步規畫1座2奈米廠，州府補助逾2.61億美元，減稅程序仍待核准。",
+   "date": "2026-12-16T03:53:11.000Z",
+   "firstSeen": "2026-12-16T04:14:13.997Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
   },
   {
    "id": "l5kwr0",
@@ -28208,138 +28256,6 @@ window.NEWS_DATA = {
    "url": "https://www.huxiu.com/article/4912079.html",
    "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/09/46526-prod-db-general-1-1796789670189.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>《从投资驱动走向2C驱动——商业航天发展阶段的反思》专题目录第一部分商业航天的钱是什么钱第二部分商业航天的三条赛道2-1发射市场的四道关",
    "date": "2026-12-09T04:16:03.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1cdvg47",
-   "title": "对话8亿播放AI创作者：让动物做主角的漫剧为何让人上头？",
-   "url": "https://www.huxiu.com/article/4912078.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/09/46525-prod-db-general-1-1796789484016.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>AI短剧的风，这下吹到了动物界。以往，爽剧男主的奋斗目标是称霸商界、富甲一方；如今，他们开始向自然界的食物链顶端发起冲击。重生的扬子鳄靠",
-   "date": "2026-12-09T04:13:06.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1bqkn1y",
-   "title": "为什么大多数女鞋都从成都发货？",
-   "url": "https://www.huxiu.com/article/4912077.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/09/46524-prod-db-general-1-1796789436923.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>这是深氪新消费第2346期分享：你网上买到的国产女鞋，平均每3双里，就有1双来自成都。不知道你有没有在小红书刷到过这样的帖子。帖主一口气",
-   "date": "2026-12-09T04:12:28.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "gmy8hf",
-   "title": "亞馬遜獲Stifel首評買進迎利多 與知名直播主Kai簽多年合約",
-   "url": "https://news.cnyes.com/news/id/6685504",
-   "summary": "Stifel首評亞馬遜「買進」列首選，目標價325美元，估AWS 2027年營收年增42% 亞馬遜宣布與直播主Kai Cenat簽多年約，合作含原創影集、特別節目與現場活動 亞馬遜傳領先競逐英國Teesside資料中心計畫，若得標或出租部分運算量給Anthropic",
-   "date": "2026-12-09T04:10:09.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "1afz0xg",
-   "title": "纯稚CP涨粉百万，观众厌倦了“高情商”？",
-   "url": "https://www.huxiu.com/article/4912075.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/09/46523-prod-gptqnf-general-1-1796789098753.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>《后会友期》播出之前，大概没有多少人把电竞组当成重点。毕竟这节目四组嘉宾里，有许飞厉娜这种自带话题的，有文王这种吵得热火朝天的，",
-   "date": "2026-12-09T04:06:55.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "3ci97t",
-   "title": "Iris van Herpen Brought Her Otherworldly Couture Aesthetic to Perrier-Jouët’s Miami Art Week Installation",
-   "url": "https://www.hollywoodreporter.com/lifestyle/shopping/iris-van-herpen-perrier-jouet-miami-art-week-2026-1236772222",
-   "summary": "The couturier behind some of Hollywood's most memorable red carpet looks explores art, Champagne and fine dining at Design Miami.",
-   "date": "2026-12-09T04:06:46.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "1wdsi46",
-   "title": "美司法部追加起訴中企老闆！揭美超微創辦人「代下單、假伺服器」偷渡輝達晶片赴中",
-   "url": "https://www.bnext.com.tw/article/93414/megaspeed-supermicro-nvidia-chip-indictment",
-   "summary": "美國司法部追加起訴中國籍電子業老闆，指他替Megaspeed出資採購美超微伺服器轉運中國。起訴書指控中間公司代下單、假伺服器應付稽查，並引述簡訊對帳。",
-   "date": "2026-12-09T04:05:13.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "e88nsk",
-   "title": "AI幫你交出漂亮作業，卻沒留下多少經驗！91APP產品長教學生用AI長出判斷力",
-   "url": "https://www.bnext.com.tw/article/93412/ai-entry-level-work-newcomer-judgment",
-   "summary": "AI接手蒐集資料、整理報表等基礎工作，新人做中學的過程可能被跳過。91APP產品長建議，用AI加速真實問題的「行動、觀察、修正」循環，企業也須重設新人任務。",
-   "date": "2026-12-09T04:01:13.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "19so7v7",
-   "title": "往年的“保命”羽绒服，今年成了他们的“送命款”",
-   "url": "https://www.huxiu.com/article/4912074.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/09/46522-prod-db-general-1-1796788717127.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>2026年12月上旬，强冷空气自北向南席卷中东部。不少城市刚经历破纪录的暖，随即迎来剧烈断崖降温，武汉、长沙、南京、合肥等地累计降幅超过",
-   "date": "2026-12-09T04:00:21.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1e6e95g",
-   "title": "Gogolook旗下Whoscall與日本警察廳簽署合作備忘錄，中央級涉詐號碼情資12月起納入示警封鎖",
-   "url": "https://mashdigi.com/whoscall-japan-national-police-agency-mou",
-   "summary": "雙方聯手強化跨境來電防護並受惠樂天電信等合作夥伴用戶…閱讀全文：Gogolook旗下Whoscall與日本警察廳簽署合作備忘錄，中央級涉詐號碼情資12月起納入示警封鎖",
-   "date": "2026-12-09T04:00:19.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "mashdigi",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://mashdigi.com"
-  },
-  {
-   "id": "iomsqd",
-   "title": "‘NCIS: Origins’ Recruits Cote de Pablo’s Ziva for Final Episodes of Season 3",
-   "url": "https://www.thewrap.com/creative-content/tv-shows/ncis-origins-ziva-cote-de-pablo-season-3-guest-star",
-   "summary": "The fan-favorite agent joins Mark Harmon's Gibbs as a present-day mystery unfolds The post ‘NCIS: Origins’ Recruits Cote de Pablo’s Ziva for Final Episodes of Season 3 appeared first on TheWrap.",
-   "date": "2026-12-09T04:00:00.000Z",
-   "firstSeen": "2026-12-09T05:04:22.832Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "18i2lqp",
-   "title": "市市通机场，这些经济大省，出手了",
-   "url": "https://www.huxiu.com/article/4912072.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/09/46521-prod-db-general-1-1796788647385.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>不只是“市市通高铁”，“市市通机场”也来了。01北方第一大省，剑指“市市通机场”。近日，山东枣庄翼云机场正式通航，以4C级支线机场为定位",
-   "date": "2026-12-09T03:58:46.000Z",
    "firstSeen": "2026-12-09T05:04:22.832Z",
    "source": "虎嗅网",
    "tier": "B",
