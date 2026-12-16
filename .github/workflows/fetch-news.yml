@@ -13,9 +13,19 @@ on:
     # 結論是 GitHub 限的是「這個倉庫一天跑幾次」，不是「排了幾個時段」，
     # 排再密都沒用，所以 12/03 改回這版。別再往這個方向試了。
     #
-    # 真的需要資料即時更新的話，要從外部觸發 workflow_dispatch，不能靠 cron。
+    # 12 月更少：12/01~12/16 平均一天 1.6 次，11 個工作日只有 3 天在 09:30 前跑到。
+    #
+    # 所以 2026-12-16 起，準時的那幾次改由外部排程服務（cron-job.org）呼叫
+    # workflow_dispatch 觸發（設定方式見本機《自動抓取外部觸發設定說明.md》）。
+    # 這裡的 cron 留著當備援，不用再調。
     - cron: '43 */2 * * *'
-  workflow_dispatch:        # 也可以在 Actions 頁面手動按一下就執行
+  workflow_dispatch:        # 外部排程服務、或在 Actions 頁面手動按一下都走這個
+
+# 外部觸發和 GitHub 自己的排程可能同時跑，兩邊一起 push 會有一邊失敗。
+# 同一時間只跑一個，後來的排隊等前一個跑完（不取消）。
+concurrency:
+  group: fetch-news
+  cancel-in-progress: false
 
 permissions:
   contents: write
