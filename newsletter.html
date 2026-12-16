@@ -162,6 +162,7 @@
       <textarea id="promptPreview" readonly class="field mt-2 font-mono text-xs" style="height:180px;background:#F2EFE6;"></textarea>
     </details>
 
+    <div id="importMsg" class="hidden text-sm mb-3" style="background:#E6F6EA;border:2px solid #1F7A3D;color:#155C2D;padding:.6rem .8rem;"></div>
     <h3 class="text-[11px] tracking-label mb-2" style="color:var(--muted);">電子報預覽 — 可直接在框內編輯微調</h3>
     <div id="previewBox" contenteditable="true" style="min-height:320px;max-height:620px;">
       <p style="color:#5F584C;font-size:14px;text-align:center;padding:40px 0;">尚未生成。請先設定 API Key，勾選新聞後按上方按鈕。</p>
@@ -991,6 +992,34 @@ renderSelectedList();
 renderPromptPreview();
 updateApiStatus();
 if (hasApiKey) settingsModalOverlay.classList.add('hidden');
+
+// ═══ 從「每日選稿」Skill 帶來的成品 ═══
+// Skill 定稿後由 Claude 寫好內容（格式跟 buildPrompt() 要求 AI 輸出的一模一樣），
+// 轉成 UTF-8 → base64url 放在網址 #nl= 後面。這裡直接交給同一套 parseAiResultToHtml 排版，
+// 成品跟按「生成」做出來的完全一致，不用 API Key。
+// 內容只在 # 後面，瀏覽器不會把它送到任何伺服器。
+// 沒有 #nl= 時這段什麼都不做，平常的用法不受影響。
+(function importFromHash() {
+  const m = location.hash.match(/^#nl=([A-Za-z0-9_-]+)$/);
+  if (!m) return;
+  const msg = document.getElementById('importMsg');
+  try {
+    let b64 = m[1].replace(/-/g, '+').replace(/_/g, '/');
+    while (b64.length % 4) b64 += '=';
+    const bytes = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+    const raw = new TextDecoder('utf-8', { fatal: true }).decode(bytes);
+    if (!raw.includes('📍')) throw new Error('內容裡沒有任何一則新聞');
+    previewBox.innerHTML = parseAiResultToHtml(raw);
+    settingsModalOverlay.classList.add('hidden');
+    msg.textContent = '已載入「每日選稿」產生的電子報。確認內容後按下方「⧉ 複製信件內容」，到 Outlook 貼上即可。';
+    msg.classList.remove('hidden');
+    setTimeout(() => msg.scrollIntoView({ block: 'start' }), 50);
+  } catch (e) {
+    msg.style.cssText = 'background:#FFE9E4;border:2px solid #C0341A;color:#8E2410;padding:.6rem .8rem;';
+    msg.textContent = '連結裡的電子報內容讀不出來（' + (e.message || e) + '）。請回 Claude 對話請它重新產生連結。';
+    msg.classList.remove('hidden');
+  }
+})();
 </script>
 </body>
 </html>
