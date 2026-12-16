@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-16T07:57:23.040Z",
+ "generatedAt": "2026-12-16T08:08:17.039Z",
  "keepDays": 7,
  "sources": [
   {
@@ -180,7 +180,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 32
+   "count": 15
   },
   {
    "name": "woshipm",
@@ -288,7 +288,7 @@ window.NEWS_DATA = {
    "feed": "https://decemberpei.cyou/rssbox/pingwest.xml",
    "ok": true,
    "error": null,
-   "count": 28
+   "count": 27
   },
   {
    "name": "TNW",
@@ -473,6 +473,7 @@ window.NEWS_DATA = {
    "site": "https://www.niemanlab.org/reading/",
    "feed": "https://www.niemanlab.org/reading/feed/",
    "enabled": true,
+   "enrich": "niemanlab-reading",
    "note": "Nieman Lab 編輯推薦的他站文章，平日每天約 3～7 則。每則頁面只有標題、一句短評和「→」原文連結，feed 沒有摘要。選稿時網址、媒體名稱、付費牆都以原文為準（2026-12-16 新增）"
   },
   {
@@ -933,6 +934,150 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "192h1w1",
+   "title": "豆包大模型日均 Tokens 超 400 万亿，火山引擎成企业首选AI服务商",
+   "url": "https://www.pingwest.com/w/320787",
+   "summary": "",
+   "date": null,
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "品玩",
+   "tier": "C",
+   "lang": "zh-CN",
+   "site": "https://www.pingwest.com"
+  },
+  {
+   "id": "192h1vz",
+   "title": "微信上线“声音清晰度增强”功能，听障人群迎来“掌上助听器”",
+   "url": "https://www.pingwest.com/w/320785",
+   "summary": "",
+   "date": null,
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "品玩",
+   "tier": "C",
+   "lang": "zh-CN",
+   "site": "https://www.pingwest.com"
+  },
+  {
+   "id": "192h1vy",
+   "title": "小鹏集团正式成立香港研发中心，目标打造小鹏最大国际研发枢纽",
+   "url": "https://www.pingwest.com/w/320784",
+   "summary": "",
+   "date": null,
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "品玩",
+   "tier": "C",
+   "lang": "zh-CN",
+   "site": "https://www.pingwest.com"
+  },
+  {
+   "id": "192h1vx",
+   "title": "Allstate 披露系统中断由 AI 驱动网络攻击导致",
+   "url": "https://www.pingwest.com/w/320783",
+   "summary": "据 TechCrunch 报道，保险机构 Allstate 在最新提交的监管文件中披露，此前导致其系统大规模中断的原因是一场由 AI 驱动的网络攻击。",
+   "date": null,
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "品玩",
+   "tier": "C",
+   "lang": "zh-CN",
+   "site": "https://www.pingwest.com"
+  },
+  {
+   "id": "192h1v6",
+   "title": "梁汝波：视频生成仅占字节推理 Tokens 总量的 1.4%",
+   "url": "https://www.pingwest.com/w/320779",
+   "summary": "",
+   "date": null,
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "品玩",
+   "tier": "C",
+   "lang": "zh-CN",
+   "site": "https://www.pingwest.com"
+  },
+  {
+   "id": "70vtnx",
+   "title": "BBC’s New Funding Plan: Netflix Tax Out, Household Levy In, U.K. Gov’t Touts First Cut in History",
+   "url": "https://www.hollywoodreporter.com/business/business-news/bbc-funding-netflix-tax-out-household-levy-in-first-cut-1236778096",
+   "summary": "\"The deal in the future is everyone has to contribute, but a permanently lower license fee in return,\" says Prime Minister Andy Burnham.",
+   "date": "2026-12-16T08:06:10.000Z",
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "gnnjiz",
+   "title": "美晶片禁令現漏洞 字節跳動仍買進40億美元伺服器、包含輝達H20",
+   "url": "https://news.cnyes.com/news/id/6695079",
+   "summary": "浪潮遭美列黑名單後，關聯企業仍向字節跳動出貨至少40億美元運算設備，涉輝達晶片伺服器。 路透指字節跳動自2022年來進口東南亞伺服器110億美元，約40%由浪潮關係企業供應，集中在2024至2025年。 字節跳動稱遵守各地出口管制；分析師指多批貨未註明晶片規格，恐顯示美國管制仍有漏洞。",
+   "date": "2026-12-16T08:05:25.000Z",
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1isldsg",
+   "title": "给奇观降降温：关于 GPT-6.3 Astra和Skydive的13点冷思考",
+   "url": "https://www.woshipm.com/evaluating/6511317.html",
+   "summary": "GPT-6.3 Astra 和 Skydive 刷屏这两天，作者写了 13 条冷思考：3D 渲染和视觉理解拉出肉眼可见的代差，所以 3D 奇观传播快；但幻觉、额度账单和真实使用体验都值得泼冷水，现在拿它当工具尝鲜即可。 这两天的 AI 圈，像过年一样。 打开推特、即刻和微博，满屏都是关于 GPT-6.3 Astra 和 Skydive的震惊瘫坐。 我稍微聊点不一样的。 先叠个甲，我并不是非要破坏氛围，硬标新立异，常看卫夕文章的读者应该都晓得我还是讲逻辑滴。 这是我第一时间震惊瘫坐跑的视频 说实话，我开始也是震惊瘫坐瘫坐那一波滴。 但跑了更多的一些Case以及看了更多人的实际体感之后，还是觉得有",
+   "date": "2026-12-16T08:03:45.000Z",
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "10tua0h",
+   "title": "鸿蒙 PC 开发资料去哪找？从环境搭建到应用适配，收藏这 5 个入口",
+   "url": "https://www.woshipm.com/share/6511315.html",
+   "summary": "拿到鸿蒙电脑想把手头项目跑起来，先要解决开发工具怎么装、项目依赖有没有适配、去哪找可以参考的应用和源码三个问题。作者整理了鸿蒙电脑开发编程指南、开源生态广场、Harmonybrew 等 5 个入口，从环境搭建到应用适配都能查。 拿到一台鸿蒙电脑，想把手头的项目跑起来，通常会遇到三个问题：开发工具怎么装？项目依赖有没有适配？有没有可以参考的应用和源码？ 从上手文档、命令行工具，到应用样例、第三方库构建配方和开源协作，鸿蒙 PC 开发常用的资料，在下面这 5 个入口就能集中查找。 如果刚开始了解鸿蒙 PC，建议先收藏鸿蒙电脑开发编程指南，再按手头的任务进入对应站点。 01. 鸿蒙电脑开发编程指南：",
+   "date": "2026-12-16T08:00:26.000Z",
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "kyvgsr",
+   "title": "‘Give Me Some Sugah’ Review: Taraji P. Henson and Joey Bada$$ Lead Netflix’s Cavity-Inducing Tyler Perry-Produced Drama",
+   "url": "https://www.hollywoodreporter.com/movies/movie-reviews/give-me-some-sugah-review-taraji-p-henson-netflix-1236777587",
+   "summary": "Aunjanue Ellis-Taylor and Russell Hornsby also star in the film, based on an incredible true story about a Chicago bakery owner and the loyal customer she befriends.",
+   "date": "2026-12-16T08:00:00.000Z",
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "19a4a9v",
+   "title": "全网最抽象的AI提示词，连OpenAI和马斯克的人都看上头了",
+   "url": "https://www.woshipm.com/ai/6511310.html",
+   "summary": "两位主播在 Twitch 直播用 AI 做游戏，xQc 边玩边语音吐槽、用手脚演示动作，还带火了两个单词的提示词 Swarm it，OpenAI 和 Grok 的工程师也来围观连麦。作者记录了这套被称为狂怒提示词的玩法为什么管用、又贵在哪。 1%的灵感，99%的Token。 两位主播在海外游戏直播平台Twitch直播用AI开发游戏，当时吸引近9.5万人同步观看，直播间包揽了当时全站热度榜的前两名。 其中一位就是这几天频繁刷屏的加拿大游戏主播xQc，光是他的直播间就聚集了5万名观众。 这位老兄早年打过守望先锋职业联赛，后来成了Twitch最受欢迎的主播之一。 2023年，另一家直播平台Kick为",
+   "date": "2026-12-16T07:59:14.000Z",
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "jcbd6h",
+   "title": "OpenAI，Google，DeepSeek 同时推“AI操作电脑”，我拿三道真题测完反而冷静了",
+   "url": "https://www.woshipm.com/evaluating/6511299.html",
+   "summary": "12月14日，OpenAI 推 Skydive、谷歌给 Gemini 加 Agent 标签页、DeepSeek 更新 V4.1-Flash-1214，三家同做 AI 操作电脑。作者拿 Mac 出了三道真题实测，从转正扫描件到跨软件录表格，结论是现实比宣传冷静得多。 这两天刷手机，满屏都在聊同一件事：AI 要开始直接接管你的电脑了。 12 月 14 号那天，三家大厂像是约好了一样，一块儿放了动作。OpenAI 在 ChatGPT Mac 版里推了个叫 Skydive 的功能，实时看着屏幕替你点鼠标；谷歌在 Gemini 左侧加了个 Agent 标签页，主打在云端替你查邮箱、看日历、跑网页；Dee",
+   "date": "2026-12-16T07:57:47.000Z",
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
    "id": "b4x6u4",
    "title": "Anthropic內部報告：AI代理數量已是員工8倍，包辦逾90%程式碼，但人類「根本讀不完」",
    "url": "https://www.bnext.com.tw/article/93528/anthropic-scaling-agents-report-verification-bottleneck",
@@ -943,6 +1088,18 @@ window.NEWS_DATA = {
    "tier": "A",
    "lang": "zh-TW",
    "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "icxte3",
+   "title": "即时零售不是懒人经济，是“等不了经济”！",
+   "url": "https://www.woshipm.com/share/6511201.html",
+   "summary": "美团闪购非食品牌的增长数据令人震惊：戴尔成交额增长60倍，百货业态增长40倍。这背后是即时零售从应急需求到日常消费的演进逻辑。本文深度拆解四轮进化路径与七个共性打法，为非食品牌老板提供一套可复用的增长方法论。 刘老实最近认真研究了美团闪购商家中心公布的非食品牌即时零售案例，以及美团官方战报和即时零售产业大会披露的相关数据。 看完之后，我有一个强烈的感受：这些案例单独看，是一个个品牌各自的成功故事；但放在一起看，其实是一部完整的商业演进史。 下面这篇文章，我想跟你聊聊这背后的一整套逻辑，以及更重要的——如果你是一个非食品牌的老板，这套逻辑对你意味着什么。 01 先从一个反常识的数字说起 2025",
+   "date": "2026-12-16T07:55:19.000Z",
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
   },
   {
    "id": "gnnji0",
@@ -969,6 +1126,30 @@ window.NEWS_DATA = {
    "site": "https://www.huxiu.com"
   },
   {
+   "id": "1nh14yu",
+   "title": "一小时卖到 200 美金，硅谷实验室正在全球花钱买普通人的打工录像",
+   "url": "https://www.woshipm.com/ai/6511115.html",
+   "summary": "现在全世界有不少工厂、餐厅后厨、仓库和普通人家里，有人额头绑着摄像头、手上戴着传感器手套叠毛巾切菜，录下的一小时画面正流向硅谷机器人实验室，最高出价200美金一小时，用来喂养2030年的机器人。一位旧金山数据掮客把这门暗战摊开讲了。 现在全世界有不少工厂、餐厅后厨、仓库和普通人家里，有人额头上绑着摄像头，或者手上戴着带传感器的手套，像平时一样叠毛巾、切菜、拧瓶盖、分拣包裹。他们不是在拍短视频，录下来的每一小时画面，正在流向硅谷的机器人实验室，用来喂养 2030 年的机器人。 最近，一位叫 Jake 的旧金山独立数据掮客，把自己过去一个月跑这个圈子的见闻摊开讲了一遍。他平时帮手里有闲置数据的公司",
+   "date": "2026-12-16T07:47:49.000Z",
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "1m6fiuc",
+   "title": "手把手教你用DeepSeek Harness搭本地量化系统，小白也能玩量化了！",
+   "url": "https://www.woshipm.com/ai/6511113.html",
+   "summary": "作者用DeepSeek Harness接入PandaAI CLI，在上海期货交易所背景的SimNow仿真盘上跑通查盘口、算保证金、交易预演与模拟下单。文章顺带科普回测：量化不是让电脑全自动买卖，而是先把想法写成规则，再用历史数据检验是否有效。 写在前面-合规声明 本文全程基于上海期货交易所官方背景的 SimNow 仿真模拟盘 进行 AI 工具能力实测与投资基础知识科普，不涉及任何具体个股推荐，不构成任何投资建议。金融市场有风险，期货交易自带杠杆风险更高，切勿盲目入市。 老粉应该知道，我裸辞做AI前的最后一份工作是在证券公司。按理说算半个圈内人吧，但说实话，自己炒股基本还是凭感觉瞎买。。 还记得",
+   "date": "2026-12-16T07:46:42.000Z",
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
    "id": "1j6rlg8",
    "title": "“我花了一年时间与Anthropic员工交谈，这是他们所相信的”",
    "url": "https://www.huxiu.com/article/4913951.html",
@@ -979,6 +1160,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1k8j3nl",
+   "title": "WorkBuddy，已成超级符号",
+   "url": "https://www.woshipm.com/ai/6511110.html",
+   "summary": "腾讯将AI编程助手CodeBuddy改名为WorkBuddy Code，更换Logo并升级WorkBuddy系列品牌。作者认为，一是编程与办公边界愈发模糊，Code和Work相互渗透；二是统一品牌，让WorkBuddy这个符号覆盖办公与编程。 腾讯大肆官宣，将启动腾讯的AI编程助手 CodeBuddy 改名。 由 CodeBuddy，改名为 WorkBuddy Code。 Logo，也将替换成新 logo。 其实，CodeBuddy不只是简单改名。 而是启动全域品牌升级，升级为 WorkBuddy 系列品牌。 官网也在更新中，元素都已显示为 WorkBuddy Code。 01 改名原因 Co",
+   "date": "2026-12-16T07:44:12.000Z",
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
   },
   {
    "id": "ur9nz4",
@@ -1003,6 +1196,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.managertoday.com.tw"
+  },
+  {
+   "id": "9xwm5k",
+   "title": "芬蘭總統在 G20 示警半年內恐有 AI 災難，稱失控 AI 代理「一定」牽涉其中",
+   "url": "https://techorange.com/2026/12/16/g20-stubb-ai-catastrophe-warning",
+   "summary": "美國時間 12/14，G20 領袖峰會在美國總統川普位於邁阿密地區的高爾夫球場開幕。根據芬蘭公共廣播《Yle》報導，芬蘭總統史塔布（Alexander Stubb）應川普邀請出席並發言，是在任芬蘭總統第二次參加 G20 峰會。他在首場會議上對各國領袖表示：「我預測未來 6 個月內，我們會遇上某種形式的 AI 災難。」並點名失控的 AI 代理（AI agents）與不受控的前沿模型（frontier models）。 政治新聞媒體《POLITICO》分析，英國、德國領袖當天同樣對 AI 風險發出警告，呼應了所謂中等強國想對前沿模型取得監管權的努力；但這些模型主要由美國與中國開發。據《半島電視台》",
+   "date": "2026-12-16T07:31:33.000Z",
+   "firstSeen": "2026-12-16T08:08:17.039Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
   },
   {
    "id": "13caica",
@@ -28898,18 +29103,6 @@ window.NEWS_DATA = {
    "url": "https://www.woshipm.com/ai/6507542.html",
    "summary": "年末复盘最难的是想不起来。Obsidian CEO Steph Ango 的 40 个问题流传近十年，靠极细的生活切片绕开宏大叙事。这套框架怎么用，为什么比硬写年终总结更有效。 AI 发展如此迅猛，如果照这么发展下去，不出 30 天，人类……就进入 2027 年了。 站在一年之末，12 月天然是一个复盘月。中国人讲究“继往开来”，年底总结的过程，就是“继往”的过程，盘一盘一年的收获与付出，清点一下自己的人生行囊，认真的“继往”，是为了更好的“开来”。 但如果直接对着一张白纸，硬想这一年发生的事，大概率什么也想不起来，记忆没有消散，而是需要一些引导去调动起来。所以在年度复盘的过程中，我们可以用到",
    "date": "2026-12-09T08:11:19.000Z",
-   "firstSeen": "2026-12-09T21:44:43.767Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "iox5sq",
-   "title": "单日下载量超10万登顶美国总榜和App Store，密友社交赛道又杀出了一匹黑马？",
-   "url": "https://www.woshipm.com/share/6507553.html",
-   "summary": "Frenzy 单日下载量破 10 万，连续一个月稳在美国工具榜前十，全球下载接近 150 万，美国地区就占 115 万。密友社交这条赛道反复被验证又反复失效，这匹黑马踩中的到底是什么？ 当传统的社交媒体平台还在用算法推荐把无数陌生人连成一片时，一款反其道而行之的产品正在悄悄爬上美国榜单前列——这款产品就是「Frenzy-friends only」（下文简称「Frenzy」）。 「Frenzy」于去年年底上线App Store，但直到今年11月才正式起量。正式起量至今的这一个多月时间内，「Frenzy」日均下载量均过万，12月4-8日，日下载量更是均保持在10万以上，这一增速，令「Frenzy」",
-   "date": "2026-12-09T08:01:31.000Z",
    "firstSeen": "2026-12-09T21:44:43.767Z",
    "source": "woshipm",
    "tier": "B",
