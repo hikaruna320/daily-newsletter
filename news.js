@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-17T05:30:38.155Z",
+ "generatedAt": "2026-12-17T06:38:17.711Z",
  "keepDays": 7,
  "sources": [
   {
@@ -72,7 +72,7 @@ window.NEWS_DATA = {
    "feed": "https://rss.bnextmedia.com.tw/feed/bnext",
    "ok": true,
    "error": null,
-   "count": 6
+   "count": 9
   },
   {
    "name": "虎嗅网",
@@ -99,7 +99,7 @@ window.NEWS_DATA = {
    "feed": "https://www.semafor.com/rss.xml",
    "ok": true,
    "error": null,
-   "count": 6
+   "count": 3
   },
   {
    "name": "Poynter",
@@ -180,7 +180,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 10
+   "count": 43
   },
   {
    "name": "woshipm",
@@ -198,7 +198,7 @@ window.NEWS_DATA = {
    "feed": "https://www.ifanr.com/feed",
    "ok": true,
    "error": null,
-   "count": 17
+   "count": 18
   },
   {
    "name": "TheWrap",
@@ -279,7 +279,7 @@ window.NEWS_DATA = {
    "feed": "https://www.managertoday.com.tw/rss",
    "ok": true,
    "error": null,
-   "count": 8
+   "count": 9
   },
   {
    "name": "品玩",
@@ -933,6 +933,198 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "1flxdfg",
+   "title": "2027羊年吉祥話168則！四字賀詞、搞笑諧音梗、長輩拜年祝福，還能隨機抽一句傳LINE",
+   "url": "https://www.bnext.com.tw/article/93546/2027-goat-year-greetings",
+   "summary": "2027羊年吉祥話168則，整理四字賀詞、搞笑諧音梗、長輩拜年祝福、商務賀詞、紅包袋、英語及台語祝福，還能隨機抽取吉祥話，一鍵複製傳LINE。",
+   "date": "2026-12-17T06:33:58.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "1pce13o",
+   "title": "英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
+   "url": "https://www.ifanr.com/1702191",
+   "summary": "真·抢显卡#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "date": "2026-12-17T06:16:15.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "爱范儿",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.ifanr.com/"
+  },
+  {
+   "id": "tq9atl",
+   "title": "Google 推出 Gemini Titanium 資安模型！48 小時助研究員找出逾百個零時差漏洞",
+   "url": "https://www.inside.com.tw/article/43202-google-gemini-titanium-frontier-cyber-defense",
+   "summary": "考量模型同時具備強大的攻擊與防禦能力，Google 僅向通過額外資格及安全審查的機構開放 Gemini Titanium 使用權限。",
+   "date": "2026-12-17T06:09:00.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "INSIDE",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.inside.com.tw"
+  },
+  {
+   "id": "1jsdc9p",
+   "title": "三星德州晶片投資擴大到最高 1,330 億美元，再蓋 3 座 2 奈米廠",
+   "url": "https://www.inside.com.tw/article/43201-samsung-texas-chip-investment-133-billion-three-more-fabs-2nm-taylor-2027-2030",
+   "summary": "三星 12 月 16 日表示，將把德州半導體投資由超過 370 億美元提高到最高 1,330 億美元，再增建 3 座晶圓廠，其中約 750 億美元用於採 2 奈米製程的先進邏輯晶片與先進封裝。Taylor 首座廠已啟用，量產目標仍是 2027 年。",
+   "date": "2026-12-17T06:09:00.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "INSIDE",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.inside.com.tw"
+  },
+  {
+   "id": "1op75os",
+   "title": "中信金 310 億現金併安泰銀！首創「同股不同價」交易，預計 2027 年交割",
+   "url": "https://www.managertoday.com.tw/articles/view/73617",
+   "summary": "中信金宣布以 310 億元現金收購安泰銀，首創「同股不同價」模式：一般股每股 20.6 元，隆力私募股僅 8.4 元。併購後分行衝 210 家，員工保障 36 個月不裁員。",
+   "date": "2026-12-17T06:06:46.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "經理人",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.managertoday.com.tw"
+  },
+  {
+   "id": "a3i89h",
+   "title": "7-11日本搶攻100萬越南、尼泊爾居民！推「家鄉味」專區，為何超商不再只做觀光客生意？",
+   "url": "https://www.bnext.com.tw/article/93537/seven-eleven-japan-vietnamese-nepalese-residents-food",
+   "summary": "7-11日本12月15日起在東京20多家門市設家鄉味商品專區，鎖定約100萬名越南、尼泊爾籍居民。日本國籍人口跌破1.2億，超商轉攻外籍居民。",
+   "date": "2026-12-17T06:03:28.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "gnodr2",
+   "title": "物理AI徹底起飛！馬斯克預告：Optimus人形機器人明年投入Cyber​​cab清潔計畫",
+   "url": "https://news.cnyes.com/news/id/6696369",
+   "summary": "Dave Lee預測2027年Optimus將在特斯拉專屬超充站為Cybercab清潔與補能，馬斯克回覆「100分」表情 特斯拉德州奧斯丁兩座Robotaxi私人超充站已投用，合計120個專用車位 Optimus量產仍受限，第三代累計約1000至1200台；馬斯克稱規模化量產窗口在2027年第四季",
+   "date": "2026-12-17T06:00:06.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "318rg",
+   "title": "馬斯克自研 AI 晶片再下一城！SpaceX 傳攜手博通、鎖定台積電代工",
+   "url": "https://www.inside.com.tw/article/43203-spacex-broadcom-custom-ai-chip-tsmc",
+   "summary": "SpaceX 計畫委託台積電代工，而非使用馬斯克旗下 Tesla 與 SpaceX 共同興建的德州 Terafab 晶圓廠。",
+   "date": "2026-12-17T05:56:00.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "INSIDE",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.inside.com.tw"
+  },
+  {
+   "id": "1x28r6i",
+   "title": "Google祭出最強資安AI「Gemini Titanium」，48小時抓出逾百個零時差漏洞、15分鐘攻破雲端",
+   "url": "https://www.bnext.com.tw/article/93538/google-gemini-titanium-cybersecurity-model",
+   "summary": "Google發表資安專用模型Gemini Titanium，稱5組研究員48小時內找出逾100個零時差漏洞，因攻防兩用，只開放審核通過的夥伴使用。",
+   "date": "2026-12-17T05:55:45.000Z",
+   "firstSeen": "2026-12-17T05:30:38.155Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "y419g2",
+   "title": "为什么还得上名校？科学研究发现：教育回报可以跨越几代人",
+   "url": "https://www.huxiu.com/article/4914242.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/17/47626-prod-db-general-1-1797486430004.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-17T05:48:35.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "gnoegk",
+   "title": "《大賣空》貝瑞出清輝達賣權、改買長天期買權 卻警告熊市還很漫長",
+   "url": "https://news.cnyes.com/news/id/6696413",
+   "summary": "貝瑞出清最後一批輝達賣權，改買長天期價外買權，稱是防範AI股在熊市中強勁反彈。 他也加碼 Deckers、Adobe、勃肯、Booking 等消費與軟體股，押注部分個股可能迎來元月反彈。 房地美次順位特別股轉換為普通股，認列虧損抵稅並提高對房利美、房地美的曝險。",
+   "date": "2026-12-17T05:44:17.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1xoomz6",
+   "title": "Anthropic 攜手 Arm 推進模型硬體標準 MHS，讓 AI Agent 操作機器人、感測器與工廠設備",
+   "url": "https://www.inside.com.tw/article/43197-arm-anthropic-mhs-ai-agents-robots",
+   "summary": "Anthropic 將 Arm 列為模型硬體標準 MHS 的主要共同開發者，把 AI Agent 能操作的設備從實驗儀器擴大到機器人與感測器。",
+   "date": "2026-12-17T05:40:00.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "INSIDE",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.inside.com.tw"
+  },
+  {
+   "id": "ha89tk",
+   "title": "辞职后去摆摊，我在市集谋“出路”",
+   "url": "https://www.huxiu.com/article/4914239.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/17/47625-prod-gptqnf-general-1-1797485649636.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-17T05:35:34.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "10eded3",
+   "title": "別再一句Prompt叫AI寫完專案！OpenAI工程師揭「協作5步驟」：為何繞遠路，有時候才是最快的捷徑？",
+   "url": "https://www.bnext.com.tw/article/93534/thariq-shihipar-ai-agent-5-step-workflow",
+   "summary": "Claude Code前工程師Shihipar說，讓AI Agent一次做完複雜專案，他通常會後悔。他的5步驟：先讓AI訪談你、看過原型，再拆小塊做。",
+   "date": "2026-12-17T05:33:25.000Z",
+   "firstSeen": "2026-12-16T09:30:41.034Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "11y47nx",
+   "title": "限制承包商薪資底線與車輛安全規範？亞馬遜警告紐約市配送法案恐致每筆訂單增約5美元",
+   "url": "https://mashdigi.com/amazon-delivery-protection-act-impact",
+   "summary": "法案要求倉儲業者申請市級許可並讓配送承包商自主排路線與招募，支持方則訴求勞工保障與道路安全…閱讀全文：限制承包商薪資底線與車輛安全規範？亞馬遜警告紐約市配送法案恐致每筆訂單增約5美元",
+   "date": "2026-12-17T05:31:21.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
+  },
+  {
+   "id": "1hmuqyo",
+   "title": "President Trump Vetoes Epstein Files Bill Minutes Before Midnight Deadline",
+   "url": "https://www.thewrap.com/media-platforms/politics/president-trump-vetoes-epstein-files-transparency-act-minutes-before-deadline",
+   "summary": "The GOP-majority Senate and House unanimously voted to pass the Epstein Files Transparency Act II weeks prior The post President Trump Vetoes Epstein Files Bill Minutes Before Midnight Deadline appeared first on TheWrap.",
+   "date": "2026-12-17T05:30:46.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
    "id": "192h2lk",
    "title": "SpaceX 传与博通合作自研 AI 芯片",
    "url": "https://www.pingwest.com/w/320832",
@@ -1077,6 +1269,18 @@ window.NEWS_DATA = {
    "site": "https://www.inside.com.tw"
   },
   {
+   "id": "18axfjo",
+   "title": "我的白大褂情结",
+   "url": "https://www.huxiu.com/article/4914217.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/17/125956621177.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><p><span>本文来自微信公众号：</span><a style=\"text-decoration: none;\" href=\"https://mp.weixin.qq.com/s/RuD",
+   "date": "2026-12-17T05:13:04.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "1x7wz5u",
    "title": "爭鮮加碼冷鏈物流！攜手永聯打造智慧物流中心，連鎖餐飲為何把戰場延伸到倉庫？",
    "url": "https://www.bnext.com.tw/article/93543/sushi-express-alp-frozen-automated-warehouse",
@@ -1111,6 +1315,30 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.adexchanger.com"
+  },
+  {
+   "id": "iex51o",
+   "title": "49元的酸奶卖不动了，Blueglass决定卖你一枚戒指",
+   "url": "https://www.huxiu.com/article/4914200.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/17/104705234388.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/ai-article-audio/202612/17/p",
+   "date": "2026-12-17T05:03:43.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "ep11kk",
+   "title": "大瓶装涨到11.3%，谁拿走了这瓶水的红利",
+   "url": "https://www.huxiu.com/article/4914235.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/17/47623-prod-db-general-1-1797483608457.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-17T05:02:27.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "1w9bbdq",
@@ -1557,18 +1785,6 @@ window.NEWS_DATA = {
    "site": "https://news.cnyes.com"
   },
   {
-   "id": "1x28r6i",
-   "title": "Google祭出最強資安AI「Gemini Titanium」，48小時抓出逾百個零時差漏洞、15分鐘攻破雲端",
-   "url": "https://www.bnext.com.tw/article/93538/google-gemini-titanium-cybersecurity-model",
-   "summary": "Google發表資安專用模型Gemini Titanium，稱5組研究員48小時內找出逾100個零時差漏洞，因攻防兩用，只開放審核通過的夥伴使用。",
-   "date": "2026-12-17T03:38:29.000Z",
-   "firstSeen": "2026-12-17T05:30:38.155Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
    "id": "3lflxb",
    "title": "全球下载破2500万，这款重庆团队的出海社交APP，踩中了一条高潜力的增量赛道？",
    "url": "https://www.woshipm.com/share/6511779.html",
@@ -1989,6 +2205,18 @@ window.NEWS_DATA = {
    "site": "https://www.ifanr.com/"
   },
   {
+   "id": "yf5r3a",
+   "title": "X removes post view counts in the main feed",
+   "url": "https://www.socialmediatoday.com/news/x-removes-post-view-counts-in-the-main-feed/886128",
+   "summary": "<p>The platform has not offered an official explanation, but its Grok chatbot confirmed the change, which GadgetBond first reported.</p>",
+   "date": "2026-12-17T02:25:18.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
+  },
+  {
    "id": "7by09a",
    "title": "請AI想點子，怎麼老是想到你做過的事？我用「奔馳法」找出13個新做法",
    "url": "https://www.bnext.com.tw/article/93536/ai-scamper-brainstorming-guide",
@@ -2001,6 +2229,18 @@ window.NEWS_DATA = {
    "site": "https://www.bnext.com.tw"
   },
   {
+   "id": "1cns3rf",
+   "title": "Meta shares early holiday shopping data from Adobe Analytics",
+   "url": "https://www.socialmediatoday.com/news/meta-shares-early-holiday-shopping-data-from-adobe-analytics/886127",
+   "summary": "<p>For the five-day Black Friday-to-Cyber Monday period, U.S. online spending rose nearly 10%, with a 91% increase in artificial intelligence retail traffic on Cyber Monday.</p> <p>&nbsp;</p>",
+   "date": "2026-12-17T02:21:08.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
+  },
+  {
    "id": "1kkyent",
    "title": "硅谷押注的“AI同事”正在撤退：不是模型不够强，是判断层的账压根算不过来",
    "url": "https://www.huxiu.com/article/4914186.html",
@@ -2011,6 +2251,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "6ywdbo",
+   "title": "Snapchat adds AI-generated study tool",
+   "url": "https://www.socialmediatoday.com/news/snapchat-adds-ai-generated-study-tool/886126",
+   "summary": "<p>The app&rsquo;s artificial intelligence chatbot now offers quizzes and flashcards for common school subjects, albeit with a significant disclaimer.</p>",
+   "date": "2026-12-17T02:18:40.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
   },
   {
    "id": "1l897q2",
@@ -2031,6 +2283,30 @@ window.NEWS_DATA = {
    "summary": "當前深陷輿論漩渦和股價腰斬震盪的輝達，並不是錢伯斯最擔心的科技公司。 儘管輝達創始人黃仁勳掀起軒然大波，但這家晶片製造商仍會安然無恙。 這場AI熱潮在不斷催生出超級贏家的同時，也會留下一地企業殘骸。",
    "date": "2026-12-17T02:16:41.000Z",
    "firstSeen": "2026-12-17T05:30:38.155Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1984d6",
+   "title": "Meta faces more fines and lawsuits over ads and AI",
+   "url": "https://www.socialmediatoday.com/news/meta-faces-more-fines-and-lawsuits-over-ads-and-ai/886125",
+   "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/_F9K7808g-egAJKt4BktdI9h92MmalSfxjmoYu3HMRM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8ySDNZQlJBLmpwZw==.webp\"/></div></figure><p>France and Italy levied fines totaling more than $1 billion over advertising and artificial in",
+   "date": "2026-12-17T02:15:57.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
+  },
+  {
+   "id": "gnoc47",
+   "title": "AI風向明年大變？民主黨發布《AI權利法案》 十點監管藍圖劍指任何AI安全與資料中心爭議",
+   "url": "https://news.cnyes.com/news/id/6696182",
+   "summary": "Jeffries公布《AI Bill of Rights》，以10點原則勾勒民主黨2027年AI監管路線圖 要求AI可被人工關閉、發布前須獨立安全測試，企業須為危害公共安全負責 並納入兒童、IP、資料中心、Token費用等規範；法案仍面臨川普否決權阻礙",
+   "date": "2026-12-17T02:10:09.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
    "source": "鉅亨網",
    "tier": "B",
    "lang": "zh-TW",
@@ -2121,6 +2397,18 @@ window.NEWS_DATA = {
    "site": "https://www.searchenginejournal.com"
   },
   {
+   "id": "gnobzm",
+   "title": "美國司法部遭AI網路攻擊 微軟IIS漏洞波及全球56國",
+   "url": "https://news.cnyes.com/news/id/6696132",
+   "summary": "代理式AI正在加速網路攻擊，美國司法部淪為最新受害者。 駭客利用AI工具攻擊美國司法部緊急警報系統，有證據顯示聯邦執法人員的數據遭竊取。 知情人士透露，此次遭到攻擊的是美國司法部由資訊總監辦公室負責運作的緊急警報系統。",
+   "date": "2026-12-17T01:35:51.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "t0tvlc",
    "title": "NASA 開放認領！Roman 太空望遠鏡首張照片的像素，上線後逾 100 萬人響應",
    "url": "https://www.inside.com.tw/article/43175-nasa-roman-space-telescope-adopt-a-pixel-carina-nebula-first-image-1-million-claimed",
@@ -2131,6 +2419,18 @@ window.NEWS_DATA = {
    "tier": "A",
    "lang": "zh-TW",
    "site": "https://www.inside.com.tw"
+  },
+  {
+   "id": "gnobzn",
+   "title": "AI股跌成這樣私募還在衝！Databricks 再募40億美元 估值2360億美元 執行長：不急IPO",
+   "url": "https://news.cnyes.com/news/id/6696133",
+   "summary": "人工智慧(AI)股今年劇烈震盪之際，數據分析公司Databricks估值卻在4個月內飆升24%至2360億美元，私募市場對AI基礎設施的熱情未減。 《路透社》與《華爾街日報》報導，Databricks完成新一輪40億美元策略性融資，估值由8月的1900億美元跳升至2360億美元。 Databri",
+   "date": "2026-12-17T01:30:06.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "ivmu4x",
@@ -2157,6 +2457,18 @@ window.NEWS_DATA = {
    "site": "https://www.huxiu.com"
   },
   {
+   "id": "gnoc55",
+   "title": "高盛預警：美國衰退機率上升至20% AI投資降溫+Fed升息拖累明年經濟",
+   "url": "https://news.cnyes.com/news/id/6696193",
+   "summary": "高盛下調2027年美國實質GDP成長率至2%，未來12個月衰退機率由15%升至20%。 Jan Hatzius稱Fed重啟升息致金融條件較今夏緊縮約100個基點，料拖累成長約0.5個百分點。 AI拉動降溫、通膨與房市承壓，就業維持低招聘低裁員；華爾街仍看標普500 2027年底逾8,500點。",
+   "date": "2026-12-17T01:15:14.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "bx8pck",
    "title": "不是美妆市场不行了，是你从来就没有正在进入过美妆市场",
    "url": "https://www.huxiu.com/article/4914163.html",
@@ -2179,6 +2491,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "gnobzo",
+   "title": "川普出手救AI？奪版權局任命權 訓練用版權作品恐全面放行",
+   "url": "https://news.cnyes.com/news/id/6696134",
+   "summary": "川普取得美國版權局人事任命權，AI公司以受版權保護作品訓練模型的合法性恐出現轉向。 川普上周六簽署法案，將美國版權局自國會圖書館拆出，改由總統任命局長。 美國政府今年9月在《紐約時報》告OpenAI案表態支持OpenAI，業界憂AI訓練免責衝擊創作者權益。",
+   "date": "2026-12-17T01:10:06.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "684gu8",
@@ -2241,6 +2565,18 @@ window.NEWS_DATA = {
    "site": "https://www.huxiu.com"
   },
   {
+   "id": "gnoc48",
+   "title": "輝達反彈3.4%！《大賣空》貝瑞出清賣權改買進看漲選擇權 但仍打算在「這價位」附近做空",
+   "url": "https://news.cnyes.com/news/id/6696183",
+   "summary": "貝瑞買進輝達看漲選擇權後，但仍打算近200美元時再做空 他也趁12月稅損賣壓加碼Build-A-Bear、Lululemon、Deckers Outdoor並增持Adobe、Fiserv 貝瑞看好Build-A-Bear跌破18美元後的清算價值約9美元，認為低負債、分紅回購與海外展店可提升回報。",
+   "date": "2026-12-17T00:51:06.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "1qw1qdx",
    "title": "我们为这样的世界努力了很久，却几乎没想过抵达之后怎么办",
    "url": "https://www.huxiu.com/article/4914155.html",
@@ -2287,6 +2623,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "gnob3m",
+   "title": "輝達RTX 3070 Ti復產懸了！傳「新顯卡」用的是4年前庫存晶片",
+   "url": "https://news.cnyes.com/news/id/6696015",
+   "summary": "傳輝達 RTX 3070 Ti 擬重返中國市場，但《Tom's Hardware》指較可能是轉售舊訂單、消化庫存。 技嘉、微星、同德接手 GA102 晶片；部分晶片產於 2022 年第 14 週，技嘉與微星料本月出貨。 若復產需搶三星 8 奈米產能，且 GDDR6X 來源未明。",
+   "date": "2026-12-17T00:30:08.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
   },
   {
    "id": "16i6m1s",
@@ -3283,6 +3631,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://thenextweb.com"
+  },
+  {
+   "id": "17dn9a0",
+   "title": "Meta implements teen restrictions in the U.S.",
+   "url": "https://www.socialmediatoday.com/news/meta-implements-teen-restrictions-in-the-us/886121",
+   "summary": "<p>The company agreed to limit usage for teens under age 18 as part of a landmark $18 billion lawsuit settlement.</p>",
+   "date": "2026-12-16T19:44:11.000Z",
+   "firstSeen": "2026-12-17T06:38:17.711Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
   },
   {
    "id": "1azb6v8",
@@ -6055,18 +6415,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "en",
    "site": "https://www.adweek.com"
-  },
-  {
-   "id": "10eded3",
-   "title": "別再一句Prompt叫AI寫完專案！OpenAI工程師揭「協作5步驟」：為何繞遠路，有時候才是最快的捷徑？",
-   "url": "https://www.bnext.com.tw/article/93534/thariq-shihipar-ai-agent-5-step-workflow",
-   "summary": "前Claude Code工程師Shihipar說，讓AI Agent一次做完複雜專案，他通常會後悔。他的5步驟：先讓AI訪談你、看過原型，再拆小塊做。",
-   "date": "2026-12-16T08:58:24.000Z",
-   "firstSeen": "2026-12-16T09:30:41.034Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
   },
   {
    "id": "7kmy4j",
@@ -9876,7 +10224,7 @@ window.NEWS_DATA = {
    "id": "1w31mmd",
    "title": "Snapchat shares 2026 usage data",
    "url": "https://www.socialmediatoday.com/news/snapchat-shares-2026-usage-data/885984",
-   "summary": "<p>The platform said audio calls and video calls were up year over year and that voice notes were also gaining traction.</p>",
+   "summary": "<p>Audio calls and video calls were up year over year, and voice notes are also gaining traction.</p>",
    "date": "2026-12-15T21:37:51.000Z",
    "firstSeen": "2026-12-16T05:30:38.433Z",
    "source": "Social Media Today",
@@ -9910,7 +10258,7 @@ window.NEWS_DATA = {
   },
   {
    "id": "1cc061i",
-   "title": "YouTube shares stats on connected TV usage in 2026",
+   "title": "YouTube shares stats on CTV usage in 2026",
    "url": "https://www.socialmediatoday.com/news/youtube-shares-stats-on-connected-tv-usage-in-2026/885980",
    "summary": "<p>The platform said that people watched more than 2 billion hours of Shorts each month and more than 900 million hours of podcasts.</p>",
    "date": "2026-12-15T21:20:26.000Z",
@@ -9982,9 +10330,9 @@ window.NEWS_DATA = {
   },
   {
    "id": "bnha0",
-   "title": "Snap Inc. executive says ad impressions will matter less than experiences in 2027",
+   "title": "Snap executive says ad impressions will matter less than experiences in 2027",
    "url": "https://www.socialmediatoday.com/news/snap-inc-executive-says-ad-impressions-will-matter-less-than-experiences-i/885974",
-   "summary": "<p>President of the Americas Mary Ann Belliveau said artificial intelligence tools have made grabbing attention less valuable for brands than motivating users to take action.</p>",
+   "summary": "<p>President of the Americas Mary Ann Belliveau said AI tools have made grabbing attention less valuable for brands than motivating users to take action.</p>",
    "date": "2026-12-15T19:43:40.000Z",
    "firstSeen": "2026-12-16T05:30:38.433Z",
    "source": "Social Media Today",
@@ -31435,222 +31783,6 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.managertoday.com.tw"
-  },
-  {
-   "id": "zuqfhq",
-   "title": "现在黄仁勋的工资比你的低了",
-   "url": "https://www.huxiu.com/article/4912411.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/10/4742-prod-db-general-1-1796883761236.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>也算是轮到咱的工资比黄仁勋的还高了。英伟达最新文件披露，黄仁勋现在的年薪仅有一美元。你没看错，一美元，不到十块钱。最好笑的是，这个消息爆出",
-   "date": "2026-12-10T06:32:29.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1p3fwxh",
-   "title": "“护学岗”的击鼓传花，这次传到了警察手上",
-   "url": "https://www.huxiu.com/article/4912427.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/10/46701-prod-db-general-1-1796884190501.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>“公安机关“护学岗”设置要达到100%，学生上下学时段做到‘见警察、见警车、见警灯’。”这是近日发布的《关于深入推进基础教育高质量发展的",
-   "date": "2026-12-10T06:32:09.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1og53v8",
-   "title": "面对华人厨师之死，美国“进步派”怎么不“进步”了？",
-   "url": "https://www.huxiu.com/article/4912426.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/10/46700-prod-gptqnf-general-1-1796884164665.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>中国厨师梁杰财在美国纽约遇袭身亡，纽约华人、亚裔社区随后迅速组织集会游行，规模为近年少见。“我们都是梁杰财”——被叫作“沉默的模",
-   "date": "2026-12-10T06:30:51.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1t4mbvn",
-   "title": "傳南韓最大海外併購！三星電子 145 億美元全現金收購 Modexus，瞄準全球資料中心冷卻市場",
-   "url": "https://www.inside.com.tw/article/43140-samsung-modexus-acquisition-data-center-cooling",
-   "summary": "三星電子 12 月 8 日宣布以每股 267.35 美元現金收購 Modexus（前身是美國散熱廠 Modine），股權價值約 145 億美元，全數用手上現金支付，交易不附融資條件。本文從 Modexus 資料中心營收單季年增 95% 的財報數字，加上三星前一年收購 FläktGroup 的布局，拆解三星為何把暖通空調列為 DX 部門的成長引擎。",
-   "date": "2026-12-10T06:21:00.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "INSIDE",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.inside.com.tw"
-  },
-  {
-   "id": "1ovlkfi",
-   "title": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
-   "url": "https://www.ifanr.com/1699994",
-   "summary": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "date": "2026-12-10T06:20:18.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "爱范儿",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.ifanr.com/"
-  },
-  {
-   "id": "1txcik3",
-   "title": "越来越多的科技公司开始把摩天大楼横着放了",
-   "url": "https://www.huxiu.com/article/4912326.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/10/46657-prod-db-general-1-1796861790225.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>最近我们发现，长度超过高度的楼，开始在全球最繁忙的城市里纷纷冒出来。最典型的一栋，是谷歌在伦敦国王十字区建的那座新总部，也是谷歌和Dee",
-   "date": "2026-12-10T06:20:02.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1jtvrxq",
-   "title": "Hyundai NEXO 單次加氫行駛 1,469 公里，打破 Toyota 保持五年的金氏世界紀錄",
-   "url": "https://www.inside.com.tw/article/43139-hyundai-nexo-fcev-record",
-   "summary": "現代汽車 NEXO 氫燃料電池車於日本以單次加氫行駛 1,468.95 公里，刷新金氏世界紀錄。此項成績由未經改裝的量產車於公共道路達成，超越豐田 Mirai 先前保持的 1,360.378 公里紀錄。",
-   "date": "2026-12-10T06:20:00.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "INSIDE",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.inside.com.tw"
-  },
-  {
-   "id": "f2qxjo",
-   "title": "Google 加入 AI Agent 可愛化戰局，但 minis 究竟長什麼樣子？",
-   "url": "https://www.inside.com.tw/article/43136-google-gemini-minis-ai-agent-workspace",
-   "summary": "Meta 有 Jolly，OpenAI 有 Dots，Google 也有自己的 AI 小麻糬了？有趣的是，這群名為 minis 的 AI 代理，連長什麼樣子都還有待 Google 親自解答。",
-   "date": "2026-12-10T06:18:00.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "INSIDE",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.inside.com.tw"
-  },
-  {
-   "id": "23jlob",
-   "title": "ChatGPT 暴力對話可被強制結束、帳號停權 24 小時！Dots 同步測試替你打電話",
-   "url": "https://www.inside.com.tw/article/43137-openai-chatgpt-violence-interventions-dots-phone-calls",
-   "summary": "OpenAI 為 ChatGPT 新增暴力干預機制，將依程度警告、結束對話或暫停帳號。同時，其 AI 代理 Dots 正小規模測試代撥電話功能，通話時將表明 AI 身分，擴展其對外互動能力。",
-   "date": "2026-12-10T06:17:00.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "INSIDE",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.inside.com.tw"
-  },
-  {
-   "id": "qxb750",
-   "title": "Rivian R2 光達版將於 2027 年上半年交付，自研 RAP1 自動駕駛晶片已量產",
-   "url": "https://www.inside.com.tw/article/43132-rivian-r2-lidar",
-   "summary": "Rivian 公布搭載第三代自駕硬體（含光達與 RAP1 處理器）的 R2 車型，將於 2027 上半年開始交付。點對點駕駛功能將率先推送，既有 R1/R2 車型無須光達即可支援。",
-   "date": "2026-12-10T06:15:00.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "INSIDE",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.inside.com.tw"
-  },
-  {
-   "id": "5fqrpy",
-   "title": "進步派明星AOC放棄2028總統大選！民主黨溫和派鬆一口氣，共和黨范斯也不再是篤定接班人",
-   "url": "https://www.thenewslens.com/article/271640",
-   "summary": "美國眾議員歐加修－寇蒂茲宣布角逐 2028 年參議員，不爭取總統提名。此舉可望降低民主黨初選的路線之爭，然兩黨下屆總統提名布局皆因此更添變數，選情尚不明朗。",
-   "date": "2026-12-10T06:08:00.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "1jhxyj6",
-   "title": "Google雙線推進AI代理布局：個人版AI Ultra開放綁定第三方工具，企業版Gemini Agent推專用子代理",
-   "url": "https://mashdigi.com/google-ai-ultra-gemini-agent-ai-tools",
-   "summary": "個人高階訂閱提供獨立額度免扣原配額；企業端導入團隊專屬信箱與最小權限控管…閱讀全文：Google雙線推進AI代理布局：個人版AI Ultra開放綁定第三方工具，企業版Gemini Agent推專用子代理",
-   "date": "2026-12-10T06:00:20.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "mashdigi",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://mashdigi.com"
-  },
-  {
-   "id": "79t8qd",
-   "title": "Dove Men Returns to Super Bowl For the First Time in 12 Years",
-   "url": "https://www.adweek.com/brand-marketing/dove-men-returns-to-super-bowl-for-the-first-time-in-12-years",
-   "summary": "Dove Men will air a 30-second ad during Super Bowl 61 introducing its 'next chapter.'",
-   "date": "2026-12-10T06:00:00.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "Adweek",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.adweek.com"
-  },
-  {
-   "id": "f4wr95",
-   "title": "Meta 個人 AI 代理 Muse 登台！傳訊息就能購物、訂位、排行程，寄信下單前怎麼把關？",
-   "url": "https://techorange.com/2026/12/10/meta-launches-muse-personal-ai-agent",
-   "summary": "Meta 於 2026 年 12 月 10 日正式宣布，個人 AI 代理（AI Agent）「Muse」繼美國、日本、歐盟等地上線後，即日起在台推出！使用者只要透過 iOS、Android 應用程式或官方網站 Muse.ai 即可啟用。不同於傳統需要學習特定指令的 AI 工具，Muse 就像一位隨時待命的助理，只要像傳訊息給朋友一樣說出目標，它就會自動規劃步驟、串接服務並完成任務，甚至在關閉 App 後仍會在背景持續運作。 針對台灣市場，Meta 此次集結多家在地與國際品牌，將日常購物、訂機票與排行程納入 AI 對話場景。而在資安與隱私防護方面，Meta 也已在 Muse 官方技術部落格中說明",
-   "date": "2026-12-10T05:47:43.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "TechOrange",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://buzzorange.com/techorange/"
-  },
-  {
-   "id": "1xs4am1",
-   "title": "《中小學 AI 素養框架》中文版首度發表，全國 Hour of AI 正式啟動",
-   "url": "https://techorange.com/2026/12/10/oecd-ai-literacy-framework-for-primary-and-secondary-education-tw",
-   "summary": "均一平台教育基金會 9 日在臺北教育創新合作社舉辦「2026 全國中文 AI 素養框架首發布會暨 Hour of AI 記者會」，發表 OECD 與歐盟執委會《中小學 AI 素養框架》繁體中文版，並啟動 2027 年的全國 Hour of AI（一小時玩 AI）。均一平台教育基金會董事長暨執行長呂冠緯與宏碁獨立董事暨均一董事何麗梅共同邀集產官學代表，包括立法委員柯志恩與蘇巧慧、數位發展部政務次長侯宜秀、教育部主任秘書林伯樵、新北市教育局長張明文、屏東縣教育處長陳國祥、台積電企業規劃組織資深副總經理李俊賢、政治大學校長李蔡彥出席見證。台積電、台灣微軟、美光等十餘家企業、臺北市、臺南市、宜蘭縣教育",
-   "date": "2026-12-10T05:45:00.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "TechOrange",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://buzzorange.com/techorange/"
-  },
-  {
-   "id": "ck6z89",
-   "title": "《誰來晚餐》楊理博的山居人生，為何吸引百萬觀看？一群羊駝、一片馬鈴薯田，如何撐起富足人生？",
-   "url": "https://www.bnext.com.tw/article/93436/yang-lipo-andes-alpaca-sustainable-living",
-   "summary": "楊理博深入南美安地斯高原，與當地居民一同放牧、耕作，從羊駝與馬鈴薯的資源循環利用，看見原住民自給自足的生存智慧。",
-   "date": "2026-12-10T05:42:23.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "1kkc9hq",
-   "title": "巨头收权AI：阿里押办公，字节追SOTA",
-   "url": "https://www.huxiu.com/article/4912420.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/10/46699-prod-db-general-1-1796881189945.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>AI竞争进入组织效率之争。定焦One（dingjiaoone）原创一位阿里云的员工入职刚满一年，按他自己的说法，“什么也没干”，汇报关系",
-   "date": "2026-12-10T05:41:31.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1514vzq",
-   "title": "长江边的仪征一年多开出四百亿的票，一半是一款帕萨特挣的",
-   "url": "https://www.huxiu.com/article/4912419.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/10/46698-prod-db-general-1-1796881048978.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure>仪征在长江北岸，背靠山、面朝江，夹在南京和扬州之间。它有28公里长江岸线，也有68平方公里生态留白。2025年，这座县级市的工业开票第一",
-   "date": "2026-12-10T05:40:32.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
   }
  ]
 };
