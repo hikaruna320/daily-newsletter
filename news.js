@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-16T23:14:55.883Z",
+ "generatedAt": "2026-12-17T00:30:38.937Z",
  "keepDays": 7,
  "sources": [
   {
@@ -90,7 +90,7 @@ window.NEWS_DATA = {
    "feed": "https://techcrunch.com/feed/",
    "ok": true,
    "error": null,
-   "count": 3
+   "count": 4
   },
   {
    "name": "Semafor",
@@ -180,7 +180,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 21
+   "count": 24
   },
   {
    "name": "woshipm",
@@ -198,7 +198,7 @@ window.NEWS_DATA = {
    "feed": "https://www.ifanr.com/feed",
    "ok": true,
    "error": null,
-   "count": 18
+   "count": 17
   },
   {
    "name": "TheWrap",
@@ -933,6 +933,282 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "16i6m1s",
+   "title": "What to Remember From the First 2 ‘Dune’ Movies Before ‘Dune: Part Three’",
+   "url": "https://www.thewrap.com/creative-content/movies/dune-part-three-what-to-remember-recap",
+   "summary": "Paul is pointing the way The post What to Remember From the First 2 ‘Dune’ Movies Before ‘Dune: Part Three’ appeared first on TheWrap.",
+   "date": "2026-12-17T00:30:00.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "2q5xvn",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "date": "2026-12-17T00:21:58.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "TechCrunch",
+   "tier": "A",
+   "lang": "en",
+   "site": "https://techcrunch.com"
+  },
+  {
+   "id": "gnnr4y",
+   "title": "價值逾2億美元輝達晶片遭竊！加州警追回2輛聯結車逮2人",
+   "url": "https://news.cnyes.com/news/id/6695995",
+   "summary": "南加州警方從兩輛失竊聯結車中，追回估值逾 2 億美元的輝達晶片。 兩名嫌疑人被捕，警方初步研判可能是組織精密的犯罪集團所為。 專案小組另阻止第三批貨物遭竊，正追查是否有其他人涉案。",
+   "date": "2026-12-17T00:20:06.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1xz0dty",
+   "title": "Five Things to Know About the States’ Lawsuit Against the AI Giants",
+   "url": "https://www.hollywoodreporter.com/business/digital/states-sue-ag-ai-companies-why-1236778944",
+   "summary": "What it can stop, what it can’t.",
+   "date": "2026-12-17T00:18:08.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "6g25i",
+   "title": "‘Avengers: Doomsday’ Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run",
+   "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-poor-reviews-rotten-tomatoes-box-office-prospects",
+   "summary": "The low Rotten Tomatoes score means despite a record-breaking opening weekend, the sky may no longer be the limit The post ‘Avengers: Doomsday’ Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run appeared first on TheWrap.",
+   "date": "2026-12-17T00:16:46.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "725ckw",
+   "title": "實測／致態Ti600s PCIe 4.0 SSD動手玩：晶棧Xtacking 4.0架構如何讓日常存取加速？",
+   "url": "https://mashdigi.com/zhitai-ti600s-pcie-4-0-ssd-review",
+   "summary": "打破QLC與DRAM-Less刻板印象！…閱讀全文：實測／致態Ti600s PCIe 4.0 SSD動手玩：晶棧Xtacking 4.0架構如何讓日常存取加速？",
+   "date": "2026-12-17T00:00:55.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
+  },
+  {
+   "id": "1vz5kyp",
+   "title": "迪士尼與 AWS 打造「實體 AI」角色！AI 不生成對白、只挑預錄台詞進行對話，目標認出回訪遊客",
+   "url": "https://techorange.com/2026/12/17/disney-ai-droid-uses-prerecorded-lines",
+   "summary": "走進主題樂園，卡通角色向你揮手、陪你合照已是基本款；但如果下一秒，它不僅記得你上次來過，看見你別著生日徽章就知道今天是你生日，甚至順便開你幾個無傷大雅的小玩笑呢？ 根據《Fortune》報導，迪士尼承諾在未來十年投入約 600 億美元，擴建旗下樂園、郵輪與度假村；華特迪士尼幻想工程（Walt Disney Imagineering）研發資深副總裁 Kyle Laughlin 也向《Forbes》表示，在這筆龐大的投資中，有一個相當關鍵的發展方向：打造真正「認得你」的實體角色。近期，幻想工程便在拉斯維加斯 AWS re:Invent 大會上（AWS 為亞馬遜旗下雲端服務），首度公開展示三隻《星際",
+   "date": "2026-12-17T00:00:00.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
+  },
+  {
+   "id": "5fqsji",
+   "title": "驚險連任後市政連環爆：從營養午餐到都更爭議，剖析蔣萬安與藍營的兩難",
+   "url": "https://www.thenewslens.com/article/271738",
+   "summary": "蔣萬安連任後，營養午餐、都更等爭議在選後接連爆發。作者從地方自治靠「喬事」的老習慣，談藍營選民為何選前忍住不說、仍要挺蔣。",
+   "date": "2026-12-16T23:59:00.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqsnz",
+   "title": "桌上舉杯，桌下使絆：邁阿密G20峰會背後的川習博弈與民主陣營困境",
+   "url": "https://www.thenewslens.com/article/271784",
+   "summary": "本文藉G20峰會剖析美中體制對立的冷戰格局。作者點出，民主國家勇於批俄，卻因忌憚中國經濟實力而對其噤聲，已錯失聯合施壓、促其結構性改革的良機。",
+   "date": "2026-12-16T23:58:00.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqso0",
+   "title": "找到工作全家卻更難活？第一線社工揭《社會救助法》荒謬的「福利斷崖」",
+   "url": "https://www.thenewslens.com/article/271785",
+   "summary": "本文批評《社會救助法》修法未處理「福利斷崖」。延長緩衝期僅延後問題，反成脫貧障礙。文章主張應建立福利隨收入漸進遞減的階梯式機制，取代現行制度，並要求主管機關提出實質改革方案。",
+   "date": "2026-12-16T23:57:00.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqsij",
+   "title": "防詐就是最好的ESG：台灣證券期貨業如何打贏「信任資本」保衛戰？",
+   "url": "https://www.thenewslens.com/article/271726",
+   "summary": "面對數位詐騙與地緣經濟變局，金融業不能只靠法遵築牆，更需要以「人本培育」與「AI監理」重塑市場信任基礎。",
+   "date": "2026-12-16T23:56:00.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "qm8e8b",
+   "title": "Google Ads Rolls Out New Search Insights Report",
+   "url": "https://www.searchenginejournal.com/google-ads-rolls-out-new-search-insights-report/601886",
+   "summary": "The new Google Ads Search Insights report connects search terms, ad copy, and landing pages, showing where Google AI changed what advertisers served. The post Google Ads Rolls Out New Search Insights Report appeared first on Search Engine Journal.",
+   "date": "2026-12-16T23:50:38.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "Search Engine Journal",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.searchenginejournal.com"
+  },
+  {
+   "id": "1sohqyl",
+   "title": "How to Watch All the ‘Avengers’ Movies in Order",
+   "url": "https://www.thewrap.com/creative-content/movies/how-to-watch-avengers-movies-in-order",
+   "summary": "From \"The Avengers\" all the way to \"Avengers: Endgame\" – and beyond, if you want The post How to Watch All the ‘Avengers’ Movies in Order appeared first on TheWrap.",
+   "date": "2026-12-16T23:48:41.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "12xxv2o",
+   "title": "笑死，创投圈嘉豪创飞全世界",
+   "url": "https://www.huxiu.com/article/4914141.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/17/073519906165.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><p><span>本文来自微信公众号：</span><a style=\"text-decoration: none;\" href=\"https://mp.weixin.qq.com/s/x5X",
+   "date": "2026-12-16T23:43:16.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "15j53bo",
+   "title": "2026-2027，七大线下商业变化",
+   "url": "https://www.huxiu.com/article/4914145.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/17/47579-prod-db-general-1-1797464429402.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-16T23:42:38.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "14vua9f",
+   "title": "黑石留债甩锅，全球乐高乐园咋办？",
+   "url": "https://www.huxiu.com/article/4914144.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/17/47577-prod-db-general-1-1797464254753.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-16T23:39:32.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "148jh76",
+   "title": "清官难断家务事",
+   "url": "https://www.huxiu.com/article/4914143.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/17/47576-prod-gptqnf-general-1-1797464200444.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__",
+   "date": "2026-12-16T23:38:04.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "gnobaz",
+   "title": "美股不打烊首周成績單！夜盤成交406億美元 僅占日盤0.83% 輝達最熱門",
+   "url": "https://news.cnyes.com/news/id/6696096",
+   "summary": "美股23小時交易12月6日上路首周，夜盤成交約406億美元，僅占日盤1兆美元的0.83%。 輝達夜盤最熱門，平均每日成交7.5億美元；NYSE Arca與那斯達克等首周拿下約31%夜盤市占。 機構法人夜盤僅占7%，流動性仍薄、價差較寬，市場結構改變才剛開始。",
+   "date": "2026-12-16T23:32:09.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "d0jhnw",
+   "title": "Google Announces January Core Update With December’s Still Rolling Out",
+   "url": "https://www.searchenginejournal.com/google-january-2027-core-update/601905",
+   "summary": "Google has scheduled its next core update before the current rollout ends. The next one focuses on how Google evaluates content, including freshness. The post Google Announces January Core Update With December’s Still Rolling Out appeared first on Search Engine Journal.",
+   "date": "2026-12-16T23:20:13.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "Search Engine Journal",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.searchenginejournal.com"
+  },
+  {
+   "id": "1wo8hzx",
+   "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+   "summary": "Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.",
+   "date": "2026-12-16T23:19:17.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "NPR",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.npr.org"
+  },
+  {
+   "id": "m44vg6",
+   "title": "香港楼市为何一个月变天？",
+   "url": "https://www.huxiu.com/article/4914138.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/17/070718838113.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/ai-article-audio/202612/17/p",
+   "date": "2026-12-16T23:17:17.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "gnoba1",
+   "title": "川普曝川習晚宴內幕！美願售中國非頂規晶片 習近平相當敬重黃仁勳",
+   "url": "https://news.cnyes.com/news/id/6696085",
+   "summary": "川普稱美中同意晶片領域互利合作，樂於向中國出售非頂規晶片，但先進AI晶片管制仍在。 川習在佛州晚餐3小時，討論晶片、貿易、AI安全護欄與伊朗局勢，美中貿易休兵是否延長未明。 川普稱習近平對黃仁勳相當敬重，並提到黃仁勳婚外情風波後復職，輝達股價曾大漲後回吐。",
+   "date": "2026-12-16T23:17:13.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "7tpvvm",
+   "title": "Floyd Mayweather Jr. Sues ‘Internet Troll’ 50 Cent for Allegedly Posting His Private Documents",
+   "url": "https://www.thewrap.com/industry-news/public-policy-legal/floyd-mayweather-jr-sues-50-cent-over-private-documents-leak-social-media",
+   "summary": "\"[50 Cent] crossed the line from trolling to unlawful activity,\" the boxer's filing states The post Floyd Mayweather Jr. Sues ‘Internet Troll’ 50 Cent for Allegedly Posting His Private Documents appeared first on TheWrap.",
+   "date": "2026-12-16T23:15:52.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
    "id": "gnob75",
    "title": "Google支付10億美元和解金 學校可關閉學生帳戶AI功能",
    "url": "https://news.cnyes.com/news/id/6696050",
@@ -943,6 +1219,42 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1sp2ev6",
+   "title": "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries",
+   "url": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html",
+   "summary": "Google has just pre-announced the January 2027 core update, saying this core update will roll out sometime in January 2027. Google said this January 2027 core update \"focuses on improving how our systems evaluate content, including freshness, especially when people ask longer, more complex questions",
+   "date": "2026-12-16T23:10:00.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "Search Engine Roundtable",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.seroundtable.com"
+  },
+  {
+   "id": "12an20f",
+   "title": "LV输给了Zara",
+   "url": "https://www.huxiu.com/article/4914140.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/17/47573-prod-gptqnf-general-1-1797462429293.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-16T23:09:07.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "mrfoif",
+   "title": "一家企业是如何构建自己的护城河的？",
+   "url": "https://www.huxiu.com/article/4914139.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/17/47574-prod-gptqnf-general-1-1797462434832.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-16T23:09:00.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "s45ys2",
@@ -1018,7 +1330,7 @@ window.NEWS_DATA = {
   },
   {
    "id": "o77wdl",
-   "title": "Mark My Words: This 4D Sound Resort in Costa Rica Is Hollywood’s Next Hot Spot",
+   "title": "This 4D Sound Resort in Costa Rica Has All the Makings of Hollywood’s Next Hot Spot",
    "url": "https://www.hollywoodreporter.com/lifestyle/shopping/the-vessyl-costa-rica-4d-sound-wellness-resort-review-guide-1236778086",
    "summary": "After pioneering the modern CBD movement — bringing THC's non-intoxicating sibling from America's fringes into the mainstream — Josh Stanley is onto his next frontier: The Vessyl.",
    "date": "2026-12-16T22:44:23.000Z",
@@ -1579,6 +1891,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.npr.org"
+  },
+  {
+   "id": "1vzefpk",
+   "title": "Tinder CMO Unmatches With Dating App After 4 Years",
+   "url": "https://www.adweek.com/brand-marketing/tinder-cmo-unmatches-with-dating-app-after-4-years",
+   "summary": "Melissa Hobley announced her resignation on LinkedIn.",
+   "date": "2026-12-16T18:20:24.000Z",
+   "firstSeen": "2026-12-17T00:30:38.937Z",
+   "source": "Adweek",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.adweek.com"
   },
   {
    "id": "gnnqxm",
@@ -30475,174 +30799,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "en",
    "site": "https://www.socialmediatoday.com"
-  },
-  {
-   "id": "d1j4h4",
-   "title": "Tom Cox To Replace Dan York As Cox Media Group CEO",
-   "url": "https://www.mediapost.com/publications/article/420007/tom-cox-to-replace-dan-york-as-cox-media-group-ceo.html",
-   "summary": "<p>Cox Media Group has named Tom Cox as its president and CEO, replacing Dan York who has announced his departure but will continue with CMG as a broad member and senior advisor, <em>TVTechnology</em> reports. Cox most recently served as chief growth officer at Tegna, and has also served at AOL, Tim",
-   "date": "2026-12-10T00:22:33.000Z",
-   "firstSeen": "2026-12-14T10:14:28.442Z",
-   "source": "MediaPost",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.mediapost.com"
-  },
-  {
-   "id": "1mtvp9v",
-   "title": "Axios transportation reporter Muller retires",
-   "url": "https://talkingbiznews.com/media-news/axios-transportation-reporter-muller-retires",
-   "summary": "Joann Muller, who has been leading transportation coverage at Axios for the past eight years, is retiring. She wrote Axios’ “Future of Mobility” newsletter, which features expert analysis of autonomous technology, and its impact on cities, policy and the economy. She previously was Detroit bureau ch",
-   "date": "2026-12-10T00:19:57.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "Talking Biz News",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://talkingbiznews.com"
-  },
-  {
-   "id": "1c6lv05",
-   "title": "News Outlets Urge G2 Leaders To Protect Journalists And Their Content",
-   "url": "https://www.mediapost.com/publications/article/420006/news-outlets-urge-g2-leaders-to-protect-journalist.html",
-   "summary": "<p><span>News publishers have called on G20 leaders to defend pluralistic journalism and protect journalists from censorship, political interference and intimidation, <em>Editor &amp; Publisher</em> reports. They are also seeking a guarantee that jouralists can freely cover G20 deliberations during ",
-   "date": "2026-12-10T00:16:25.000Z",
-   "firstSeen": "2026-12-14T10:14:28.442Z",
-   "source": "MediaPost",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.mediapost.com"
-  },
-  {
-   "id": "wf9maq",
-   "title": "亞馬遜睽違 4 年重測送貨機器人，這次有何不同？輪足機器人和送貨員分工送包裹上門",
-   "url": "https://techorange.com/2026/12/10/amazon-rivr-delivery-robots-austin-test",
-   "summary": "亞馬遜美國時間 12/7 在官方部落格證實，正在德州奧斯汀和配送服務合作夥伴（Delivery Service Partner，DSP，替亞馬遜承攬配送的在地業者）進行小規模實地測試，讓今年 3 月收購的瑞士機器人公司 Rivr 所開發的輪足機器人協助送貨員送件。輪足機器人（wheeled-legged robot）的四條腿末端各有一顆輪子，平地用輪子跑，遇到樓梯改用腿跨。 根據《CNBC》報導，亞馬遜是在奧斯汀居民拍到印有亞馬遜標誌的機器人進出配送車、走過人行道、來到門口之後，才證實奧斯汀試行。這不是亞馬遜第一次測試送貨機器人：根據《The Robot Report》報導，亞馬遜 2022 ",
-   "date": "2026-12-10T00:10:00.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "TechOrange",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://buzzorange.com/techorange/"
-  },
-  {
-   "id": "g8s35y",
-   "title": "解析／從Meta Muse登台看AI代理戰局：電商與隱私業者的權限牆攻防、蘋果與各巨頭下一步？",
-   "url": "https://mashdigi.com/meta-muse-ai-agent-war-apple-ecommerce",
-   "summary": "無頭瀏覽器引發「去中間化」焦慮，傳蘋果正研議打造AI代理專屬App Store守住生態高牆…閱讀全文：解析／從Meta Muse登台看AI代理戰局：電商與隱私業者的權限牆攻防、蘋果與各巨頭下一步？",
-   "date": "2026-12-10T00:01:28.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "mashdigi",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://mashdigi.com"
-  },
-  {
-   "id": "1l669nw",
-   "title": "Meta個人AI代理服務「Muse」正式登台！攜手momo、Klook等在地夥伴、Muse Charm未開放訂購",
-   "url": "https://mashdigi.com/meta-muse-ai-agent-taiwan-launch",
-   "summary": "從對話走向目標導向自主執行，透過Muse Secure VM與Sentinel確保隱私與權限掌控…閱讀全文：Meta個人AI代理服務「Muse」正式登台！攜手momo、Klook等在地夥伴、Muse Charm未開放訂購",
-   "date": "2026-12-10T00:00:26.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "mashdigi",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://mashdigi.com"
-  },
-  {
-   "id": "1e4wsdz",
-   "title": "Survey finds conspiracy thinking widespread in America",
-   "url": "https://www.semafor.com/article/12/06/2026/survey-finds-conspiracy-thinking-widespread-in-america",
-   "summary": "Half of US adults think that the official version of major news events is usually a cover story for what really happened, according to new surveys from Echelon Research and data firm Foretell provided first to Semafor.",
-   "date": "2026-12-09T23:50:39.000Z",
-   "firstSeen": "2026-12-07T03:48:11.418Z",
-   "source": "Semafor",
-   "tier": "A",
-   "lang": "en",
-   "site": "https://www.semafor.com/vertical/media"
-  },
-  {
-   "id": "5fqrod",
-   "title": "韓國視角下的台灣九合一：從半導體電力到「反霸凌王妃」，首爾看見了什麼？",
-   "url": "https://www.thenewslens.com/article/271629",
-   "summary": "韓國視角下，台灣選舉不僅是政黨競爭。其能源政策攸關全球半導體戰略，而霸凌議題政治化等現象，皆為韓國審視自身產業競爭與社會發展的借鏡，映照出其未來須面對的國家戰略課題。",
-   "date": "2026-12-09T23:49:00.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqro6",
-   "title": "解讀《中國2027》報告：當北京的強大與脆弱同步加深，台灣如何掌握自己的走向？",
-   "url": "https://www.thenewslens.com/article/271622",
-   "summary": "評析《中國2027》報告，指出中國實力增強但制度僵化。台灣應跳脫其崛起或衰退的二元論，轉而強化自身國防、產業與民主韌性，掌握戰略自主，不將未來寄託於外部變化。",
-   "date": "2026-12-09T23:48:00.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "6avhoz",
-   "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
-   "summary": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
-   "date": "2026-12-09T23:47:39.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "NPR",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.npr.org"
-  },
-  {
-   "id": "5fqr0e",
-   "title": "一封郵件如何偷走企業機密？從EchoLeak攻擊剖析AI代理權限與資料安全",
-   "url": "https://www.thenewslens.com/article/271594",
-   "summary": "AI能摘要郵件，也可能被一封郵件騙去洩密。企業該管資料存放、用途授權與問責安排，模型受騙後能做什麼，決定損害多大。",
-   "date": "2026-12-09T23:47:00.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqmnq",
-   "title": "生病12天、跋涉12小時：索馬利亞內戰醫療崩潰，母親跨越荒原救垂死幼兒",
-   "url": "https://www.thenewslens.com/article/271037",
-   "summary": "索馬利亞因人道經費緊縮，基層醫療崩潰。無國界醫生指出，大量嚴重營養不良兒童湧入其超載的醫院，許多家庭須長途跋涉就醫。組織呼籲恢復在地營養治療服務，以利及早救治，避免病情惡化。",
-   "date": "2026-12-09T23:46:00.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "2wpqvx",
-   "title": "Unexpected Brands Jump Into Sports Sponsorships",
-   "url": "https://www.mediapost.com/publications/article/420005/unexpected-brands-jump-into-sports-sponsorships.html",
-   "summary": "Ben & Jerry is lending its support to a lacrosse program, but of course there's a unique twist.",
-   "date": "2026-12-09T23:44:47.000Z",
-   "firstSeen": "2026-12-14T10:14:28.442Z",
-   "source": "MediaPost",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.mediapost.com"
-  },
-  {
-   "id": "klalsa",
-   "title": "In ‘La Bola Negra,’ 3 Different Eras Meant 3 Filming Styles",
-   "url": "https://www.thewrap.com/industry-news/awards/la-bola-negra-cinematography-interview",
-   "summary": "TheWrap magazine: \"We don't want the viewer to get lost,\" says cinematographer Gris Jordana of the different approaches to each era The post In ‘La Bola Negra,’ 3 Different Eras Meant 3 Filming Styles appeared first on TheWrap.",
-   "date": "2026-12-09T23:43:03.000Z",
-   "firstSeen": "2026-12-10T10:49:30.624Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
   }
  ]
 };
