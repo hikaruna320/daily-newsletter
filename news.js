@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-17T23:53:21.913Z",
+ "generatedAt": "2026-12-18T00:30:41.081Z",
  "keepDays": 7,
  "sources": [
   {
@@ -70,9 +70,9 @@ window.NEWS_DATA = {
    "tier": "A",
    "lang": "zh-TW",
    "feed": "https://rss.bnextmedia.com.tw/feed/bnext",
-   "ok": false,
-   "error": "解析不到文章",
-   "count": 0
+   "ok": true,
+   "error": null,
+   "count": 1
   },
   {
    "name": "虎嗅网",
@@ -180,7 +180,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 20
+   "count": 21
   },
   {
    "name": "woshipm",
@@ -198,7 +198,7 @@ window.NEWS_DATA = {
    "feed": "https://www.ifanr.com/feed",
    "ok": true,
    "error": null,
-   "count": 18
+   "count": 17
   },
   {
    "name": "TheWrap",
@@ -933,6 +933,102 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "2ivt71",
+   "title": "Robert Pattinson, Matt Reeves to Produce ‘The Hidden’ Remake at New Line (Exclusive)",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853",
+   "summary": "Pattinson reteams with 'Primetime' writer Ajon Singh, who is penning the script with Tyler Falbo of the cult sci-fi classic.",
+   "date": "2026-12-18T00:17:34.000Z",
+   "firstSeen": "2026-12-18T00:30:41.081Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "gnp77j",
+   "title": "配送法案將過 亞馬遜嗆漲5美元 威脅配送移出紐約！數據打臉：每包成本僅增15美分",
+   "url": "https://news.cnyes.com/news/id/6697585",
+   "summary": "紐約市議會料周四通過《配送保護法》，Mamdani預計簽署，將首度要求外包配送業者在控制司機與承擔雇主責任間二選一。 議員指亞馬遜嚴密控制外包司機排班與路線，導致違規與事故增加；亞馬遜否認，稱外包夥伴為獨立企業。 亞馬遜警告合規恐使每單加收5美元，並可能撤出紐約市；法案也恐波及同業。",
+   "date": "2026-12-18T00:10:03.000Z",
+   "firstSeen": "2026-12-18T00:30:41.081Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1sygpkc",
+   "title": "Google 付 10 億美元和解兒少隱私案，FTC 點名 Gemini 預設開啟、搜尋 AI 關不掉",
+   "url": "https://techorange.com/2026/12/18/google-ftc-1-billion-coppa-gemini-default-on",
+   "summary": "美國聯邦貿易委員會（FTC）於美國時間 12/16 宣布，Google 同意支付 10 億美元，和解兒少隱私指控。FTC 稱，這是違反《兒童線上隱私保護法》（COPPA）規則案件有史以來最高的金額；據《Reuters》報導，先前紀錄是 TikTok 今年 8 月與美國司法部達成的 4 億美元和解。FTC 指控 Google 沒有充分告知家長與學校、也未取得同意，就替 13 歲以下兒童預設開啟 Gemini 聊天機器人，以及疊加在搜尋裡的 Gemini 對話功能。對於指控 Google 並不承認。 FTC 在新聞稿中指出，Google 宣稱致力提供選擇、透明與控制，實際上，儘管兒童的 Gemin",
+   "date": "2026-12-18T00:10:00.000Z",
+   "firstSeen": "2026-12-18T00:30:41.081Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
+  },
+  {
+   "id": "1tvfq6u",
+   "title": "问诊格力：市值怎么只有美的1/3了？",
+   "url": "https://www.huxiu.com/article/4914462.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/18/47729-prod-gptqnf-general-1-1797551851768.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__",
+   "date": "2026-12-17T23:59:20.000Z",
+   "firstSeen": "2026-12-18T00:30:41.081Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "5fqtbv",
+   "title": "當多邊主義讓位於強權政治：沒坐在G20席位上的台灣，能打哪三張戰略牌？",
+   "url": "https://www.thenewslens.com/article/271816",
+   "summary": "邁阿密G20峰會的焦點落在川習晚宴，多邊合作淪為大國交易的陪襯。台灣不能把美中關係穩定等同自身安全，應以議題擴大國際合作，守住下一代技術、AI安全驗證與能源韌性。",
+   "date": "2026-12-17T23:59:00.000Z",
+   "firstSeen": "2026-12-18T00:30:41.081Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqroc",
+   "title": "各懷鬼胎的利益算計：歐盟與拉美「南共市」自貿協定，為何變成「難共識」？",
+   "url": "https://www.thenewslens.com/article/271628",
+   "summary": "南方共同市場因貿易談判機制陷入分裂。阿根廷主張獨立簽署協定，與巴西堅持的集體框架對峙。兩大國政治分歧加劇其整合困境，使組織前景不明。",
+   "date": "2026-12-17T23:58:00.000Z",
+   "firstSeen": "2026-12-18T00:30:41.081Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqsny",
+   "title": "考上不報到、在職留不住：現職書記官拆解被「總員額上限」卡死的司法現場",
+   "url": "https://www.thenewslens.com/article/271783",
+   "summary": "書記官招考名額雖增，然總員額限制使人力難以滿足實需。低報到率與高離職率加劇經驗斷層，影響司法程序穩定。問題核心在於僵化的員額制度，未能反映真實業務需求與工作負擔。",
+   "date": "2026-12-17T23:57:00.000Z",
+   "firstSeen": "2026-12-18T00:30:41.081Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqsnw",
+   "title": "行政重罰卻遭法院撤銷？從夏莉絲案看幼教監管的法治失衡與人才危機",
+   "url": "https://www.thenewslens.com/article/271781",
+   "summary": "幼教案凸顯行政與司法認定落差。現行制度因法律衝突與政治壓力，已衝擊教保人力。應檢討法規，建立衡平機制，兼顧兒童保護、正當程序與產業永續。",
+   "date": "2026-12-17T23:56:00.000Z",
+   "firstSeen": "2026-12-18T00:30:41.081Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
    "id": "9te9ps",
    "title": "Nancy Mace Rips Trump Over Epstein Files Act Veto, Says He’d ‘Burn’ DOJ Down If Ivanka Were a Victim",
    "url": "https://www.thewrap.com/media-platforms/politics/nancy-mace-slams-trump-over-epstein-files-act-veto",
@@ -955,6 +1051,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "1sku42c",
+   "title": "沪津大邮轮，开抢酒店周末生意了",
+   "url": "https://www.huxiu.com/article/4914460.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/18/47727-prod-nb2ep-general-1-1797550748199.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/",
+   "date": "2026-12-17T23:40:30.000Z",
+   "firstSeen": "2026-12-18T00:30:41.081Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "gnp78d",
@@ -981,6 +1089,18 @@ window.NEWS_DATA = {
    "site": "https://www.npr.org"
   },
   {
+   "id": "og826u",
+   "title": "刚募了千亿美元，AI巨头又“哭穷”了",
+   "url": "https://www.huxiu.com/article/4914444.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/17/230305665950.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/ai-article-audio/6rLcWM4Egv1",
+   "date": "2026-12-17T23:21:14.000Z",
+   "firstSeen": "2026-12-18T00:30:41.081Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "bl7h1o",
    "title": "Here’s How ‘Avengers: Doomsday’ Pays Tribute to Patrick Stewart",
    "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-patrick-stewart-tribute",
@@ -1003,6 +1123,30 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "1br14fu",
+   "title": "对外看产品，对内看组织能力",
+   "url": "https://www.huxiu.com/article/4914457.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/18/47725-prod-db-general-1-1797548966133.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-17T23:11:23.000Z",
+   "firstSeen": "2026-12-18T00:30:41.081Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "166fwdx",
+   "title": "卓越的平庸",
+   "url": "https://www.huxiu.com/article/4914146.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/18/070332642530.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/ai-article-audio/K-YnjVdtCl-",
+   "date": "2026-12-17T23:09:26.000Z",
+   "firstSeen": "2026-12-18T00:30:41.081Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "18x22dy",
@@ -1030,9 +1174,9 @@ window.NEWS_DATA = {
   },
   {
    "id": "1f0661g",
-   "title": "Justin Timberlake Doc Debuts as Apple TV’s Biggest Unscripted Series Launch Ever",
+   "title": "Justin Timberlake Doc Debuts as Apple TV’s Biggest Unscripted Title Launch Ever",
    "url": "https://www.thewrap.com/creative-content/tv-shows/timberlake-apple-tv-biggest-unscripted-series-launch",
-   "summary": "The third installment of “Timberlake” premieres Friday, with the finale dropping Dec. 23 The post Justin Timberlake Doc Debuts as Apple TV’s Biggest Unscripted Series Launch Ever appeared first on TheWrap.",
+   "summary": "The third installment of “Timberlake” premieres Friday, with the finale dropping Dec. 23 The post Justin Timberlake Doc Debuts as Apple TV’s Biggest Unscripted Title Launch Ever appeared first on TheWrap.",
    "date": "2026-12-17T23:00:00.000Z",
    "firstSeen": "2026-12-17T23:53:21.913Z",
    "source": "TheWrap",
@@ -4231,6 +4375,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://thenextweb.com"
+  },
+  {
+   "id": "17rzhzn",
+   "title": "2027年10大趨勢｜平價手機掰掰、全球用AI防駭估多花近5成！一支瘦瘦針，改變超市貨架？",
+   "url": "https://www.bnext.com.tw/article/93545/2027-trends-deloitte-emarketer-ai-memory-shopping",
+   "summary": "記憶體缺貨推高手機價格、消費者開口叫AI挑商品，《數位時代》從Deloitte等年度展望選出2027年十大趨勢，看企業投資與消費者取捨。",
+   "date": "2026-12-17T07:57:29.000Z",
+   "firstSeen": "2026-12-18T00:30:41.081Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
   },
   {
    "id": "1egg6wp",
@@ -32119,258 +32275,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "en",
    "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "gn1921",
-   "title": "黃仁勳再赴國會作證 提防堵輝達晶片走私新計畫",
-   "url": "https://news.cnyes.com/news/id/6689272",
-   "summary": "黃仁勳擬向美眾院情報委員會表示，輝達正重大調整營運，防止晶片被轉運至中國。 輝達將建端到端合規模式，供應完整整合式電腦系統並全程持有所有權，掌握所在地與使用者。 輝達週四跌逾5%；另將查核晶片所在地、要求雲端業者揭露終端使用者，並與美國政府分享情報。",
-   "date": "2026-12-11T00:30:03.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "1vm4w8i",
-   "title": "新一轮「百镜大战」即将到来，雷鸟与乐奇开启决战时刻",
-   "url": "https://www.huxiu.com/article/4912631.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/11/46800-prod-gptqnf-general-1-1796948473030.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-11T00:22:48.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1l0llb5",
-   "title": "How ‘Godzilla Minus Zero’ VFX Team Brought Double Trouble to the Oscar-Winning Franchise",
-   "url": "https://www.thewrap.com/industry-news/awards/godzilla-minus-zero-vfx-team-interview",
-   "summary": "Tatsuji Nojima and Takayuki Ueki break down Godzilla's new look, the introduction of King Ghidorah and the challenges of Imax The post How ‘Godzilla Minus Zero’ VFX Team Brought Double Trouble to the Oscar-Winning Franchise appeared first on TheWrap.",
-   "date": "2026-12-11T00:19:40.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "1cufhf9",
-   "title": "算力倒逼大厂集权",
-   "url": "https://www.huxiu.com/article/4912625.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/11/081034022491.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/ai-article-audio/202612/11/p",
-   "date": "2026-12-11T00:19:09.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1uyu369",
-   "title": "赫赛汀之父：在美国凑不齐病人，只能来瑞金做试验",
-   "url": "https://www.huxiu.com/article/4912630.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/11/46799-prod-db-general-1-1796948150209.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-11T00:17:37.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1ffmpo9",
-   "title": "这道小学生能解的题，让很多数学博士犯了错",
-   "url": "https://www.huxiu.com/article/4912629.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/11/46798-prod-db-general-1-1796948089620.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-11T00:16:29.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "15p5knr",
-   "title": "How to Watch the 2026 Game Awards Live",
-   "url": "https://www.thewrap.com/creative-content/what-to-watch/game-awards-2026-where-to-watch",
-   "summary": "Grand Theft Auto VI and The Legend of Zelda: Ocarina of Time remake are among this year's nominees The post How to Watch the 2026 Game Awards Live appeared first on TheWrap.",
-   "date": "2026-12-11T00:15:00.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "1esbwm0",
-   "title": "密码学变革，正在席卷芯片行业",
-   "url": "https://www.huxiu.com/article/4912628.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/11/46797-prod-db-general-1-1796947757490.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-11T00:12:25.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1e513jr",
-   "title": "小红书也要下场开诊所，互联网平台为何屡败屡战",
-   "url": "https://www.huxiu.com/article/4912627.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/11/46796-prod-db-general-1-1796947727734.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-11T00:10:11.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "adz8j3",
-   "title": "Reflection Robotics 推 RM-1 模型，稱既有手臂從單次示範學會電子組裝",
-   "url": "https://techorange.com/2026/12/11/reflection-robotics-rm-1",
-   "summary": "機器人新創 Reflection Robotics 近日公開首款機器人基礎模型（robot foundation model）RM-1，目標是相容工廠裡數百萬台既有的機械手臂。Reflection 由 Arsalan Mousavian、Clemens Eppner 與 Christopher Xie 在 2025 年共同創立，Mousavian 與 Eppner 曾一起在 NVIDIA 研究機器人操控，Xie 則在 Meta 專攻電腦視覺；公司先前完成 1,200 萬美元種子輪，由 Cota Capital 與 Fusion Fund 共同領投。 共同創辦人 Mousavian 向《Tech",
-   "date": "2026-12-11T00:10:00.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "TechOrange",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://buzzorange.com/techorange/"
-  },
-  {
-   "id": "1dhqahi",
-   "title": "我在惠民保一线工作的这些年：项目越来越难，利润越来越少",
-   "url": "https://www.huxiu.com/article/4912626.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/11/46794-prod-gptqnf-general-1-1796947532424.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-11T00:07:21.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1c74od0",
-   "title": "12.5亿杯伯牙绝弦，撑不起张俊杰的野心",
-   "url": "https://www.huxiu.com/article/4912624.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/11/46793-prod-gptqnf-general-1-1796947372187.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-11T00:04:35.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "wh52yo",
-   "title": "Is Dario Amodei the Worst Time Person of the Year Choice in Recent Memory or Just the Weirdest?",
-   "url": "https://www.hollywoodreporter.com/news/general-news/dario-amodei-time-person-of-the-year-won-read-cover-1236774376",
-   "summary": "Seriously, they had a half-dozen better candidates staring right at them.",
-   "date": "2026-12-11T00:03:37.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "1xb3h08",
-   "title": "《俠盜獵車手6》橫掃 TGA 2026年度最佳遊戲等七大主要獎項，兼奪「玩家之聲獎」成最大贏家",
-   "url": "https://mashdigi.com/grand-theft-auto-vi-tga-2026-winner",
-   "summary": "唯獨最佳美術指導惜敗《薩爾達傳說 時之笛》；《Pokemon Pokopia》與《大步走 Big Walk》各抱回兩座大獎《巫師 4》雙雙獲獎…閱讀全文：《俠盜獵車手6》橫掃 TGA 2026年度最佳遊戲等七大主要獎項，兼奪「玩家之聲獎」成最大贏家",
-   "date": "2026-12-11T00:00:27.000Z",
-   "firstSeen": "2026-12-11T23:56:05.892Z",
-   "source": "mashdigi",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://mashdigi.com"
-  },
-  {
-   "id": "1bjtvar",
-   "title": "美国电池初创企业，发起战争财",
-   "url": "https://www.huxiu.com/article/4912623.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/11/46791-prod-gptqnf-general-1-1796947049340.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-10T23:59:26.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "5fqrq1",
-   "title": "亞裔為何被非裔視為「白人共犯」？梁傑財悲劇背後的美國種族裂痕",
-   "url": "https://www.thenewslens.com/article/271643",
-   "summary": "鑒於紐約亞裔遇襲案，本文呼籲團結尋求正義，並戒除種族仇恨。主張根本解方非激化對立，而是提升政治參與以確保族群權益。",
-   "date": "2026-12-10T23:59:00.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "1awj28i",
-   "title": "内需搞起来，得学胖东来",
-   "url": "https://www.huxiu.com/article/4912622.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/11/46790-prod-db-general-1-1796946989213.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-10T23:58:00.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "5fqrnd",
-   "title": "終結非核家園後不能只算核電占比：借鏡美歐改革，AI時代國力決戰在電網",
-   "url": "https://www.thenewslens.com/article/271616",
-   "summary": "743萬張公投同意票通過後，台灣要重算的不只核電占比。從美國的建設許可改革、歐盟的電網套案，看台灣欠缺哪些能源治理制度。",
-   "date": "2026-12-10T23:58:00.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqrq0",
-   "title": "當政治成為追星：從沈伯洋「洋流」現象看政治飯圈化雙面刃",
-   "url": "https://www.thenewslens.com/article/271642",
-   "summary": "本文旨在分析「洋流」此一政治飯圈化現象。此文探討該模式如何深化民主參與，同時亦檢視其因情感動員與群體認同，可能導致公共討論窄化與情感極化等負面效應。",
-   "date": "2026-12-10T23:57:00.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqqym",
-   "title": "老屋改建「一坪換不回」的真相：別讓豪華公設與陽台，合法灌水吞掉實坪",
-   "url": "https://www.thenewslens.com/article/271576",
-   "summary": "老屋改建的必要公設，只有逃生梯、無障礙電梯與管委會會議室。作者指出，休閒公設與免計容積陽台雙重疊加，讓地主權狀坪數不變，能住的室內空間卻縮水。",
-   "date": "2026-12-10T23:56:00.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "1kglw8d",
-   "title": "ChatGPT Ads: Share Business Agent Links, New Business Agent Ad Layouts & Product Feeds Updates",
-   "url": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
-   "summary": "OpenAI just sent out news via email about a batch of new updates for ChatGPT Ads including the ability to share links to your Business Agents, an updated layout for ads with a Business Agents, a way to use Ads Manager plugin to setup your product feeds and a reminder that Max Bid and Max CPC are ret",
-   "date": "2026-12-10T23:54:00.000Z",
-   "firstSeen": "2026-12-11T01:45:19.913Z",
-   "source": "Search Engine Roundtable",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.seroundtable.com"
   }
  ]
 };
