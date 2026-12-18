@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-18T05:30:52.549Z",
+ "generatedAt": "2026-12-18T05:54:54.434Z",
  "keepDays": 7,
  "sources": [
   {
@@ -180,7 +180,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 27
+   "count": 30
   },
   {
    "name": "woshipm",
@@ -933,6 +933,54 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "1op75or",
+   "title": "12 億美元晶片流入中國只是冰山一角？美駐台官員電文：台灣成走私轉運中心",
+   "url": "https://www.managertoday.com.tw/articles/view/73616",
+   "summary": "CBS披露，美國國務院駐台官員2026年6月發電報示警，18個月來至少12億美元晶片經台灣走私到中國，直批商務部執法太鬆；商務部長盧特尼克否認失職。",
+   "date": "2026-12-18T05:40:15.000Z",
+   "firstSeen": "2026-12-18T05:54:54.434Z",
+   "source": "經理人",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.managertoday.com.tw"
+  },
+  {
+   "id": "gnpakj",
+   "title": "艾克曼喊美股「便宜得離譜」 布局微軟、Netflix、Uber等標的",
+   "url": "https://news.cnyes.com/news/id/6697985",
+   "summary": "艾克曼稱回檔後美股「stupid cheap」，標普500前瞻本益比約17倍或更低。 他指聯準會升息恐致經濟衰退，但AI雲端投資方向正確，市場過度擔憂資本支出。 潘興廣場加碼微軟、重買Netflix，Uber為最大持股；他不投資輝達，因現金流與競爭難預測。",
+   "date": "2026-12-18T05:40:05.000Z",
+   "firstSeen": "2026-12-18T05:54:54.434Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "gnp76p",
+   "title": "川普淡化美中共訂AI護欄可能性！警告單方面設限 美國恐幾個月內退居第二",
+   "url": "https://news.cnyes.com/news/id/6697578",
+   "summary": "川普稱曾與習近平晚宴談AI安全規範，雙方是否共同訂定仍待觀察。 他警告若中國不設規範、美國單方面設限，幾個月內恐失去AI領先地位。 川普長期反對AI監管；科技業與美國國會憂AI威脅網安、電力基礎設施與就業。",
+   "date": "2026-12-18T05:40:03.000Z",
+   "firstSeen": "2026-12-18T05:54:54.434Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "146gfdf",
+   "title": "Kimmel Claims ‘MAGA Fever Has Finally Broken’ After GOP Overrides Trump’s Veto",
+   "url": "https://www.thewrap.com/creative-content/tv-shows/kimmel-claims-maga-fever-has-finally-broken-after-gop-overrides-trumps-veto",
+   "summary": "\"Better ten years late than never,\" the late night host quips about Republicans defying Trump The post Kimmel Claims ‘MAGA Fever Has Finally Broken’ After GOP Overrides Trump’s Veto appeared first on TheWrap.",
+   "date": "2026-12-18T05:30:58.000Z",
+   "firstSeen": "2026-12-18T05:54:54.434Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
    "id": "192h2pb",
    "title": "Thinking Machines Lab推出实时交互模型Inkling Interaction预览版",
    "url": "https://www.pingwest.com/w/320875",
@@ -1003,6 +1051,30 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-CN",
    "site": "https://www.pingwest.com"
+  },
+  {
+   "id": "gnp7uk",
+   "title": "晶片股正式步入新一輪多頭市場！歷史經驗揭後市可能走勢",
+   "url": "https://news.cnyes.com/news/id/6697609",
+   "summary": "費半脫離空頭市場，較11/20低點反彈21%，為2025年初以來最長32個交易日空頭後翻多 近兩日費半漲15.2%，Credo、SiTime飆逾26%；Lattice、Coherent自低點分別漲85%、54% 輝達漲近12%帶動AI交易情緒；美光盤後因財報說明失望下跌，歷史上費半翻多後短期常回落",
+   "date": "2026-12-18T05:30:03.000Z",
+   "firstSeen": "2026-12-18T05:54:54.434Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "fjgyj8",
+   "title": "Comic: Santa Claude Is Coming To Town",
+   "url": "https://www.adexchanger.com/comic-strip/comic-santa-claude-is-coming-to-town",
+   "summary": "Enjoy this weekly comic strip from AdExchanger.com that highlights the digital advertising ecosystem … and happy holidays! The post Comic: Santa Claude Is Coming To Town appeared first on AdExchanger.",
+   "date": "2026-12-18T05:15:20.000Z",
+   "firstSeen": "2026-12-18T05:54:54.434Z",
+   "source": "AdExchanger",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.adexchanger.com"
   },
   {
    "id": "7wrpqe",
@@ -1315,6 +1387,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "1mbeexc",
+   "title": "三星聯手NVIDIA將HDR10+導入GeForce NOW，LG端出高亮度45吋 5K2KOLED電競螢幕",
+   "url": "https://mashdigi.com/samsung-lg-ces2027-geforcenow-oled",
+   "summary": "雲端遊戲首度支援 HDR10+ 動態調校，LG UltraGear evo GX9 新機整合 AIbyME 與 SideStage 分割工作區…閱讀全文：三星聯手NVIDIA將HDR10+導入GeForce NOW，LG端出高亮度45吋 5K2KOLED電競螢幕",
+   "date": "2026-12-18T04:00:58.000Z",
+   "firstSeen": "2026-12-18T05:54:54.434Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
   },
   {
    "id": "1xxtojc",
@@ -2971,6 +3055,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "en",
    "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "oqnt3h",
+   "title": "TikTok adds holiday personalization features",
+   "url": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268",
+   "summary": "<p>The platform is allowing users to customize their year-end recaps and is offering festive wallpaper and chat bubble options for DMs.</p>",
+   "date": "2026-12-17T23:05:27.000Z",
+   "firstSeen": "2026-12-18T05:54:54.434Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
   },
   {
    "id": "5eoyg0",
@@ -7956,7 +8052,7 @@ window.NEWS_DATA = {
    "id": "1cns3rf",
    "title": "Meta shares early holiday shopping data from Adobe Analytics",
    "url": "https://www.socialmediatoday.com/news/meta-shares-early-holiday-shopping-data-from-adobe-analytics/886127",
-   "summary": "<p>For the five-day Black Friday-to-Cyber Monday period, U.S. online spending rose nearly 10%, with a 91% increase in artificial intelligence retail traffic on Cyber Monday.</p> <p>&nbsp;</p>",
+   "summary": "<p>For the five-day Black Friday Cyber Monday period, U.S. online spending rose nearly 10%, with a 91% increase in artificial intelligence retail traffic on Cyber Monday.</p>",
    "date": "2026-12-17T02:21:08.000Z",
    "firstSeen": "2026-12-17T06:38:17.711Z",
    "source": "Social Media Today",
@@ -7980,7 +8076,7 @@ window.NEWS_DATA = {
    "id": "6ywdbo",
    "title": "Snapchat adds AI-generated study tool",
    "url": "https://www.socialmediatoday.com/news/snapchat-adds-ai-generated-study-tool/886126",
-   "summary": "<p>The app&rsquo;s artificial intelligence chatbot now offers quizzes and flashcards for common school subjects, albeit with a significant disclaimer.</p>",
+   "summary": "<p>The app&rsquo;s artificial intelligence chatbot now offers quizzes and flash cards for common school subjects, albeit with a significant disclaimer.</p>",
    "date": "2026-12-17T02:18:40.000Z",
    "firstSeen": "2026-12-17T06:38:17.711Z",
    "source": "Social Media Today",
@@ -9442,7 +9538,7 @@ window.NEWS_DATA = {
   },
   {
    "id": "17dn9a0",
-   "title": "Meta implements teen restrictions in the U.S.",
+   "title": "Meta implements teen restrictions in the US",
    "url": "https://www.socialmediatoday.com/news/meta-implements-teen-restrictions-in-the-us/886121",
    "summary": "<p>The company agreed to limit usage for teens under age 18 as part of a landmark $18 billion lawsuit settlement.</p>",
    "date": "2026-12-16T19:44:11.000Z",
@@ -32575,138 +32671,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "nchsro",
-   "title": "一筆看走眼的投資，滾成近40兆元帝國！巴菲特如何讓雪球在身後繼續滾動？",
-   "url": "https://www.bnext.com.tw/article/93472/buffett-berkshire-hathaway-succession-lessons",
-   "summary": "巴菲特當年看走眼買下的紡織廠波克夏，最後滾成近40兆元帝國。財經作家雷浩斯從喜詩糖果、賣飛台積電談到接班，拆解股神留下的傳承課。",
-   "date": "2026-12-11T05:52:37.000Z",
-   "firstSeen": "2026-12-11T06:10:49.237Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "e9853f",
-   "title": "Shay Mitchell Borrows Dress for ‘Baywatch’ Premiere From OG Cast Member Carmen Electra",
-   "url": "https://www.hollywoodreporter.com/lifestyle/style/shay-mitchell-carmen-electra-baywatch-premiere-red-carpet-1236774618",
-   "summary": "\"You can't step into 'Baywatch' without paying homage to the one and only,\" the BEIS founder told THR.",
-   "date": "2026-12-11T05:51:33.000Z",
-   "firstSeen": "2026-12-11T06:10:49.237Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "15fbnjn",
-   "title": "77年沉浮录，那些改写中国农民命运的历史拐点",
-   "url": "https://www.huxiu.com/article/4912722.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/11/46843-prod-gptqnf-general-1-1796968067116.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-11T05:49:58.000Z",
-   "firstSeen": "2026-12-11T23:56:05.892Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1jfqrpf",
-   "title": "Kimmel Blasts Trump as ‘Biggest, Fattest Hypocrite’ Over Report He’s Hiring Foreign Workers at Mar-a-Lago",
-   "url": "https://www.thewrap.com/media-platforms/tv/kimmel-calls-trump-biggest-fattest-hypocrite-over-report-hiring-foreign-workers-at-mar-a-lago",
-   "summary": "\"He didn't even hire his wife from America,\" the late-night host quips The post Kimmel Blasts Trump as ‘Biggest, Fattest Hypocrite’ Over Report He’s Hiring Foreign Workers at Mar-a-Lago appeared first on TheWrap.",
-   "date": "2026-12-11T05:48:37.000Z",
-   "firstSeen": "2026-12-11T06:10:49.237Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "1n4mzrq",
-   "title": "品牌只要一支影片，你卻該提議給 5 支？業配高手的反直覺報價法",
-   "url": "https://www.managertoday.com.tw/books/view/73575",
-   "summary": "同樣拍一支影片，一家品牌願付一萬美元，另一家卻肯出兩萬？價值導向定價的難題，在於創作者能否報價前問清楚，作品要替品牌達成什麼目標，以及達標值多少錢。",
-   "date": "2026-12-11T05:47:42.000Z",
-   "firstSeen": "2026-12-11T06:10:49.237Z",
-   "source": "經理人",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.managertoday.com.tw"
-  },
-  {
-   "id": "1xmujyx",
-   "title": "別的團隊做過同款 AI 工具？Claude Explore 頁面讓同事打造的工具在公司內找得到、能複製改用",
-   "url": "https://techorange.com/2026/12/11/claude-explore-artifacts-beta",
-   "summary": "Anthropic 在美國時間 12/9 推出 Explore 頁面的 beta 版，讓企業員工在 Claude 網頁版與桌面版上，能找到同事分享的 Artifacts（使用者以文字向 Claude 描述需求後，生成的文件、儀表板、小型應用程式等成果），或直接使用，或複製一份改成適合自己工作的版本。 Anthropic 在官方文章表示，員工用 Claude 做出的成品，往往只留在製作者本人與直接分享的對象之間，其他團隊的人可能又做出相同的東西；《TechCrunch》也指出，Explore 的目的是讓不同團隊重複使用同事已做好的 Artifacts，避免重複製作。這些只在小圈子裡流通的小工具，",
-   "date": "2026-12-11T05:46:52.000Z",
-   "firstSeen": "2026-12-11T06:10:49.237Z",
-   "source": "TechOrange",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://buzzorange.com/techorange/"
-  },
-  {
-   "id": "j8xipl",
-   "title": "海外巨头怎么把AI办公卖进企业？",
-   "url": "https://www.woshipm.com/ai/6508875.html",
-   "summary": "一家美国信用社在 ChatGPT 与 Copilot 之间选了后者：文本质量差一点，但数据本来就在微软环境里。海外巨头卖企业 AI 靠的不是模型，是席位、续约与既有的采购关系。 我在研究海外几家科技公司怎么把AI卖进企业，看到一个挺有意思的案例。 美国有家信用社，叫Firefighters First Credit Union，它的首席信息官在给公司选AI产品的时候，遇到了一个问题： ChatGPT生成的文本质量更好，微软的Copilot却跟公司现有的系统更搭。最后，他选了微软。 他的理由是，公司员工本来就在用微软的办公软件，数据也在微软的企业环境里；再买一套AI产品，怎么接进公司的系统，数据",
-   "date": "2026-12-11T05:46:26.000Z",
-   "firstSeen": "2026-12-11T06:10:49.237Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "144q1f5",
-   "title": "全世界最会搞抽象的顶流“闯中”，“态度秒杀只会说谢谢的明星”",
-   "url": "https://www.huxiu.com/article/4912720.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/11/46842-prod-db-general-1-1796967767181.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-11T05:44:37.000Z",
-   "firstSeen": "2026-12-11T23:56:05.892Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "nax1sn",
-   "title": "战魔田默｜蜜雪冰城开始卖现磨咖啡，瑞幸开始卖珍珠奶茶，谁在抢谁的生意？",
-   "url": "https://www.huxiu.com/article/4912717.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/11/46841-prod-db-general-1-1796967255707.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-11T05:35:46.000Z",
-   "firstSeen": "2026-12-11T23:56:05.892Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1uuv92r",
-   "title": "Idomoo And Samsung Aim To Make Pricey Video Ad Production A Thing Of The Past",
-   "url": "https://www.adexchanger.com/ai/idomoo-and-samsung-want-to-make-pricey-video-ad-production-a-thing-of-the-past",
-   "summary": "If you have a social feed, you’ve probably been noticing more AI-generated posts and video ads. Maybe you’ve even seen AI-generated streaming TV spots or placements on digital out-of-home (DOOH) screens. The reason why is that advertisers now have a multitude of cheap and easy AI tools for generatin",
-   "date": "2026-12-11T05:35:45.000Z",
-   "firstSeen": "2026-12-11T06:10:49.237Z",
-   "source": "AdExchanger",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.adexchanger.com"
-  },
-  {
-   "id": "1oxqhff",
-   "title": "閱讀通信 vol.410》怕你不知道，明年OB就十年啦",
-   "url": "https://www.openbook.org.tw/article/p-100453",
-   "summary": "9年啦～9年啦～明年就是10年啦～（點播一個康熙梗），今年第10屆的Openbook好書獎贈獎典禮圓滿落幕，典禮當天也彷彿上演了一場康熙迷因。「所以到底是第10屆還是第9屆？你們不是明年才要辦10周年嗎？」其實就是實歲和虛歲的算法，但針對好書獎的評選，今年是扎扎實實的第10屆喔！ 今年通通編依舊淚灑典禮，真摯又溫暖的過程裡充滿驚喜和歡笑，比如從泰國遠道而來親自領獎的作家威拉蓬…",
-   "date": "2026-12-11T05:34:07.000Z",
-   "firstSeen": "2026-12-14T10:14:28.442Z",
-   "source": "Openbook 閱讀誌",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.openbook.org.tw"
   }
  ]
 };
