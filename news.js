@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-18T23:54:02.473Z",
+ "generatedAt": "2026-12-19T00:31:07.032Z",
  "keepDays": 7,
  "sources": [
   {
@@ -169,9 +169,9 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "feed": "https://mashdigi.com/feed/",
-   "ok": true,
-   "error": null,
-   "count": 10
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "鉅亨網",
@@ -180,7 +180,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 25
+   "count": 26
   },
   {
    "name": "woshipm",
@@ -358,9 +358,9 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "feed": "https://voices.media/feed/",
-   "ok": true,
-   "error": null,
-   "count": 30
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "LatAm Journalism Review",
@@ -933,6 +933,102 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "te1lz9",
+   "title": "Matt Damon Jokes He’s a Better Actor Than Ben Affleck, According to Netflix Analytics",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/matt-damon-better-actor-ben-affleck-netflix-analytics-1236780553",
+   "summary": "'The Odyssey' star said the streamer generated scores for their performances in 'The Rip,' and he placed four points higher than Affleck.",
+   "date": "2026-12-19T00:22:17.000Z",
+   "firstSeen": "2026-12-19T00:31:07.032Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "7i3ee4",
+   "title": "Pamela Greenwalt to Exit SAG-AFTRA Executive Role for Senior Adviser Post",
+   "url": "https://www.thewrap.com/culture-lifestyle/culture/pamela-greenwalt-exits-sag-aftra-chief-communications-marketing-officer-role",
+   "summary": "\"I am proud of what we have accomplished together and grateful to the five presidents I have served,\" the outgoing chief communications and marketing officer says The post Pamela Greenwalt to Exit SAG-AFTRA Executive Role for Senior Adviser Post appeared first on TheWrap.",
+   "date": "2026-12-19T00:17:43.000Z",
+   "firstSeen": "2026-12-19T00:31:07.032Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "gnq29v",
+   "title": "中國國家級行為？美大型銀行屢遭AI駭客攻擊 資安支出暴增 股價承壓 小摩、美銀今年大跌",
+   "url": "https://news.cnyes.com/news/id/6698975",
+   "summary": "美國大型銀行遭AI加速網攻震撼，內部評估中國與其他國家級行為者高度可能涉入。 攻擊疑為入侵金融基礎設施、蒐集情報並預備癱瘓，FBI稱部分攻擊使用開源LLM武器化平台Artex。 銀行高層稱威脅如「Defcon 1」，資安支出壓力升高，銀行股今年普遍轉弱。",
+   "date": "2026-12-19T00:10:03.000Z",
+   "firstSeen": "2026-12-19T00:31:07.032Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "a0z7dg",
+   "title": "‘Avengers: Doomsday’ Ending Explained – And What It Means for ‘Secret Wars’",
+   "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars",
+   "summary": "Wait, what just happened? The post ‘Avengers: Doomsday’ Ending Explained – And What It Means for ‘Secret Wars’ appeared first on TheWrap.",
+   "date": "2026-12-19T00:08:24.000Z",
+   "firstSeen": "2026-12-19T00:31:07.032Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "5fqteh",
+   "title": "習近平、普亭像彈「玩具吉他」般拿捏川普？希拉蕊專訪揭台灣最該警覺的風險",
+   "url": "https://www.thenewslens.com/article/271841",
+   "summary": "希拉蕊形容習近平與普亭拿捏川普，就像彈小孩的玩具吉他。當華府準備改寫AI晶片交易規則，台灣應主動提出晶片追蹤與安全驗證的主張，讓美中談AI安全規則時都得先問台灣。",
+   "date": "2026-12-18T23:59:00.000Z",
+   "firstSeen": "2026-12-19T00:31:07.032Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqten",
+   "title": "以色列變天了，加薩卻沒等來和平？扳倒納坦雅胡後，艾森科特面臨四大難題",
+   "url": "https://www.thenewslens.com/article/271847",
+   "summary": "以色列總理艾森科特上任，終結納坦雅胡時代。新政府或將更積極配合美國斡旋的加薩和平計畫與國際部隊部署，但其執政聯盟脆弱，且以巴衝突根源未解，加薩的和平之路仍充滿變數。",
+   "date": "2026-12-18T23:58:00.000Z",
+   "firstSeen": "2026-12-19T00:31:07.032Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqsgs",
+   "title": "內戰中誕生的國民音樂Coupé-Décalé：象牙海岸如何用跳舞對抗焦慮？",
+   "url": "https://www.thenewslens.com/article/271709",
+   "summary": "從阿比讓的露天小餐館出發，用炫耀性消費與集體歡騰，解讀內戰期間誕生的Coupé-Décalé為何在最不安的年代流行，也談它與台灣人愛熱鬧的相通處。",
+   "date": "2026-12-18T23:57:00.000Z",
+   "firstSeen": "2026-12-19T00:31:07.032Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "gnq2aw",
+   "title": "Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！",
+   "url": "https://news.cnyes.com/news/id/6698989",
+   "summary": "谷歌推Gemini Helium，同價取代Hydrogen，並取消版本編號改用元素命名。 每百萬輸入token 1.50美元、輸出7.50美元；上下文100萬token，省錢來自更少token。 基準與開發者數據優於Hydrogen：AI Index v5.1得55分；但xhigh幻覺率升至18%。",
+   "date": "2026-12-18T23:50:02.000Z",
+   "firstSeen": "2026-12-19T00:31:07.032Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "5fqtcp",
    "title": "移工爭勞權、雇主爭照顧權，週日北車集會雙方訴求一次看",
    "url": "https://www.thenewslens.com/article/271823",
@@ -943,6 +1039,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "19pxen5",
+   "title": "临床安全事件频现，GCT赛道资本定价逻辑生变？",
+   "url": "https://www.huxiu.com/article/4914797.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/19/47903-prod-db-general-1-1797636909972.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-18T23:36:41.000Z",
+   "firstSeen": "2026-12-19T00:31:07.032Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "gnq0fz",
@@ -967,6 +1075,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "10bnp5r",
+   "title": "OpenAI Launches ChatGPT Business Platform For Marketers Ahead Of IPO",
+   "url": "https://www.mediapost.com/publications/article/420215/openai-launches-chatgpt-business-platform-for-mark.html",
+   "summary": "OpenAI has turned its ChatGPT into a workspace for marketing teams to conduct research and write campaign briefs, draft ad and videos.",
+   "date": "2026-12-18T23:24:17.000Z",
+   "firstSeen": "2026-12-19T00:31:07.032Z",
+   "source": "MediaPost",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.mediapost.com"
   },
   {
    "id": "r7drqf",
@@ -1608,7 +1728,7 @@ window.NEWS_DATA = {
    "id": "d8ivyo",
    "title": "Google Withdraws Lawsuit Against Data Scraper SerpApi",
    "url": "https://www.mediapost.com/publications/article/420206/google-withdraws-lawsuit-against-data-scraper-serp.html",
-   "summary": "Google has withdrawn a lawsuit claiming that the Texas-based SerpApi, which supplies data to artificial intelligence companies, circumvented attempts to prevent it from scraping search results.",
+   "summary": "Google has withdrawn a lawsuit claiming that the Texas-based SerpApi, which supplies data to AI companies, circumvented attempts to prevent it from scraping search results.",
    "date": "2026-12-18T17:39:50.000Z",
    "firstSeen": "2026-12-18T23:54:02.473Z",
    "source": "MediaPost",
@@ -6768,7 +6888,7 @@ window.NEWS_DATA = {
    "id": "1m5mnmw",
    "title": "Snapchat wants to scan devices for user information",
    "url": "https://www.socialmediatoday.com/news/snapchat-wants-to-scan-devices-for-user-information/886272",
-   "summary": "<p>The app said users will be able to opt in to a Camera Roll understanding feature that lets artificial intelligence learn more about them via their images and videos.</p>",
+   "summary": "<p>The app said users will be able to opt into a Camera Roll understanding feature that lets artificial intelligence learn more about them via their images and videos.</p>",
    "date": "2026-12-17T23:22:04.000Z",
    "firstSeen": "2026-12-18T09:30:42.704Z",
    "source": "Social Media Today",
@@ -6804,7 +6924,7 @@ window.NEWS_DATA = {
    "id": "1bwrid",
    "title": "X Money is now available to all US users",
    "url": "https://www.socialmediatoday.com/news/x-money-is-now-available-to-all-us-users/886271",
-   "summary": "<p>The social media platform wants to lure users to bank on the app by offering a 6% annual interest on balances and 3% cash back with the X card.</p>",
+   "summary": "<p>The company wants to lure users to bank on the app by offering a 6% annual interest on balances and 3% cash back with the X card.</p>",
    "date": "2026-12-17T23:18:36.000Z",
    "firstSeen": "2026-12-18T09:30:42.704Z",
    "source": "Social Media Today",
@@ -6826,7 +6946,7 @@ window.NEWS_DATA = {
   },
   {
    "id": "1ytalv",
-   "title": "LinkedIn lets users list their influences",
+   "title": "LinkedIn is letting members list their influences",
    "url": "https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270",
    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/sYCI9oSlSMbu7n_61229DhvvgOR1cf5KLOaAF6zrwpE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9saW5rZWRpbl9pbmZsdWVuY2VzLnBuZw==.webp\"/></div></figure><p>The platform is encouraging users to highlight the people, books and podcasts ",
    "date": "2026-12-17T23:16:02.000Z",
@@ -6852,7 +6972,7 @@ window.NEWS_DATA = {
    "id": "1hjxoip",
    "title": "EU Commission levies $2B fine against TikTok",
    "url": "https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269",
-   "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/vdoj2T5T_GEqWt0A18ttegnUTJm6dPOremACbAN4BQY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzU0MDk3NjdfVjRobkFpMC5qcGc=.webp\"/></div></figure><p>The penalty addresses what the Commission calls a breach of the Di",
+   "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/vdoj2T5T_GEqWt0A18ttegnUTJm6dPOremACbAN4BQY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzU0MDk3NjdfVjRobkFpMC5qcGc=.webp\"/></div></figure><p>The penalty addressed what the Commission called a breach of the D",
    "date": "2026-12-17T23:13:24.000Z",
    "firstSeen": "2026-12-18T09:30:42.704Z",
    "source": "Social Media Today",
@@ -6900,7 +7020,7 @@ window.NEWS_DATA = {
    "id": "oqnt3h",
    "title": "TikTok adds holiday personalization features",
    "url": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268",
-   "summary": "<p>Users can customize their year-end recaps and choose festive wallpaper and chat bubble options for DMs.</p>",
+   "summary": "<p>The platform is allowing users to customize their year-end recaps and is offering festive wallpaper and chat bubble options for DMs.</p>",
    "date": "2026-12-17T23:05:27.000Z",
    "firstSeen": "2026-12-18T05:54:54.434Z",
    "source": "Social Media Today",
@@ -33667,210 +33787,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1ozxrtc",
-   "title": "Former New York Public Radio CEO Files Gender Discrimination Suit",
-   "url": "https://www.thewrap.com/industry-news/public-policy-legal/former-new-york-public-radio-ceo-files-discrimination-gender-suit",
-   "summary": "Christy Tanner alleges she was fired due to her gender and opposition to \"a deep-seated culture of malfeasance and race and gender discrimination” The post Former New York Public Radio CEO Files Gender Discrimination Suit appeared first on TheWrap.",
-   "date": "2026-12-12T00:23:18.000Z",
-   "firstSeen": "2026-12-12T15:05:48.439Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "8gpe1f",
-   "title": "强生、美敦力、史赛克同时围猎达芬奇，但迟到了26年",
-   "url": "https://www.huxiu.com/article/4912911.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/12/46935-prod-db-general-1-1797034038094.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-12T00:09:53.000Z",
-   "firstSeen": "2026-12-12T15:05:48.439Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "7tekz6",
-   "title": "创新药百亿BD大单扎堆，天价交易挤去水分还剩几何？",
-   "url": "https://www.huxiu.com/article/4912910.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/12/46934-prod-db-general-1-1797033976097.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-12T00:07:51.000Z",
-   "firstSeen": "2026-12-12T15:05:48.439Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "113bmwj",
-   "title": "邁入二十週年前夕卻逆勢漲價熱賣，亞馬遜Kindle如何靠「情緒價值與單一功能美學」收服Z世代？",
-   "url": "https://mashdigi.com/amazon-kindle-reader-strategy-2026",
-   "summary": "捨棄「硬體貼補內容」低價邏輯，轉向鋁合金質感機身、療癒配色與官方翻頁器配件生態…閱讀全文：邁入二十週年前夕卻逆勢漲價熱賣，亞馬遜Kindle如何靠「情緒價值與單一功能美學」收服Z世代？",
-   "date": "2026-12-12T00:00:17.000Z",
-   "firstSeen": "2026-12-12T15:05:48.439Z",
-   "source": "mashdigi",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://mashdigi.com"
-  },
-  {
-   "id": "5fqruk",
-   "title": "紐約地鐵華裔廚師遇襲身亡：為何「停止亞裔仇恨」五年後仍走不出困局？",
-   "url": "https://www.thenewslens.com/article/271691",
-   "summary": "華裔廚師遇害案再掀「停止亞裔仇恨」浪潮，並凸顯社群維安對策的內部分歧：部分人士要求增派警力，另一方則擔憂此舉恐加劇種族對立，忽略更深層的結構性問題。",
-   "date": "2026-12-11T23:59:00.000Z",
-   "firstSeen": "2026-12-12T15:05:48.439Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqrtu",
-   "title": "加密破解給3分、AI駭客給10分！台灣該如何打造「密碼敏捷」與離線韌性？",
-   "url": "https://www.thenewslens.com/article/271688",
-   "summary": "CrowdStrike共同創辦人阿爾佩羅維奇對AI破解加密的擔憂只給三分，對AI自動化駭客攻擊卻給九到十分。台灣推動後量子密碼遷移之餘，更要讓電網、醫院與工廠在遭攻擊時仍能運作。",
-   "date": "2026-12-11T23:58:00.000Z",
-   "firstSeen": "2026-12-12T15:05:48.439Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqrp3",
-   "title": "無彩的青春，發光的靈魂：蘇建和案35年，一場沒有贏家的司法悲劇",
-   "url": "https://www.thenewslens.com/article/271632",
-   "summary": "蘇建和案刑事無罪確定後，民事法院第4次判決免賠，吳家仍將上訴。當年偵查程序的失序，讓被害人家屬與3名被告都被困在1991年，民事訴訟也該有終點。",
-   "date": "2026-12-11T23:57:00.000Z",
-   "firstSeen": "2026-12-12T15:05:48.439Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "192h04q",
-   "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
-   "url": "https://www.pingwest.com/w/320555",
-   "summary": "",
-   "date": null,
-   "firstSeen": "2026-12-11T23:56:05.892Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192h03x",
-   "title": "谷歌为Chrome桌面版Gemini推出三项AI技能更新",
-   "url": "https://www.pingwest.com/w/320549",
-   "summary": "据 TechCrunch 报道，谷歌近日发布博文，宣布为桌面版Chrome浏览器中的Gemini推出三项AI skill技能更新，即日起逐步向支持Gemini in Chrome的地区与语言用户推送。",
-   "date": null,
-   "firstSeen": "2026-12-11T23:56:05.892Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192h03w",
-   "title": "AI金融科技企业Rogo完成4亿美元E轮融资 估值达37.5亿美元",
-   "url": "https://www.pingwest.com/w/320548",
-   "summary": "据 TechCrunch 报道，AI金融科技企业Rogo宣布完成4亿美元E轮融资，投后估值达37.5亿美元，",
-   "date": null,
-   "firstSeen": "2026-12-11T23:56:05.892Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192h03s",
-   "title": "Google发布两款全新语音转文字模型 覆盖实时与长音频场景",
-   "url": "https://www.pingwest.com/w/320544",
-   "summary": "据 CNBETA 报道，Google近日推出两款语音转文字模型Gemini Transcribe 1与Gemini Transcribe Live 1，分别面向长音频转录与实时语音交互场景，这也是其全新命名体系下的首批Gemini Audio模型。",
-   "date": null,
-   "firstSeen": "2026-12-11T23:56:05.892Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192h03o",
-   "title": "Meta FAIR推出统一处理五类神经信号的AI基础模型",
-   "url": "https://www.pingwest.com/w/320540",
-   "summary": "据 briefia 报道，Meta FAIR团队近日发布Universal Brain Model，这是首个以统一架构处理EEG、MEG、iEEG、fMRI及fNIRS五类神经活动记录的基础模型。",
-   "date": null,
-   "firstSeen": "2026-12-11T23:56:05.892Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192h030",
-   "title": "AI工作智能体Claude Duet正式开放 取消排队限制",
-   "url": "https://www.pingwest.com/w/320539",
-   "summary": "Anthropic宣布旗下主动式工作智能体Claude Duet结束研究预览，正式面向公众开放，取消等待名单。该应用现已覆盖150余个地区，Pro、Max、Ultra及Team套餐用户均可在iOS、安卓、Mac及网页端使用，默认搭载Claude Opus 5.5模型。",
-   "date": null,
-   "firstSeen": "2026-12-11T23:56:05.892Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192h021",
-   "title": "谷歌启动试点 允许AI Ultra订阅用户在第三方编程工具调用Gemini 4",
-   "url": "https://www.pingwest.com/w/320527",
-   "summary": "谷歌宣布启动一项为期30天的试点计划，允许Google AI Ultra个人订阅用户直接在符合条件的第三方编程工具与智能体中调用Gemini 4系列模型，试点将持续至2027年1月9日。",
-   "date": null,
-   "firstSeen": "2026-12-11T23:56:05.892Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192h020",
-   "title": "谷歌Gemini智能眼镜正式开售 兼容iPhone与多款安卓机型",
-   "url": "https://www.pingwest.com/w/320526",
-   "summary": "据 nacionale 报道，谷歌联合三星、Warby Parker及Gentle Monster打造的AI智能眼镜Intelligent Eyewear正式在美国和韩国开售，Warby Parker款起售价395美元，Gentle Monster款449美元起。",
-   "date": null,
-   "firstSeen": "2026-12-11T23:56:05.892Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192h01z",
-   "title": "AI初创公司Magic调整战略方向 转向对齐研究并裁减约三分之一人员",
-   "url": "https://www.pingwest.com/w/320525",
-   "summary": "据 SiliconAngel 报道，AI初创公司Magic宣布调整发展方向，停止追逐前沿模型能力，将重心转向AI对齐研究，并启动名为Longrun的研究计划。公司同时裁减约三分之一员工，为受影响人员提供六个月遣散补偿及医疗保障，部分员工亦选择自愿离职。",
-   "date": null,
-   "firstSeen": "2026-12-11T23:56:05.892Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "5fqrnb",
-   "title": "徐佳瑩《聲音的隱喻》：當生活成為旋律，歌聲還需要多少隱喻？",
-   "url": "https://www.thenewslens.com/article/271614",
-   "summary": "徐佳瑩第七張專輯《聲音的隱喻》常唱得像在說話。從換氣、停頓到首尾兩曲的呼應，聽她怎麼把日常裡交錯的情緒放進歌聲。",
-   "date": "2026-12-11T23:56:00.000Z",
-   "firstSeen": "2026-12-12T15:05:48.439Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
   }
  ]
 };
