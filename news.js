@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-19T05:30:42.156Z",
+ "generatedAt": "2026-12-19T05:43:57.149Z",
  "keepDays": 7,
  "sources": [
   {
@@ -7776,7 +7776,7 @@ window.NEWS_DATA = {
    "id": "1m5mnmw",
    "title": "Snapchat wants to scan devices for user information",
    "url": "https://www.socialmediatoday.com/news/snapchat-wants-to-scan-devices-for-user-information/886272",
-   "summary": "<p>The app said users will be able to opt into a Camera Roll understanding feature that lets artificial intelligence learn more about them via their images and videos.</p>",
+   "summary": "<p>The app said users will be able to opt in to a Camera Roll understanding feature that lets artificial intelligence learn more about them via their images and videos.</p>",
    "date": "2026-12-17T23:22:04.000Z",
    "firstSeen": "2026-12-18T09:30:42.704Z",
    "source": "Social Media Today",
@@ -7812,7 +7812,7 @@ window.NEWS_DATA = {
    "id": "1bwrid",
    "title": "X Money is now available to all US users",
    "url": "https://www.socialmediatoday.com/news/x-money-is-now-available-to-all-us-users/886271",
-   "summary": "<p>The company wants to lure users to bank on the app by offering a 6% annual interest on balances and 3% cash back with the X card.</p>",
+   "summary": "<p>The social media platform wants to lure users to bank on the app by offering a 6% annual interest on balances and 3% cash back with the X card.</p>",
    "date": "2026-12-17T23:18:36.000Z",
    "firstSeen": "2026-12-18T09:30:42.704Z",
    "source": "Social Media Today",
@@ -7834,7 +7834,7 @@ window.NEWS_DATA = {
   },
   {
    "id": "1ytalv",
-   "title": "LinkedIn is letting members list their influences",
+   "title": "LinkedIn lets users list their influences",
    "url": "https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270",
    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/sYCI9oSlSMbu7n_61229DhvvgOR1cf5KLOaAF6zrwpE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9saW5rZWRpbl9pbmZsdWVuY2VzLnBuZw==.webp\"/></div></figure><p>The platform is encouraging users to highlight the people, books and podcasts ",
    "date": "2026-12-17T23:16:02.000Z",
@@ -7860,7 +7860,7 @@ window.NEWS_DATA = {
    "id": "1hjxoip",
    "title": "EU Commission levies $2B fine against TikTok",
    "url": "https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269",
-   "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/vdoj2T5T_GEqWt0A18ttegnUTJm6dPOremACbAN4BQY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzU0MDk3NjdfVjRobkFpMC5qcGc=.webp\"/></div></figure><p>The penalty addressed what the Commission called a breach of the D",
+   "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/vdoj2T5T_GEqWt0A18ttegnUTJm6dPOremACbAN4BQY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzU0MDk3NjdfVjRobkFpMC5qcGc=.webp\"/></div></figure><p>The penalty addresses what the Commission calls a breach of the Di",
    "date": "2026-12-17T23:13:24.000Z",
    "firstSeen": "2026-12-18T09:30:42.704Z",
    "source": "Social Media Today",
@@ -7908,7 +7908,7 @@ window.NEWS_DATA = {
    "id": "oqnt3h",
    "title": "TikTok adds holiday personalization features",
    "url": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268",
-   "summary": "<p>The platform is allowing users to customize their year-end recaps and is offering festive wallpaper and chat bubble options for DMs.</p>",
+   "summary": "<p>Users can customize their year-end recaps and choose festive wallpaper and chat bubble options for DMs.</p>",
    "date": "2026-12-17T23:05:27.000Z",
    "firstSeen": "2026-12-18T05:54:54.434Z",
    "source": "Social Media Today",
@@ -34003,18 +34003,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "en",
    "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "gnkjv3",
-   "title": "美股「23小時交易」首周：輝達夜盤成交22億美元 亞洲投資人成主力",
-   "url": "https://news.cnyes.com/news/id/6691431",
-   "summary": "美國多家交易所推23/5隔夜交易一周，吸引更多海外投資人，輝達(NVDA-US)最受青睞。 輝達隔夜成交22億美元，但平均成交量僅正常交易時段2%，流動性仍偏低。 亞洲投資人為主力，部分小型股隔夜成交活躍；Robinhood隔夜量2026年已翻倍。",
-   "date": "2026-12-12T05:40:08.000Z",
-   "firstSeen": "2026-12-12T15:05:48.439Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
   }
  ]
 };
