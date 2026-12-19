@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-19T18:50:31.652Z",
+ "generatedAt": "2026-12-19T23:32:10.733Z",
  "keepDays": 7,
  "sources": [
   {
@@ -90,7 +90,7 @@ window.NEWS_DATA = {
    "feed": "https://techcrunch.com/feed/",
    "ok": true,
    "error": null,
-   "count": 3
+   "count": 4
   },
   {
    "name": "Semafor",
@@ -169,9 +169,9 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "feed": "https://mashdigi.com/feed/",
-   "ok": false,
-   "error": "HTTP 415",
-   "count": 0
+   "ok": true,
+   "error": null,
+   "count": 10
   },
   {
    "name": "鉅亨網",
@@ -180,7 +180,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 18
+   "count": 19
   },
   {
    "name": "woshipm",
@@ -358,9 +358,9 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "feed": "https://voices.media/feed/",
-   "ok": false,
-   "error": "HTTP 415",
-   "count": 0
+   "ok": true,
+   "error": null,
+   "count": 30
   },
   {
    "name": "LatAm Journalism Review",
@@ -933,6 +933,186 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "wtm62o",
+   "title": "照镜子，回看40年前日本厢式车的场景化造车",
+   "url": "https://www.huxiu.com/article/4914994.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/20/48007-prod-nb2ep-general-1-1797721747638.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/",
+   "date": "2026-12-19T23:10:21.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1qytekw",
+   "title": "具身公司的下一轮融资悬了",
+   "url": "https://www.huxiu.com/article/4912800.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/19/223850504910.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/ai-article-audio/2BIHnYILOJH",
+   "date": "2026-12-19T23:00:03.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "gnqn5j",
+   "title": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點",
+   "url": "https://news.cnyes.com/news/id/6699125",
+   "summary": "亞德尼看好2027年全球市場，稱AI熱潮僅降溫未破裂，不會重演2000年網路泡沫。 他預估標普500指數2027年底8500點、最高9000點，黃金上看每盎司5000美元。 他稱Fed可能於2027年1月最後一次升息，並示警通膨、赤字與私人信貸風險。",
+   "date": "2026-12-19T23:00:03.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1slgcrb",
+   "title": "Where to Stream Timothée Chalamet’s 2026 ‘SNL’ Christmas Episode Live Online",
+   "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-timothee-chalamet-snl-christmas-episode-dec-2026-free-1236780502",
+   "summary": "Musical guest Charli xcx joins the fourth time host in the final 'Saturday Night Live' episode of the year.",
+   "date": "2026-12-19T23:00:00.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "j31gnv",
+   "title": "JD Vance Faces Boos and Hecklers at Turning Point USA’s AmericaFest",
+   "url": "https://www.thewrap.com/media-platforms/politics/jd-vance-booed-heckled-turning-point-americafest",
+   "summary": "The vice president challenged the protesters directly The post JD Vance Faces Boos and Hecklers at Turning Point USA’s AmericaFest appeared first on TheWrap.",
+   "date": "2026-12-19T22:48:29.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "15jnbyh",
+   "title": "The Perfect K-pop Songs for Your Christmas Playlist",
+   "url": "https://www.hollywoodreporter.com/lists/kpop-music-playlist-bts-aespa-exo-red-velvet",
+   "summary": "From the Red Velvet and aespa collaboration “Beautiful Christmas” to Stray Kids’ instant classic “Christmas EveL,” these are the best K-pop songs to add to your holiday playlist.",
+   "date": "2026-12-19T22:41:04.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "l4hnl7",
+   "title": "Scarlett Johansson Says She Wanted to Work With Robert Pattinson for Years Before Joining ‘The Batman Part II’: “Maybe This Is Our Moment”",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739",
+   "summary": "\"I've been trying to find something to do with Rob for a long time,\" the actress said of boarding Matt Reeves' upcoming DC sequel.",
+   "date": "2026-12-19T22:14:46.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "1q13ez6",
+   "title": "BTS Members Share Message of Condolence for Jacky Liang",
+   "url": "https://www.thewrap.com/creative-content/music/bts-members-pay-tribute-chef-jacky-liang",
+   "summary": "The K-pop group joins a growing wave of tributes to the Brooklyn chef The post BTS Members Share Message of Condolence for Jacky Liang appeared first on TheWrap.",
+   "date": "2026-12-19T21:16:37.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "no659g",
+   "title": "Wichita Biz Journal hires Wynn as a reporter",
+   "url": "https://talkingbiznews.com/media-news/wichita-biz-journal-hires-wynn-as-a-reporter",
+   "summary": "Taliyah Winn has been hired by the Wichita Business Journal to cover finance and residential real estate. She previously interned for the American City Business Journals publication. Wynn also interned at KSNW-TV in Wichita and KMUW 89.1. She is a graduate of Wichita State University, where she was ",
+   "date": "2026-12-19T20:41:34.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "Talking Biz News",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://talkingbiznews.com"
+  },
+  {
+   "id": "1h6vzpz",
+   "title": "Chevy Chase Misses ‘Christmas Vacation’ Screening After Last-Minute Health Issue",
+   "url": "https://www.thewrap.com/creative-content/movies/chevy-chase-christmas-vacation-screening-health-issue",
+   "summary": "The 83-year-old actor was scheduled to appear for a post-screening conversation in Virginia The post Chevy Chase Misses ‘Christmas Vacation’ Screening After Last-Minute Health Issue appeared first on TheWrap.",
+   "date": "2026-12-19T20:15:45.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "by8rja",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+   "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "date": "2026-12-19T20:05:57.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "TechCrunch",
+   "tier": "A",
+   "lang": "en",
+   "site": "https://techcrunch.com"
+  },
+  {
+   "id": "gwy8uh",
+   "title": "Melania Trump Fires Back at Thomas Massie Over Epstein Files Speculation: ‘Learn to Tell the Truth’",
+   "url": "https://www.thewrap.com/media-platforms/politics/melania-trump-thomas-massie-epstein-files-response",
+   "summary": "The first lady demands an apology after the Kentucky congressman suggested the files contain embarrassing information about her The post Melania Trump Fires Back at Thomas Massie Over Epstein Files Speculation: ‘Learn to Tell the Truth’ appeared first on TheWrap.",
+   "date": "2026-12-19T19:11:34.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "uvpqvx",
+   "title": "Seedance 2.6更强了，但HappyWan更香？",
+   "url": "https://www.huxiu.com/article/4914991.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/20/48005-prod-db-general-1-1797707368167.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-19T19:11:12.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1gygh5m",
+   "title": "‘Avengers: Doomsday’: There’s a Comics Explanation for That Weird Vibe Between Namor and Sue Storm",
+   "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-sue-storm-namor-relationship-explained",
+   "summary": "Anyone else catch a vibe? The post ‘Avengers: Doomsday’: There’s a Comics Explanation for That Weird Vibe Between Namor and Sue Storm appeared first on TheWrap.",
+   "date": "2026-12-19T19:00:00.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "hgeuxp",
+   "title": "25 Years Before Nvidia, Enron Enthralled Us With Corporate Scandal",
+   "url": "https://www.hollywoodreporter.com/business/business-news/nvidia-enron-corporate-scandal-1236777388",
+   "summary": "The collapse of Kenneth Lay’s energy company spawned an Alex Gibney doc, a CBS movie and a Broadway show — and cost Elizabeth Holmes’ dad his job.",
+   "date": "2026-12-19T19:00:00.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
    "id": "192h3dz",
    "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
    "url": "https://www.pingwest.com/w/320912",
@@ -1087,6 +1267,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "en",
    "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "g49iw6",
+   "title": "Google推出Gemini Helium！鎖定高頻工作流與平行子代理，100萬Token上下文同步上線",
+   "url": "https://mashdigi.com/google-gemini-helium-1m-token-api",
+   "summary": "在預設思考強度下以逾40%更少輸出Token追平Hydrogen，並成為新Gemini代理預設模型…閱讀全文：Google推出Gemini Helium！鎖定高頻工作流與平行子代理，100萬Token上下文同步上線",
+   "date": "2026-12-19T16:00:14.000Z",
+   "firstSeen": "2026-12-19T23:32:10.733Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
   },
   {
    "id": "170ic6a",
@@ -34147,186 +34339,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "11cb22d",
-   "title": "OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
-   "url": "https://www.huxiu.com/article/4913057.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/13/47012-prod-gptqnf-general-1-1797117348447.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-12T23:17:38.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "10p0904",
-   "title": "汽车工业基本功，并不会因AI到来而失去价值",
-   "url": "https://www.huxiu.com/article/4913056.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/13/47011-prod-db-general-1-1797116979256.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-12T23:11:16.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "kwvi94",
-   "title": "Barkley to cover AI for Bloomberg",
-   "url": "https://talkingbiznews.com/media-news/barkley-to-cover-ai-for-bloomberg",
-   "summary": "Micah Barkley is now covering artificial intelligence for Bloomberg News. She has been in Bloomberg’s rotation program for the past year and previously was a consumer news intern. Barkley also interned at Frontline PBS. Barkley is a graduate of Florida A&M University.",
-   "date": "2026-12-12T23:07:31.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "Talking Biz News",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://talkingbiznews.com"
-  },
-  {
-   "id": "18xzzwz",
-   "title": "挪瓦咖啡杀入可口可乐腹地",
-   "url": "https://www.huxiu.com/article/4913028.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/12/212049841552.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/ai-article-audio/202612/13/p",
-   "date": "2026-12-12T23:00:02.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1o2vfk2",
-   "title": "Maryland declares state of emergency amid payroll and benefits cybersecurity concern",
-   "url": "https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern",
-   "summary": "As more than a dozen states face possible digital threats to the unemployment benefits or payroll systems, Maryland's governor declares a state of emergency to respond to the problem.",
-   "date": "2026-12-12T22:33:44.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "NPR",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.npr.org"
-  },
-  {
-   "id": "1ri2wr9",
-   "title": "Tribeca Lisboa Festival’s Francisco Pedro Balsemão Talks Promoting Film, Artistic Expression in a Polarized World",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/tribeca-lisboa-fest-co-founder-indie-filmmaking-polarized-world-1236775428",
-   "summary": "The Impresa Group CEO spoke to The Hollywood Reporter as his Lisbon storytelling event launched in partnership with Tribeca Enterprise’s Robert De Niro and Jane Rosenthal is holding its third edition in Portugal.",
-   "date": "2026-12-12T22:26:05.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "1ef5ai3",
-   "title": "The 3 Best Movies to Watch on Hulu This Week",
-   "url": "https://www.thewrap.com/creative-content/what-to-watch/best-movies-hulu-this-week-dec-13-20",
-   "summary": "Maybe \"The Prestige\" is the best Christopher Nolan movie after all The post The 3 Best Movies to Watch on Hulu This Week appeared first on TheWrap.",
-   "date": "2026-12-12T22:00:00.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "j9v1ia",
-   "title": "Rosie O’Donnell Returns to New York After Leaving US Following Trump’s Reelection",
-   "url": "https://www.thewrap.com/media-platforms/politics/rosie-odonnell-returns-to-us-after-ireland-move",
-   "summary": "The comedian confirms she is back after relocating overseas amid concerns about the country's political climate The post Rosie O’Donnell Returns to New York After Leaving US Following Trump’s Reelection appeared first on TheWrap.",
-   "date": "2026-12-12T21:44:51.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "1qtt9wr",
-   "title": "‘Harry Potter’ Actor Dominic McLaughlin Says Daniel Radcliffe Told Him to “Be Nice to the Crew”",
-   "url": "https://www.hollywoodreporter.com/tv/tv-news/daniel-radcliffe-advice-new-harry-potter-dominic-mclaughlin-1236775430",
-   "summary": "McLaughlin is taking over the titular character in HBO’s upcoming 'Harry Potter' series.",
-   "date": "2026-12-12T21:43:57.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "12xwl06",
-   "title": "James Cameron Slams Article Alleging “Bad Blood” With Disney After Inking Skydance Deal",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-denies-bad-blood-disney-skydance-deal-1236775423",
-   "summary": "The filmmaker said he would have \"debunked any rumors that I have anything but the most respectful and collaborative relationship with Disney on the 'Avatar' sequels,\" adding that he'll continue the franchise \"when the time is right.\"",
-   "date": "2026-12-12T21:05:12.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "ds5f7q",
-   "title": "Al Leong, ‘Die Hard’ and ‘Lethal Weapon’ Actor, Dies at 74",
-   "url": "https://www.thewrap.com/creative-content/movies/al-leong-dies-die-hard-lethal-weapon-actor-was-74",
-   "summary": "The martial artist and stunt performer became a familiar face in Hollywood action movies The post Al Leong, ‘Die Hard’ and ‘Lethal Weapon’ Actor, Dies at 74 appeared first on TheWrap.",
-   "date": "2026-12-12T20:31:46.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "14psq19",
-   "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-   "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats",
-   "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-   "date": "2026-12-12T20:00:00.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "TechCrunch",
-   "tier": "A",
-   "lang": "en",
-   "site": "https://techcrunch.com"
-  },
-  {
-   "id": "1pueiyf",
-   "title": "The Year ‘Alien’ Made Oscar Horror History",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211",
-   "summary": "H.R. Giger’s fusion of organic forms and industrial machinery helped define Ridley Scott’s film and earn it the highest VFX honor.",
-   "date": "2026-12-12T20:00:00.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "1lo9cnj",
-   "title": "Quentin Tarantino Says Hollywood Is Missing ‘Real Men’ Among Today’s Leading Actors",
-   "url": "https://www.thewrap.com/culture-lifestyle/culture/quentin-tarantino-hollywood-real-men-leading-men-casting",
-   "summary": "The filmmaker says life experiences is what shaped some of his favorite classic Hollywood stars The post Quentin Tarantino Says Hollywood Is Missing ‘Real Men’ Among Today’s Leading Actors appeared first on TheWrap.",
-   "date": "2026-12-12T19:38:46.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "mpmndm",
-   "title": "Where to Stream UFC 335: Oliveira vs. Lopes",
-   "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-ufc-335-live-stream-free-oliveira-vs-lopes-2026-1236775218",
-   "summary": "The event takes place on Saturday, Dec. 12, at T-Mobile Arena in Las Vegas. Here's how to watch online, including for free.",
-   "date": "2026-12-12T19:18:47.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
   }
  ]
 };
