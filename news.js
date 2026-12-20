@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-20T05:30:51.977Z",
+ "generatedAt": "2026-12-20T05:39:24.756Z",
  "keepDays": 7,
  "sources": [
   {
@@ -169,9 +169,9 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "feed": "https://mashdigi.com/feed/",
-   "ok": false,
-   "error": "HTTP 415",
-   "count": 0
+   "ok": true,
+   "error": null,
+   "count": 10
   },
   {
    "name": "鉅亨網",
@@ -250,9 +250,9 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "en",
    "feed": "https://adtechradar.com/feed/",
-   "ok": false,
-   "error": "HTTP 403",
-   "count": 0
+   "ok": true,
+   "error": null,
+   "count": 10
   },
   {
    "name": "Openbook 閱讀誌",
@@ -358,9 +358,9 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "feed": "https://voices.media/feed/",
-   "ok": false,
-   "error": "HTTP 415",
-   "count": 0
+   "ok": true,
+   "error": null,
+   "count": 30
   },
   {
    "name": "LatAm Journalism Review",
@@ -1257,6 +1257,18 @@ window.NEWS_DATA = {
    "site": "https://www.woshipm.com"
   },
   {
+   "id": "hii5df",
+   "title": "Google Pixel 11a提前現身澳洲通路展示機！傳跳代直上Tensor G6晶片、升級自動對焦前鏡頭",
+   "url": "https://mashdigi.com/google-pixel-11a-tensor-g6-jb-hi-fi",
+   "summary": "通路展示螢幕曝光外觀與規格，螢幕峰值亮度再增約300尼特、紫色款式有望回歸…閱讀全文：Google Pixel 11a提前現身澳洲通路展示機！傳跳代直上Tensor G6晶片、升級自動對焦前鏡頭",
+   "date": "2026-12-20T02:03:42.000Z",
+   "firstSeen": "2026-12-20T05:39:24.756Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
+  },
+  {
    "id": "1tkohxt",
    "title": "我们厌恶的形式主义，有时恰恰在保护我们",
    "url": "https://www.huxiu.com/article/4915006.html",
@@ -1377,6 +1389,18 @@ window.NEWS_DATA = {
    "site": "https://www.woshipm.com"
   },
   {
+   "id": "1t83juq",
+   "title": "Google DeepMind安全研究主管離職示警「AI版車諾比」，Anthropic宣布限制Claude執行LLM研究",
+   "url": "https://mashdigi.com/google-deepmind-anthropic-claude-ai-safety",
+   "summary": "前沿模型監控窗口恐僅剩3至12個月，Anthropic限縮外部研發能力遭批以安全為名行壟斷之實…閱讀全文：Google DeepMind安全研究主管離職示警「AI版車諾比」，Anthropic宣布限制Claude執行LLM研究",
+   "date": "2026-12-20T01:03:40.000Z",
+   "firstSeen": "2026-12-20T05:39:24.756Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
+  },
+  {
    "id": "1povnkb",
    "title": "梁杰财葬礼36小时，千千万万的Jacky不想沉默",
    "url": "https://www.huxiu.com/article/4915000.html",
@@ -1423,6 +1447,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "raegjp",
+   "title": "微軟Xbox XP首波計畫出爐！攜手天舞集團打造Halo電影與Warcraft影集",
+   "url": "https://mashdigi.com/xbox-xp-halo-warcraft-movie-series",
+   "summary": "延續Minecraft與Call of Duty合作基礎，Warcraft影集交由Fallout團隊Kilter Films操刀…閱讀全文：微軟Xbox XP首波計畫出爐！攜手天舞集團打造Halo電影與Warcraft影集",
+   "date": "2026-12-20T00:00:18.000Z",
+   "firstSeen": "2026-12-20T05:39:24.756Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
   },
   {
    "id": "5fqtff",
@@ -9864,7 +9900,7 @@ window.NEWS_DATA = {
    "id": "1m5mnmw",
    "title": "Snapchat wants to scan devices for user information",
    "url": "https://www.socialmediatoday.com/news/snapchat-wants-to-scan-devices-for-user-information/886272",
-   "summary": "<p>The app said users will be able to opt into a Camera Roll understanding feature that lets artificial intelligence learn more about them via their images and videos.</p>",
+   "summary": "<p>The app said users will be able to opt in to a Camera Roll understanding feature that lets artificial intelligence learn more about them via their images and videos.</p>",
    "date": "2026-12-17T23:22:04.000Z",
    "firstSeen": "2026-12-18T09:30:42.704Z",
    "source": "Social Media Today",
@@ -9900,7 +9936,7 @@ window.NEWS_DATA = {
    "id": "1bwrid",
    "title": "X Money is now available to all US users",
    "url": "https://www.socialmediatoday.com/news/x-money-is-now-available-to-all-us-users/886271",
-   "summary": "<p>The company wants to lure users to bank on the app by offering a 6% annual interest on balances and 3% cash back with the X card.</p>",
+   "summary": "<p>The social media platform wants to lure users to bank on the app by offering a 6% annual interest on balances and 3% cash back with the X card.</p>",
    "date": "2026-12-17T23:18:36.000Z",
    "firstSeen": "2026-12-18T09:30:42.704Z",
    "source": "Social Media Today",
@@ -9922,7 +9958,7 @@ window.NEWS_DATA = {
   },
   {
    "id": "1ytalv",
-   "title": "LinkedIn is letting members list their influences",
+   "title": "LinkedIn lets users list their influences",
    "url": "https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270",
    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/sYCI9oSlSMbu7n_61229DhvvgOR1cf5KLOaAF6zrwpE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9saW5rZWRpbl9pbmZsdWVuY2VzLnBuZw==.webp\"/></div></figure><p>The platform is encouraging users to highlight the people, books and podcasts ",
    "date": "2026-12-17T23:16:02.000Z",
@@ -9948,7 +9984,7 @@ window.NEWS_DATA = {
    "id": "1hjxoip",
    "title": "EU Commission levies $2B fine against TikTok",
    "url": "https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269",
-   "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/vdoj2T5T_GEqWt0A18ttegnUTJm6dPOremACbAN4BQY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzU0MDk3NjdfVjRobkFpMC5qcGc=.webp\"/></div></figure><p>The penalty addressed what the Commission called a breach of the D",
+   "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/vdoj2T5T_GEqWt0A18ttegnUTJm6dPOremACbAN4BQY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzU0MDk3NjdfVjRobkFpMC5qcGc=.webp\"/></div></figure><p>The penalty addresses what the Commission calls a breach of the Di",
    "date": "2026-12-17T23:13:24.000Z",
    "firstSeen": "2026-12-18T09:30:42.704Z",
    "source": "Social Media Today",
@@ -9996,7 +10032,7 @@ window.NEWS_DATA = {
    "id": "oqnt3h",
    "title": "TikTok adds holiday personalization features",
    "url": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268",
-   "summary": "<p>The platform is allowing users to customize their year-end recaps and is offering festive wallpaper and chat bubble options for DMs.</p>",
+   "summary": "<p>Users can customize their year-end recaps and choose festive wallpaper and chat bubble options for DMs.</p>",
    "date": "2026-12-17T23:05:27.000Z",
    "firstSeen": "2026-12-18T05:54:54.434Z",
    "source": "Social Media Today",
