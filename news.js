@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-19T23:32:10.733Z",
+ "generatedAt": "2026-12-20T00:30:54.770Z",
  "keepDays": 7,
  "sources": [
   {
@@ -16,9 +16,9 @@ window.NEWS_DATA = {
    "tier": "S",
    "lang": "en",
    "feed": "https://reutersinstitute.politics.ox.ac.uk/rss.xml",
-   "ok": true,
-   "error": null,
-   "count": 10
+   "ok": false,
+   "error": "fetch failed",
+   "count": 0
   },
   {
    "name": "NiemanLab",
@@ -169,9 +169,9 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "feed": "https://mashdigi.com/feed/",
-   "ok": true,
-   "error": null,
-   "count": 10
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "鉅亨網",
@@ -358,9 +358,9 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "feed": "https://voices.media/feed/",
-   "ok": true,
-   "error": null,
-   "count": 30
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "LatAm Journalism Review",
@@ -932,6 +932,78 @@ window.NEWS_DATA = {
   }
  ],
  "items": [
+  {
+   "id": "vpubv1",
+   "title": "Caleb Hearon Urges Studios to “Stop Paying People $25 Million” Per Movie: Actors Can Counter High Offers by Saying “Pay Me Less and the Crew Better”",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/caleb-hearon-stop-paying-actors-25-million-crew-pay-better-1236780789",
+   "summary": "The actor-comedian is calling out the \"psychotic paychecks\" some actors are being offered while crew members \"get no backend.\"",
+   "date": "2026-12-20T00:20:41.000Z",
+   "firstSeen": "2026-12-20T00:30:54.770Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "5fqtff",
+   "title": "2027元旦新制懶人包（上）：最低工資破3萬、勞保費率觸頂，產假14週與育兒津貼一次看",
+   "url": "https://www.thenewslens.com/article/271852",
+   "summary": "2027年元旦起，最低工資調為月薪3萬900元、時薪205元，勞保費率升至13%。產假、陪產假等亦延長，惟部分新制施行日待定。",
+   "date": "2026-12-20T00:00:00.000Z",
+   "firstSeen": "2026-12-20T00:30:54.770Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqsk8",
+   "title": "從沈伯洋「洋流效應」看選舉動員轉型：粉絲文化遇上政策參與，如何牽動2028大選？",
+   "url": "https://www.thenewslens.com/article/271741",
+   "summary": "本文旨在剖析「洋流效應」此一政治動員模型。其結合數位傳播與青年參與，形成複合式動員。本文探討其運作機制、政治影響與侷限，並評估其對台灣選舉文化的可能轉變。",
+   "date": "2026-12-19T23:59:00.000Z",
+   "firstSeen": "2026-12-20T00:30:54.770Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "1l2i5tt",
+   "title": "讀譚洋〈在旭海，一個上午〉：在變動不居的海岸感受「當下即永恆」",
+   "url": "https://www.thenewslens.com/column/modernpoetry/271677",
+   "summary": "詩人譚洋〈在旭海，一個上午〉從礁石磨成細沙、港堤百年後會合，寫到海產店的時價與將被遺忘的軍歌，處處是變動；但在海風與浪聲前，時間彷彿慢了下來，當下即是永恆。",
+   "date": "2026-12-19T23:58:00.000Z",
+   "firstSeen": "2026-12-20T00:30:54.770Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqtcq",
+   "title": "743萬同意票背後的能源算盤：藍白贏了公投，民進黨卻拿到轉向台階？",
+   "url": "https://www.thenewslens.com/article/271824",
+   "summary": "廢除非核家園公投通過後，行政院隨即提案修法。藍白贏得公投，民進黨卻能以「尊重公投結果」降低能源政策轉向的政治成本，但公投不能替執政者免除說明核安與核廢標準的責任。",
+   "date": "2026-12-19T23:57:00.000Z",
+   "firstSeen": "2026-12-20T00:30:54.770Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5sudt3",
+   "title": "Biz journalist Chipman has died",
+   "url": "https://talkingbiznews.com/media-news/biz-journalist-chipman-has-died",
+   "summary": "Longtime business journalist Kim Chipman has died from a heart attack. She has most recently been with Agri-Pulse as congressional editor. Chipman spent 28 years with Bloomberg, where she most wrote on biofuels and crop inputs including fertilizer. She spent nine years at Bloomberg’s Washington bure",
+   "date": "2026-12-19T23:53:30.000Z",
+   "firstSeen": "2026-12-20T00:30:54.770Z",
+   "source": "Talking Biz News",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://talkingbiznews.com"
+  },
   {
    "id": "wtm62o",
    "title": "照镜子，回看40年前日本厢式车的场景化造车",
@@ -34226,114 +34298,6 @@ window.NEWS_DATA = {
    "url": "https://www.huxiu.com/article/4913062.html",
    "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/13/47017-prod-gptqnf-general-1-1797122262644.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
    "date": "2026-12-13T00:39:20.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1i641ov",
-   "title": "想“大闹天宫”的蔡磊，还在等脑机接口",
-   "url": "https://www.huxiu.com/article/4913060.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/13/47016-prod-gptqnf-general-1-1797120613197.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-13T00:11:49.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "10nen0y",
-   "title": "James Ivory Is Open to a ‘Call Me by Your Name’ Sequel — But He Won’t Be Part of It",
-   "url": "https://www.thewrap.com/creative-content/movies/james-ivory-call-me-by-your-name-sequel",
-   "summary": "The Oscar-winning screenwriter says he hopes a filmmaker with a genuine connection to the material will take on the story The post James Ivory Is Open to a ‘Call Me by Your Name’ Sequel — But He Won’t Be Part of It appeared first on TheWrap.",
-   "date": "2026-12-13T00:01:57.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "7l173e",
-   "title": "從雲端虛擬機到實體世界全面落地！2026年底三大公有雲、五大AI代理戰局與2027年實體AI演進解析",
-   "url": "https://mashdigi.com/2026-public-cloud-ai-agents-gemini-4-analysis",
-   "summary": "算力晶片分流、語意資料重構與常駐雲端電腦成標配，2027年AI代理正式跨足視覺語言動作模型與自駕車、機器人領域…閱讀全文：從雲端虛擬機到實體世界全面落地！2026年底三大公有雲、五大AI代理戰局與2027年實體AI演進解析",
-   "date": "2026-12-13T00:00:19.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "mashdigi",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://mashdigi.com"
-  },
-  {
-   "id": "5fqrur",
-   "title": "輝達晶片「只租不賣」防走私：鎖得了伺服器，為何仍鎖不住中國遠端算力？",
-   "url": "https://www.thenewslens.com/article/271698",
-   "summary": "輝達對區域雲端業者「只租不賣」，擋得住晶片轉運，卻未必管得到算力的實際使用者。這也讓輝達變成設備房東，牽動台灣伺服器廠商的角色。",
-   "date": "2026-12-12T23:59:00.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqrob",
-   "title": "出門一趟竟無家可歸！揭開墨西哥犯罪集團「暴力占屋、偽造產權」黑色產業鏈",
-   "url": "https://www.thenewslens.com/article/271627",
-   "summary": "墨西哥城爆發住宅非法侵佔（Despojo）危機。犯罪集團以暴力或偽造文件強佔民宅，利用冗長司法程序牟利，導致屋主難以收回房產，引發社會關注與政府介入。",
-   "date": "2026-12-12T23:58:00.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqsgo",
-   "title": "從沈伯洋推薦書單談起：AI與資訊戰時代的求知文化",
-   "url": "https://www.thenewslens.com/article/271705",
-   "summary": "本文視沈伯洋書單熱潮為契機，主張培養享受思辨的「求知文化」。此文化有助抵抗資訊戰、矯治文憑主義，並建立應對AI與假訊息的社會韌性。",
-   "date": "2026-12-12T23:57:00.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqrq5",
-   "title": "從融入到被接納，別讓自閉症孩子成為班級裡的「小衛星」",
-   "url": "https://www.thenewslens.com/article/271647",
-   "summary": "本文藉自閉症孩童家長視角，強調融合教育是雙向學習。單方面要求孩子融入並不足夠，同儕與師長亦需學習理解差異。真正的融合，是團體走向孩子，共同調整，建立彼此接納的環境。",
-   "date": "2026-12-12T23:56:00.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "12mwo6v",
-   "title": "OpenAI内部数据揭示，上代模型有多失败",
-   "url": "https://www.huxiu.com/article/4913059.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/13/47015-prod-db-general-1-1797119349448.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-12T23:51:12.000Z",
-   "firstSeen": "2026-12-13T06:38:31.074Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "11zlv4m",
-   "title": "2027：从狂热叙事到向残酷现实的回归",
-   "url": "https://www.huxiu.com/article/4913058.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/13/47014-prod-db-general-1-1797118732903.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-12T23:41:39.000Z",
    "firstSeen": "2026-12-13T06:38:31.074Z",
    "source": "虎嗅网",
    "tier": "B",
