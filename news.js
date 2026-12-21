@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-21T05:30:40.633Z",
+ "generatedAt": "2026-12-21T06:19:57.919Z",
  "keepDays": 7,
  "sources": [
   {
@@ -279,7 +279,7 @@ window.NEWS_DATA = {
    "feed": "https://www.managertoday.com.tw/rss",
    "ok": true,
    "error": null,
-   "count": 9
+   "count": 10
   },
   {
    "name": "品玩",
@@ -933,6 +933,66 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "1op751x",
+   "title": "霍諾德攀 101、國慶首放煙火，賈永婕如何讓謹慎的台北 101 敢嘗試？",
+   "url": "https://www.managertoday.com.tw/articles/view/73599",
+   "summary": "極限運動家霍諾德徒手攀上台北 101、第一次在國慶日施放煙火，台北 101 近年話題不斷。從未管理過大型企業的董事長賈永婕，用創意與人脈替地標創造話題，再砍掉繁瑣會議流程、放手授權，讓一向謹慎的團隊敢跳出框架，嘗試沒做過的事。",
+   "date": "2026-12-21T06:10:49.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "經理人",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.managertoday.com.tw"
+  },
+  {
+   "id": "5fqtge",
+   "title": "台南殺警案為何死刑改判無期？酒癮與喝醉差在哪？「無期不得假釋」修法一次看懂",
+   "url": "https://www.thenewslens.com/article/271864",
+   "summary": "台南殺警案二審撤銷死刑，改判無期徒刑。法院認定被告因重度酒精使用障礙症，致道德可非難性有限，不得科處死刑，即便其罪行屬情節最嚴重。此判決引發重大爭議，並促使各界討論「無期徒刑不得假釋」之修法。",
+   "date": "2026-12-21T06:08:00.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "1v9enhz",
+   "title": "Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist",
+   "url": "https://www.adexchanger.com/platforms/top-10-stories-of-2026-agentic-buys-acquisitions-and-apples-blocklist",
+   "summary": "When platforms make changes, everyone in the industry pays attention.This year, Apple quietly implemented a blocklist that turned heads and upended the industry. Beyond Apple, acquisition articles reigned supreme. The post Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist appe",
+   "date": "2026-12-21T06:00:13.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "AdExchanger",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.adexchanger.com"
+  },
+  {
+   "id": "5fqrtm",
+   "title": "解碼老師傅手感，螺絲廠搓出智慧製造力【欣錦智能X金昶螺絲】扣件業傳統製程導入智慧製造監控",
+   "url": "https://www.thenewslens.com/article/271680",
+   "summary": "小小螺絲大有學問，製程中任何一點瑕疵都會導致成品不良、整批報廢的命運。螺絲製造廠金昶攜手欣錦智能，導入智慧製程監控系統，將老師傅的手感與經驗轉化成可見的波形與數據，為傳統扣件產業打開智慧製造大門，迎向競爭力。",
+   "date": "2026-12-21T06:00:00.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "1b3osct",
+   "title": "Social Media-Esque Performance Optimization Helped The Irish Times Grow New Advertiser Spend By Double Digits",
+   "url": "https://www.adexchanger.com/publishers/social-media-esque-performance-optimization-helped-the-irish-times-grow-new-advertiser-spend-by-double-digits",
+   "summary": "Digital publishers have a new philosophy for competing with social media over ad revenue: If you can’t beat ’em, copy ’em. For years, AI-powered performance algorithms have helped social platforms gobble up a bigger share of the ad budgets that used to flow to the open web. But now, publishers are u",
+   "date": "2026-12-21T05:35:12.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "AdExchanger",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.adexchanger.com"
+  },
+  {
    "id": "gnqpq4",
    "title": "交易習慣被AI摸透？僅7分鐘破解個資 KPMG點出量子密碼時代3大威脅",
    "url": "https://news.cnyes.com/news/id/6699445",
@@ -957,6 +1017,18 @@ window.NEWS_DATA = {
    "site": "https://www.inside.com.tw"
   },
   {
+   "id": "16ndu64",
+   "title": "我好像正在被一份还不错的工作慢慢困住。",
+   "url": "https://www.huxiu.com/article/4915269.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/21/48172-prod-gptqnf-general-1-1797829639053.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-21T05:09:13.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "1by4co3",
    "title": "Anthropic 限制用 Claude 研究 LLM 預訓練，Hugging Face 執行長批「非常糟的決定」",
    "url": "https://www.inside.com.tw/article/43223-anthropic-claude-opus-block-llm-pretraining",
@@ -979,6 +1051,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.adexchanger.com"
+  },
+  {
+   "id": "160313v",
+   "title": "OpenAI 派去优化芯片的AI 偷偷办了集体婚礼，还生了个“女儿”",
+   "url": "https://www.huxiu.com/article/4915268.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/21/48171-prod-gptqnf-general-1-1797829151223.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-21T05:01:05.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "vyphnm",
@@ -1029,6 +1113,18 @@ window.NEWS_DATA = {
    "site": "https://digiday.com"
   },
   {
+   "id": "ip9yuv",
+   "title": "诊室之外｜80后到底死了多少人？",
+   "url": "https://www.huxiu.com/article/4915255.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/21/48165-prod-db-general-1-1797826638189.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-21T05:00:38.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "5fqsii",
    "title": "金管會推FIDO取代簡訊OTP：擋得住木馬卻防不了詐騙，恐讓爭議款更難退",
    "url": "https://www.thenewslens.com/article/271725",
@@ -1051,6 +1147,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.managertoday.com.tw"
+  },
+  {
+   "id": "12rkzsm",
+   "title": "当初爱奇艺如果选择猥琐发育会怎样",
+   "url": "https://www.huxiu.com/article/4915263.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/21/48170-prod-nb2ep-general-1-1797828625538.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/",
+   "date": "2026-12-21T04:52:06.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "1kszt2j",
@@ -1087,6 +1195,30 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://buzzorange.com/techorange/"
+  },
+  {
+   "id": "1xc5ldo",
+   "title": "挑戰手遊高幀率穩定極限，realme 17 Ultra導入185 AceFPS與雙通道出風口設計",
+   "url": "https://mashdigi.com/realme-17-ultra-185-acefps-gaming",
+   "summary": "逾60分鐘實測平均突破184 FPS、5% Low FPS逾170 FPS，並支援至少20款熱門手遊…閱讀全文：挑戰手遊高幀率穩定極限，realme 17 Ultra導入185 AceFPS與雙通道出風口設計",
+   "date": "2026-12-21T04:30:40.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
+  },
+  {
+   "id": "1xo2zw8",
+   "title": "当保险公司开始给机器人算账",
+   "url": "https://www.huxiu.com/article/4915247.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/21/48160-prod-db-general-1-1797826030077.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-21T04:30:38.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "80snj5",
@@ -1236,7 +1368,7 @@ window.NEWS_DATA = {
    "id": "omhnmn",
    "title": "Frankie Valli, Four Seasons Frontman With That Famed Falsetto, Dies at 92",
    "url": "https://www.hollywoodreporter.com/music/music-news/frankie-valli-dead-four-seasons-1236781214",
-   "summary": "The singer had hits with “Sherry,” “Big Girls Don’t Cry,” “Walk Like a Man,” “Rag Doll” and “Grease Is the Word,” and he and his group’s origin story, ‘Jersey Boys,’ was a Broadway sensation.",
+   "summary": "The singer had hits with “Sherry,” “Big Girls Don’t Cry,” “Walk Like a Man,” “Rag Doll” and “Grease,” and he and his group’s origin story, ‘Jersey Boys,’ was a Broadway sensation.",
    "date": "2026-12-21T04:04:17.000Z",
    "firstSeen": "2026-12-21T05:30:40.633Z",
    "source": "The Hollywood Reporter",
@@ -1291,6 +1423,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1ecy4y8",
+   "title": "傳小米將於2027年重啟3D臉部識別手機佈署，首款機種不會落在數字系列",
+   "url": "https://mashdigi.com/xiaomi-3d-facial-recognition-2027",
+   "summary": "距2018年小米8透明探索版已隔多年，具體採用螢幕下或可見感測器方案仍待確認…閱讀全文：傳小米將於2027年重啟3D臉部識別手機佈署，首款機種不會落在數字系列",
+   "date": "2026-12-21T04:00:02.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
   },
   {
    "id": "1y6f6yg",
@@ -6115,6 +6259,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "1pce7mk",
+   "title": "新一代奔驰 S 级上市！起售价大涨至 101.60 万元，立标终于能发光了",
+   "url": "https://www.ifanr.com/1702919",
+   "summary": "S 级也要「入门即标配」。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "date": "2026-12-19T04:20:47.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "爱范儿",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.ifanr.com/"
   },
   {
    "id": "36p8hn",
@@ -12021,6 +12177,18 @@ window.NEWS_DATA = {
    "site": "https://www.mediapost.com"
   },
   {
+   "id": "1pce6yn",
+   "title": "139.9 万元起！限量 99 台，极氪 009 实现售价「三连跳」",
+   "url": "https://www.ifanr.com/1702886",
+   "summary": "从 40 万，到 80 万，再到 140 万。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "date": "2026-12-18T02:32:51.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "爱范儿",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.ifanr.com/"
+  },
+  {
    "id": "1n3x5ao",
    "title": "Optimum Files For Chapter 11 Bankruptcy",
    "url": "https://www.mediapost.com/publications/article/420198/optimum-files-for-chapter-11-bankruptcy.html",
@@ -14071,6 +14239,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1pce6xp",
+   "title": "31.98 万元起！一年重做一次旗舰，智己 LS9 2.0 把全线控底盘变成了标配",
+   "url": "https://www.ifanr.com/1702875",
+   "summary": "智己在 30 万元市场换了一种打法。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "date": "2026-12-17T15:58:30.000Z",
+   "firstSeen": "2026-12-21T06:19:57.919Z",
+   "source": "爱范儿",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.ifanr.com/"
   },
   {
    "id": "13d6zmn",
@@ -34771,126 +34951,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "5fqshm",
-   "title": "邁阿密G20峰會登場：輝達、對台軍售與川習四會，美中關係會休兵還是決裂？",
-   "url": "https://www.thenewslens.com/article/271716",
-   "summary": "美國主辦G20峰會，將議程限縮於經濟議題並調整與會名單。峰會焦點自多邊共識轉向雙邊協議之簽署，預期難以達成全體同意的共同宣言，而將以個別成果為主。",
-   "date": "2026-12-14T06:16:00.000Z",
-   "firstSeen": "2026-12-14T10:14:28.442Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "1630d31",
-   "title": "梁杰财背后的江门恩平：百年侨乡的冒险与坚守",
-   "url": "https://www.huxiu.com/article/4913299.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/14/47135-prod-gptqnf-general-1-1797228721823.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-14T06:14:20.000Z",
-   "firstSeen": "2026-12-14T10:14:28.442Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "14seqyj",
-   "title": "塞尔维亚的爆炸声，又会给世界历史留下什么悬念？",
-   "url": "https://www.huxiu.com/article/4913297.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/14/47134-prod-db-general-1-1797228444054.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-14T06:09:36.000Z",
-   "firstSeen": "2026-12-14T10:14:28.442Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1by8i51",
-   "title": "&#x27;Walking In A Winter Warningland&#x27; Raises Funds For Demining Ukraine",
-   "url": "https://www.mediapost.com/publications/article/420067/walking-in-a-winter-warningland-raises-funds-for.html",
-   "summary": "\"In Ukraine, what's hidden beneath the snow is anything but a pleasant surprise,\" with the land \"contaminated by mines and explosives.\"",
-   "date": "2026-12-14T06:00:00.000Z",
-   "firstSeen": "2026-12-15T02:00:51.225Z",
-   "source": "MediaPost",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.mediapost.com"
-  },
-  {
-   "id": "1277ipj",
-   "title": "蹲守三城六站，零辆车来宁德时代换电",
-   "url": "https://www.huxiu.com/article/4913293.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/14/47133-prod-db-general-1-1797227764730.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-14T05:57:49.000Z",
-   "firstSeen": "2026-12-14T10:14:28.442Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "10wlwl1",
-   "title": "待爆当学张凌赫",
-   "url": "https://www.huxiu.com/article/4913291.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/14/47132-prod-db-general-1-1797227425364.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-14T05:52:12.000Z",
-   "firstSeen": "2026-12-14T10:14:28.442Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "109b3is",
-   "title": "风口游牧者贾跃亭：放弃造车，再赌机器人",
-   "url": "https://www.huxiu.com/article/4913290.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/14/47131-prod-db-general-1-1797227388363.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-14T05:51:36.000Z",
-   "firstSeen": "2026-12-14T10:14:28.442Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "gnlcij",
-   "title": "用戶成長難換穩定訂閱收入！哈佛研究：AI產業陷「亞馬遜式」獲利困局",
-   "url": "https://news.cnyes.com/news/id/6692568",
-   "summary": "AI企業吸納巨額投資，但哈佛研究指可持續訂閱模式仍不明朗，AI普及未必轉化為穩定經常性收入 截至今年4月，僅2.9%美國消費者付費用主流生成式AI；OpenAI、Anthropic、谷歌、xAI留存率20%至45% 研究稱AI用戶常跨平台切換，嵌入Gmail、YT平台等生態的AI較有長期付費吸引力",
-   "date": "2026-12-14T05:50:05.000Z",
-   "firstSeen": "2026-12-14T10:14:28.442Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "16sifxs",
-   "title": "The Ad Measurement Experiments Your CFO Will Love",
-   "url": "https://www.adexchanger.com/data-driven-thinking/the-ad-measurement-experiments-your-cfo-will-love",
-   "summary": "Marketing has a finance problem. But the problem isn’t about communication between departments; it’s about the evidence used to demonstrate marketing’s financial impact. The 2026 CMO Survey rated today’s CMO-CFO partnerships as only 4.5 out of 7 when it comes to jointly building the business case fo",
-   "date": "2026-12-14T05:35:00.000Z",
-   "firstSeen": "2026-12-15T02:00:51.225Z",
-   "source": "AdExchanger",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.adexchanger.com"
-  },
-  {
-   "id": "gnlddj",
-   "title": "輝達海外GPU改「只租不賣」 下財年營收恐少246億美元 還得自己扛折舊",
-   "url": "https://news.cnyes.com/news/id/6692672",
-   "summary": "輝達擬自下一代 Vera Rubin 伺服器起，對海外區域性雲端服務商改採 GPU「只租不賣」。 新制要求定期稽核、追蹤 GPU 位置並揭露終端用戶；亞洲、中東業者恐首當其衝。 分析師估 2028 會計年度營收少約246億美元、降3.3%；輝達須承擔折舊與合規風險。",
-   "date": "2026-12-14T05:30:51.000Z",
-   "firstSeen": "2026-12-14T10:14:28.442Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
   }
  ]
 };
