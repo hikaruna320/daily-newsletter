@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-22T05:30:42.397Z",
+ "generatedAt": "2026-12-22T07:02:59.943Z",
  "keepDays": 7,
  "sources": [
   {
@@ -180,7 +180,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 11
+   "count": 38
   },
   {
    "name": "woshipm",
@@ -279,7 +279,7 @@ window.NEWS_DATA = {
    "feed": "https://www.managertoday.com.tw/rss",
    "ok": true,
    "error": null,
-   "count": 9
+   "count": 10
   },
   {
    "name": "品玩",
@@ -933,6 +933,258 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "1op75qh",
+   "title": "萊爾富抽台積電、7-ELEVEN 抽 0050、全家抽百萬現金！2027 超商福袋價格、開賣時間、大獎一次看",
+   "url": "https://www.managertoday.com.tw/articles/view/73632",
+   "summary": "超商福袋2027懶人包！全家249元羊年福袋12/23開賣抽百萬現金，萊爾富抽台積電股票，7-ELEVEN開運福袋1/6開賣；價格、大獎與期限一次看。",
+   "date": "2026-12-22T06:48:36.000Z",
+   "firstSeen": "2026-12-21T05:30:40.633Z",
+   "source": "經理人",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.managertoday.com.tw"
+  },
+  {
+   "id": "131jx4o",
+   "title": "2026年电影票房，可能比去年下滑33%",
+   "url": "https://www.huxiu.com/article/4915742.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/22/48427-prod-db-general-1-1797920944952.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-22T06:31:04.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "rmvv00",
+   "title": "从套大模型到套 Harness：ADE 是研发新物种，还是新一代“套壳”狂欢？",
+   "url": "https://www.woshipm.com/ai/6513618.html",
+   "summary": "AI 创业圈曾最怕被贴上的“套壳”标签，如今正被一批开源项目坦然撕下。T3 Code、Orca 等新星不再套大模型 API，而是套在 Claude Code、Codex CLI 等 AI Harness 之上，催生出 ADE（智能体开发环境）新赛道。本文从一线开发者桌面出发，剥开 Model→Harness→ADE 三层架构，解析这波浪潮背后的真实痛点与产品逻辑。 2023 年，AI 创业圈最怕被人贴上的标签叫“套壳”——调一个 OpenAI 的接口，外面画个好看的聊天框，原厂随便发个小更新就能把你一波带走。 仅仅三年过去，风向变了。最近几个月，无论是在 GitHub 趋势榜、YouTube ",
+   "date": "2026-12-22T06:25:39.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "1y6f710",
+   "title": "年終縮水不可怕，沒有緩衝才可怕！一個算式看懂你的「財務韌性階梯」",
+   "url": "https://www.managertoday.com.tw/columns/view/73651",
+   "summary": "年終、加薪不如預期，真正讓人緊張的，是用不確定的收入養著確定的支出。比起帳面資產，上班族更該算「財務韌性階梯」：薪水斷了，手上的錢能撐幾個月？從降低固定支出、先補現金開始，替自己多留一點選擇權。",
+   "date": "2026-12-22T06:23:10.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "經理人",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.managertoday.com.tw"
+  },
+  {
+   "id": "1taivhx",
+   "title": "Building The ‘Fully Realized’ Ad Stack",
+   "url": "https://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack",
+   "summary": "The ad industry’s oldest and still unsolved complaint – that half the money spent on advertising is wasted, we just don’t know which half – is widely credited to department store magnate John Wanamaker, who has presumably been tossing in his grave for the past century. Rob Emrich, founder and execut",
+   "date": "2026-12-22T06:15:23.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "AdExchanger",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.adexchanger.com"
+  },
+  {
+   "id": "k9uibf",
+   "title": "基金投教短剧，登上红果",
+   "url": "https://www.huxiu.com/article/4915736.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/22/48426-prod-gptqnf-general-1-1797919744376.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-22T06:11:00.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "11cttde",
+   "title": "中國 AI 還便宜嗎？Kimi 單次任務成本高於 GPT-6.1 Sol，業者改繞國產晶片設計模型",
+   "url": "https://techorange.com/2026/12/22/china-ai-gap-domestic-chips",
+   "summary": "美國 11 月起限制中國企業遠端存取海外的先進算力，OpenAI、Anthropic 也收緊防線，阻擋外界以蒸餾（distillation）的方式，用自家模型的輸出訓練其他模型。據《Financial Times》報導，中國 AI 業界氣氛低迷，接連受挫嚴重削弱了業者追趕美國模型的能力。 研究機構榮鼎集團（Rhodium Group）12 月的報告指出，中國 AI 模型過去靠著開放權重（open-weight，公開模型權重供外界下載使用）、價格便宜與能力夠用，在全球獲得採用，連美國企業都是用戶；如今這三項優勢似乎都在消退。另一方面，根據《South China Morning Post》報導，",
+   "date": "2026-12-22T06:10:28.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
+  },
+  {
+   "id": "h1ch06",
+   "title": "ST喜临门1561万股法拍全撤：处置权交给重整",
+   "url": "https://www.huxiu.com/article/4915731.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/22/48425-prod-gptqnf-general-1-1797919593547.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-22T06:08:24.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "hona2f",
+   "title": "18个月过去，中国晶圆厂正在“近水楼台先得月”",
+   "url": "https://www.huxiu.com/article/4915732.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/22/48424-prod-gptqnf-general-1-1797919592497.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-22T06:08:17.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "5fqtdp",
+   "title": "「一輛電動車，兩種命運」：泰國電動車市占破三成，台灣卻還在徘徊？",
+   "url": "https://www.thenewslens.com/article/271836",
+   "summary": "泰國純電車今年前十個月銷量年增96%，達17.8萬輛，市占率破三成；台灣電動車市占仍在一成上下，每月掛牌數還得看特斯拉何時到港。15日，泰國政府再加碼128億泰銖，明年起把補貼推向國產電動皮卡與電動機車，而且不必報廢舊車；台灣經濟部則坦言電動機車銷售不如預期，新方案仍待行政院核定。",
+   "date": "2026-12-22T06:07:00.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "1ylcqaj",
+   "title": "OpenAI都发最强模型了，月之暗面为何还在推首个Flash？",
+   "url": "https://www.huxiu.com/article/4915727.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/22/48422-prod-db-general-1-1797919351498.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-22T06:05:18.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "ge1nxx",
+   "title": "雁默：明年若打“芯片战”，我方的成熟制程芯片“能打”吗？",
+   "url": "https://www.huxiu.com/article/4915730.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/22/48423-prod-nb2ep-general-1-1797919383346.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/",
+   "date": "2026-12-22T06:04:58.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "h4ile8",
+   "title": "美電網遭AI擠爆！PJM示警：電力缺口達6500兆瓦 資料中心熱潮恐釀明夏輪流停電",
+   "url": "https://news.cnyes.com/news/id/6701449",
+   "summary": "PJM警告全美電力缺口達6500兆瓦，若新發電與輸電追不上需求，馬里蘭、華府及北維州明年夏季恐輪流停電。 資料中心擴張推高PJM負載，過去4輪容量拍賣已增294億美元成本，本輪恐再加50億至100億美元。 谷歌擬為PJM新增逾2000兆瓦電力，PJM也研議優先削減數據中心用電並清理投機申請。",
+   "date": "2026-12-22T06:00:09.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "5fqti4",
+   "title": "捷波資訊 2026 前三季營業利益大增 37.83%、前 10 月營收年增 12.66%，全面啟動全球邊緣 AI 市場擴張",
+   "url": "https://www.thenewslens.com/article/271880",
+   "summary": "喜迎成立 40 週年，捷波資訊受惠產品組合優化與智慧工廠升級剛性需求，營運獲利雙雙攀升，積極搶攻歐美及亞太高毛利工控商機。",
+   "date": "2026-12-22T06:00:00.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "h4ilfw",
+   "title": "耶誕行情開跑！13檔台股ETF受益人數創高 半導體型今年績效穩居前三",
+   "url": "https://news.cnyes.com/news/id/6701463",
+   "summary": "美股本周一在耶誕節假期前延續反彈走勢，包括谷歌母公司Alphabet、Meta及微軟等大型科技權值股領漲，客製化AI晶片龍頭博通(Broadcom)更逆勢上漲2.42%，成為費半第二旺個股，顯示市場資金看好科技股今年耶誕行情開跑，期待年底行情持續發酵，同步激勵台股科技、半導體ETF持續獲人氣追捧。",
+   "date": "2026-12-22T05:56:24.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1op75rf",
+   "title": "黃仁勳 6 周內三度向員工道歉：最新年終信說了什麼、和前兩次差在哪？",
+   "url": "https://www.managertoday.com.tw/articles/view/73643",
+   "summary": "輝達執行長黃仁勳 12 月 21 日寄出年終信，寫下「我讓你們失望了」，這是他一個半月內第三度向員工道歉。比較 11 月 8 日公開信、11 月 24 日全員大會與這封年終信，認的錯與承諾逐步轉向：從個人婚姻過錯、違反公司規範，到增設董事會監督機制。",
+   "date": "2026-12-22T05:39:23.000Z",
+   "firstSeen": "2026-12-22T05:30:42.397Z",
+   "source": "經理人",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.managertoday.com.tw"
+  },
+  {
+   "id": "j1iwvg",
+   "title": "AI 代理人即將接手網路嗎？新聞編輯室現在能做些什麼？",
+   "url": "https://feja.org.tw/84453",
+   "summary": "有些人擔心 AI 可能終結世界，而媒體主管則擔心「如果 AI 代理人接手了網路，新聞編輯室會發生什麼事？」這是另一種會顛覆我們所熟知資訊生態系統的末日景象。",
+   "date": "2026-12-22T05:35:07.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "Excellent",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.feja.org.tw"
+  },
+  {
+   "id": "1wngb3s",
+   "title": "继大睡理论后大分工理论也来了",
+   "url": "https://www.huxiu.com/article/4915724.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/22/48421-prod-gptqnf-general-1-1797917465961.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-22T05:32:47.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1w05i1j",
+   "title": "智飞生物跌超5%，GSK重磅疫苗终止合作",
+   "url": "https://www.huxiu.com/article/4915723.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/22/48420-prod-db-general-1-1797917362396.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-22T05:30:39.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1vcuoza",
+   "title": "上张考卷还没做完，下张卷子就出来了。星舰压力下，中国航天“一重一重”该怎么搞？",
+   "url": "https://www.huxiu.com/article/4915722.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/22/48419-prod-gptqnf-general-1-1797917244438.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-22T05:29:28.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1upjvx1",
+   "title": "汽车产业进入新周期，比短期销量更重要的是什么？",
+   "url": "https://www.huxiu.com/article/4915721.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/22/48418-prod-db-general-1-1797917011409.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-22T05:25:23.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "12pqraj",
    "title": "复盘 2026 年 AI 软件开发五大趋势",
    "url": "https://www.woshipm.com/ai/6514432.html",
@@ -1065,6 +1317,30 @@ window.NEWS_DATA = {
    "site": "https://www.thenewslens.com"
   },
   {
+   "id": "rvjg61",
+   "title": "OpenAI发布了新模型GPT-Ada，比会写代码更恐怖的事情发生了",
+   "url": "https://www.huxiu.com/article/4915707.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/22/5689-prod-db-general-1-1797915166466.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/a",
+   "date": "2026-12-22T04:58:59.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "19zy1x1",
+   "title": "Opus5.6性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
+   "url": "https://www.huxiu.com/article/4915712.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/22/48416-prod-db-general-1-1797915321848.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-22T04:58:32.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "pirlkd",
    "title": "AI Agent 也能互相加好友？Meta 推出 Muse Network，讓使用者的 Muse 助理彼此連線協作",
    "url": "https://www.inside.com.tw/article/43232-meta-muse-network-shared-spaces-muse-to-muse-agents-whatsapp-secure-vm",
@@ -1075,6 +1351,18 @@ window.NEWS_DATA = {
    "tier": "A",
    "lang": "zh-TW",
    "site": "https://www.inside.com.tw"
+  },
+  {
+   "id": "19cn8us",
+   "title": "教授用Astra抢发博士生课题，伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+   "url": "https://www.huxiu.com/article/4915711.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/22/48415-prod-gptqnf-general-1-1797914844178.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-22T04:48:53.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "1xmre8g",
@@ -1111,18 +1399,6 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "1op75rf",
-   "title": "黃仁勳 6 週內三度向員工道歉：最新年終信說了什麼、和前兩次差在哪？",
-   "url": "https://www.managertoday.com.tw/articles/view/73643",
-   "summary": "輝達執行長黃仁勳 12 月 21 日寄出年終信，寫下「我讓你們失望了」，這是他一個半月內第三度向員工道歉。比較 11 月 8 日公開信、11 月 24 日全員大會與這封年終信，認的錯與承諾逐步轉向：從個人婚姻過錯、違反公司規範，到增設董事會監督機制。",
-   "date": "2026-12-22T04:28:57.000Z",
-   "firstSeen": "2026-12-22T05:30:42.397Z",
-   "source": "經理人",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.managertoday.com.tw"
   },
   {
    "id": "on1eus",
@@ -1555,18 +1831,6 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "1op75qh",
-   "title": "萊爾富抽台積電、7-ELEVEN 抽 0050！2027 超商福袋價格、開賣時間、大獎一次看",
-   "url": "https://www.managertoday.com.tw/articles/view/73632",
-   "summary": "超商福袋2027懶人包！萊爾富249元羊年福袋抽台積電股票，7-ELEVEN開運福袋1/6開賣、頭獎300萬元ETF投資金；全家預計開賣時間也一次看。",
-   "date": "2026-12-22T02:57:08.000Z",
-   "firstSeen": "2026-12-21T05:30:40.633Z",
-   "source": "經理人",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.managertoday.com.tw"
   },
   {
    "id": "1pas9hc",
@@ -2217,6 +2481,18 @@ window.NEWS_DATA = {
    "site": "https://www.thewrap.com"
   },
   {
+   "id": "h4ii1x",
+   "title": "大摩Wilson：美股修正告終！ 2027年底標普500上看8,700點 首選AI與半導體股",
+   "url": "https://news.cnyes.com/news/id/6701051",
+   "summary": "Wilson看好美股漲勢延續至2027年，估標普500年底達8,700點，較上周五高約19% 他認為6月修正已結束、多頭正式重啟，標普500距10月6日高點僅差6.6% 建議加碼AI與半導體，並押注Fed將轉向寬鬆，緩解股市壓力",
+   "date": "2026-12-22T01:00:06.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "1qzmyte",
    "title": "Anthropic推出Claude Opus 5.6與Sonnet 5.6！強化視覺空間推理並導入Claude 3D Builds建模功能",
    "url": "https://mashdigi.com/claude-opus-5-6-3d-builds-anthropic",
@@ -2277,6 +2553,18 @@ window.NEWS_DATA = {
    "site": "https://adtechradar.com"
   },
   {
+   "id": "h4iiuf",
+   "title": "輝達GPU改賣為租更賺？伯恩斯坦：黃仁勳新招厲害 1GW出租5年現金流是賣斷2.17倍",
+   "url": "https://news.cnyes.com/news/id/6701134",
+   "summary": "伯恩斯坦估算，晶片改採出租，1GW部署5年折現FCF可達521.2億美元，為賣斷模式240.7億美元的2.17倍 黃仁勳提議保留GPU與整合系統所有權，追蹤設備位置與使用狀況，以免高階晶片非法輸華 出租優勢取決於租金、使用率與折舊；若首年每顆GPU每小時租金降至5.95美元，5年FCF將低於賣斷",
+   "date": "2026-12-22T00:50:03.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "1mpjqr4",
    "title": "‘Avengers: Doomsday’ Post-Credits Scene Added to All Showings After Fan Pushback",
    "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767",
@@ -2301,10 +2589,22 @@ window.NEWS_DATA = {
    "site": "https://www.hollywoodreporter.com"
   },
   {
+   "id": "h4iivf",
+   "title": "「晶片美元」概念興起！華爾街探討AI能否接棒石油支撐美元地位",
+   "url": "https://news.cnyes.com/news/id/6701147",
+   "summary": "華爾街熱議「晶片美元」概念，指美國設計AI晶片、美元計價銷售後，海外收入回流美國資產，類似石油美元 多位經濟學家認為其仍在起步階段，半導體銷售與石油市場不同，資金是否持續回流美國、推升美元仍不確定 美元年內累漲逾8%，但後續仍取決於利率、經濟增長與AI監管／晶片出口政策，科技股波動也可能削弱支撐",
+   "date": "2026-12-22T00:40:03.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "1cz8zc0",
    "title": "MrBeast and James Patterson Accused of Using AI in Their Bestselling Book as Pangram Debate Intensifies",
    "url": "https://www.hollywoodreporter.com/news/general-news/mrbeast-james-patterson-ai-dangerous-games-pangram-wrote-1236781639",
-   "summary": "The latest charge, against bestseller ’The Most Dangerous Games,' extends the issue beyond the literary world. It’s unlikely to stop anytime soon.",
+   "summary": "The latest charge, from an independent investigator on social media against bestseller ’The Most Dangerous Games,' extends the issue beyond the literary world. THR has run a Pangram analysis that squares with the account's findings.",
    "date": "2026-12-22T00:38:10.000Z",
    "firstSeen": "2026-12-22T05:30:42.397Z",
    "source": "The Hollywood Reporter",
@@ -2335,6 +2635,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "en",
    "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "56n4lx",
+   "title": "Including links in LinkedIn posts limits reach",
+   "url": "https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532",
+   "summary": "<p>A new study from Buffer found that LinkedIn posts that include a link and link preview see 28% fewer impressions, but adding a link to the first comment saw posts get more reach.</p>",
+   "date": "2026-12-22T00:31:18.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
   },
   {
    "id": "ke2cja",
@@ -2383,6 +2695,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "11ykksx",
+   "title": "Google Analytics gets expanded search trend data",
+   "url": "https://www.socialmediatoday.com/news/google-analytics-gets-expanded-search-trend-data/886531",
+   "summary": "<p>The update will offer information and context on website traffic metrics and help site managers better understand how to navigate changes.</p>",
+   "date": "2026-12-22T00:22:40.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
   },
   {
    "id": "171klq1",
@@ -2949,6 +3273,18 @@ window.NEWS_DATA = {
    "site": "https://www.hollywoodreporter.com"
   },
   {
+   "id": "10iwcdm",
+   "title": "Snap Inc. patents AI ads featuring users’ likenesses",
+   "url": "https://www.socialmediatoday.com/news/snap-inc-patents-ai-ads-featuring-users-likenesses/886522",
+   "summary": "<p>Patentlyze reported that the Snapchat parent company recently registered to patent a way to display users&rsquo; own images in the promotions they are served.</p>",
+   "date": "2026-12-21T21:42:50.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
+  },
+  {
    "id": "3wyqws",
    "title": "Transformer seeks two staff writers",
    "url": "https://talkingbiznews.com/biz-news-help-wanted/transformer-seeks-two-staff-writers",
@@ -2995,6 +3331,18 @@ window.NEWS_DATA = {
    "tier": "A",
    "lang": "en",
    "site": "https://techcrunch.com"
+  },
+  {
+   "id": "1gqkw7m",
+   "title": "Pinterest improves ad serving efficiency",
+   "url": "https://www.socialmediatoday.com/news/pinterest-improves-ad-serving-efficiency/886520",
+   "summary": "<p>The platform has updated its ad retrieval system, which has led to improved ad engagement and reduced hide rates.</p>",
+   "date": "2026-12-21T21:34:11.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
   },
   {
    "id": "1lwvbsk",
@@ -3211,6 +3559,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "1ay9e75",
+   "title": "X offers variable profile images for light and dark modes",
+   "url": "https://www.socialmediatoday.com/news/x-offers-variable-profile-images-for-light-and-dark-modes/886514",
+   "summary": "<p>Premium Business subscribers can set separate profile and header options for both modes and edit each image for optimization.</p>",
+   "date": "2026-12-21T19:31:54.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "Social Media Today",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.socialmediatoday.com"
   },
   {
    "id": "9qt5mw",
@@ -3718,9 +4078,9 @@ window.NEWS_DATA = {
   },
   {
    "id": "rskdaq",
-   "title": "Smart Bidding Needs Clean Conversion Data – 6 Checks Before You Switch",
+   "title": "6 Conversion Setup Checks To Run Before Turning On Smart Bidding",
    "url": "https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982",
-   "summary": "Walk through the conversion setup areas you should check to ensure proper performance of smart bidding in Google Ads The post Smart Bidding Needs Clean Conversion Data – 6 Checks Before You Switch appeared first on Search Engine Journal.",
+   "summary": "Walk through the conversion setup areas you should check to ensure proper performance of smart bidding in Google Ads The post 6 Conversion Setup Checks To Run Before Turning On Smart Bidding appeared first on Search Engine Journal.",
    "date": "2026-12-21T15:00:35.000Z",
    "firstSeen": "2026-12-21T16:14:29.356Z",
    "source": "Search Engine Journal",
@@ -8400,7 +8760,7 @@ window.NEWS_DATA = {
    "id": "1r4nd39",
    "title": "Instagram chief says adding ‘link in bio’ won’t impact reach",
    "url": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394",
-   "summary": "<p>In a new post, Adam Mosseri told creators that this and other common phrases such as &ldquo;sale&rdquo; won&rsquo;t impact engagement, but posting overly promotional content might.</p>",
+   "summary": "<p>In a new post, Adam Mosseri told creators that using the phrase will not negatively impact reach,&nbsp;but posting overly promotional content might.</p>",
    "date": "2026-12-20T23:17:11.000Z",
    "firstSeen": "2026-12-21T05:30:40.633Z",
    "source": "Social Media Today",
@@ -8448,7 +8808,7 @@ window.NEWS_DATA = {
    "id": "1m0re3e",
    "title": "LinkedIn shares new CTV ad stats",
    "url": "https://www.socialmediatoday.com/news/linkedin-shares-new-ctv-ad-stats/886392",
-   "summary": "<p>The platform reported that CTV ads helped companies increase brand exposure and boost engagement, especially when paired with other LinkedIn ad formats.</p>",
+   "summary": "<p>CTV ads help companies increase brand exposure and boost engagement, especially when paired with other LinkedIn ad formats, per the platform.</p>",
    "date": "2026-12-20T22:43:22.000Z",
    "firstSeen": "2026-12-21T05:30:40.633Z",
    "source": "Social Media Today",
@@ -8494,9 +8854,9 @@ window.NEWS_DATA = {
   },
   {
    "id": "5vj0jg",
-   "title": "TikTok launches third season of In the Mix",
+   "title": "TikTok launches third season of ‘In the Mix’",
    "url": "https://www.socialmediatoday.com/news/tiktok-launches-third-season-of-in-the-mix/886391",
-   "summary": "<p>The music video podcast showcases rising performers and new episodes will feature musicians including Shenseea and Dasha.</p>",
+   "summary": "<p>The music video podcast showcases rising performers, with new episodes set to feature&nbsp;musicians including Shenseea and Dasha.</p>",
    "date": "2026-12-20T22:07:23.000Z",
    "firstSeen": "2026-12-21T05:30:40.633Z",
    "source": "Social Media Today",
@@ -10675,6 +11035,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://mashdigi.com"
+  },
+  {
+   "id": "1pcewwm",
+   "title": "BaaS 17.08 万起！全新蔚来 ET5T 又能装又能野，要抢 SUV 饭碗了",
+   "url": "https://www.ifanr.com/1703642",
+   "summary": "集大成之作。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "date": "2026-12-19T15:55:25.000Z",
+   "firstSeen": "2026-12-22T07:02:59.943Z",
+   "source": "爱范儿",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.ifanr.com/"
   },
   {
    "id": "170ic6a",
@@ -34807,366 +35179,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.ifanr.com/"
-  },
-  {
-   "id": "19tesed",
-   "title": "360Learning buys Paris training management startup Simbel",
-   "url": "https://thenextweb.com/news/360learning-acquires-simbel-training-management",
-   "summary": "360Learning, which sells a learning management system (LMS) to large companies, has bought Simbel, a Paris startup whose software handles the administration behind in-person corporate training, without disclosing the price. Loïc Jourdain and Charles Gras founded Simbel in 2021. It now works with mor",
-   "date": "2026-12-15T07:00:47.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "TNW",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://thenextweb.com"
-  },
-  {
-   "id": "1pcdcnt",
-   "title": "Apple Watch，苹果第一个被抵制的 AI 硬件",
-   "url": "https://www.ifanr.com/1701566",
-   "summary": "成也隐私，败也隐私#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "date": "2026-12-15T07:00:37.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "爱范儿",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.ifanr.com/"
-  },
-  {
-   "id": "5fqsgk",
-   "title": "吃下肚的那口飯無法召回：一所學校發現午餐異物，其他30校來得及喊停嗎？",
-   "url": "https://www.thenewslens.com/article/271701",
-   "summary": "一所學校發現營養午餐有異物，其他學校多久能知道、能否及時停餐？跨校通報、申訴彙整、備援供餐與家長訪廠，都應在孩子舉起筷子前先演練一次。",
-   "date": "2026-12-15T07:00:00.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "9ob3a0",
-   "title": "融资数亿元，华为为何投一家做记忆的公司",
-   "url": "https://www.huxiu.com/article/4913078.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/13/100311235451.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/ai-article-audio/202612/15/p",
-   "date": "2026-12-15T06:44:22.000Z",
-   "firstSeen": "2026-12-15T08:23:15.527Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1op74vb",
-   "title": "他 26 歲年收千萬元，卻活得像領最低工資！這位 Google 工程師在想什麼？",
-   "url": "https://www.managertoday.com.tw/articles/view/73522",
-   "summary": "年收入約 32 萬美元的 Google 員工，一年核心開銷不到 2 萬美元，比美國最低工資還低。他把 9 成收入拿去投資，目標存到 75 萬美元，換取不靠薪水的選擇自由。",
-   "date": "2026-12-15T06:40:25.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "經理人",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.managertoday.com.tw"
-  },
-  {
-   "id": "n6mgui",
-   "title": "Oracle 稱 AI 基建資金已備足至 2030 年，將靠客戶與供應商延後 1,100 億美元支出",
-   "url": "https://www.inside.com.tw/article/43178-oracle-ai-data-center-fully-funded-fy2030",
-   "summary": "甲骨文財報：為建置 AI 資料中心，自由現金流雖轉負，但雲端營收強勁。公司稱投資資金已到位，並已交付 OpenAI 所需關鍵算力，以回應外界對其財源的疑慮。",
-   "date": "2026-12-15T06:33:00.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "INSIDE",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.inside.com.tw"
-  },
-  {
-   "id": "bfgqpk",
-   "title": "我的大模型朋友开始往具身投简历了",
-   "url": "https://www.huxiu.com/article/4913627.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/15/5047-prod-nb2ep-general-1-1797316023462.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/a",
-   "date": "2026-12-15T06:32:37.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "ttyzrw",
-   "title": "Dyson在台推出HushJet航空噴射空氣清淨機，以20公尺氣流與最高1200 m³/h CADR搶攻居家空氣市場",
-   "url": "https://mashdigi.com/dyson-hushjet-air-purifier-taiwan-launch",
-   "summary": "12月16日起於官網與百貨專櫃開賣，BP10建議售價NT$33,900、MP01售價NT$22,900…閱讀全文：Dyson在台推出HushJet航空噴射空氣清淨機，以20公尺氣流與最高1200 m³/h CADR搶攻居家空氣市場",
-   "date": "2026-12-15T06:30:34.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "mashdigi",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://mashdigi.com"
-  },
-  {
-   "id": "10rmpvo",
-   "title": "從交易監控到主動式金融防詐，CloudMile 萬里雲運用 GCP Agentic Data Cloud 打造智能詐欺偵測平台",
-   "url": "https://techorange.com/2026/12/15/cloudmile-gcp-agentic-data-cloud",
-   "summary": "隨著金融服務數位化，詐欺手法與資安攻擊逐漸朝向跨平台、跨機構及系統層級發展。從人頭帳戶、跨行資金移轉，到網路銀行系統遭入侵、企業內部工具遭濫用，金融機構面臨的風險已超越單一交易監控系統所能涵蓋的範圍。如何即時整合不同來源的資料、辨識異常行為，並在符合安全治理要求的前提下加速調查與處置，已成為金融資安的重要議題。 為此，CloudMile 萬里雲運用 GCP Agentic Data Cloud 與 Gemini Enterprise Agent Platform，打造 AEGIS 智能詐欺偵測平台，透過代理式 AI（Agentic AI）建立從異常偵測、資金流向分析、事件調查到人工核准與處置的",
-   "date": "2026-12-15T06:30:00.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "TechOrange",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://buzzorange.com/techorange/"
-  },
-  {
-   "id": "82zq0",
-   "title": "不只記憶體，MLCC也面臨缺貨漲價！日韓大廠搶攻AI訂單，台廠迎來轉單商機",
-   "url": "https://www.bnext.com.tw/article/93509/mlcc-shortage-ai-murata-samsung-taiwan",
-   "summary": "AI伺服器搶走高階產能，TrendForce預估2027年MLCC需求量微減、產值卻增逾1成，日韓大廠轉攻AI特規品，消費與車規定價權移向台陸廠。",
-   "date": "2026-12-15T06:23:12.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "gnmrtk",
-   "title": "輝達對中銷售策略急轉彎！傳4款合規AI晶片暫停出貨",
-   "url": "https://news.cnyes.com/news/id/6694086",
-   "summary": "輝達通知中國客戶，暫停出貨多款符合美國出口管制的AI晶片，銷售策略明顯轉變。 受影響產品包括L20、RTX Pro 5000、RTX Pro 6000D，RTX Pro 5500原訂明年第1季少量出貨也取消。 華府11月底加嚴許可要求，輝達先進晶片疑經轉運流入中國的爭議持續擴大。",
-   "date": "2026-12-15T06:22:56.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "1qmopiw",
-   "title": "‘Avengers: Doomsday’ First Reactions Praise Downey Jr. as New Marvel Movie Takes ‘Big Swings’",
-   "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-first-reactions",
-   "summary": "\"The most important factor, Doom, was an absolute home run,\" one viewer writes The post ‘Avengers: Doomsday’ First Reactions Praise Downey Jr. as New Marvel Movie Takes ‘Big Swings’ appeared first on TheWrap.",
-   "date": "2026-12-15T06:21:54.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "vb6nob",
-   "title": "DeepSeek用华为卡，摆脱英伟达依赖",
-   "url": "https://www.huxiu.com/article/4913567.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/15/093411093793.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/ai-article-audio/202612/15/p",
-   "date": "2026-12-15T06:21:40.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "gnmsj4",
-   "title": "AI賺不到錢？甲骨文爆現金流危機，台股還有救嗎？",
-   "url": "https://news.cnyes.com/news/id/6694132",
-   "summary": "台股今重挫926點至36,102點、成交6,020億元，市場憂甲骨文財報顯示AI巨額投資回收不易。 甲骨文單季營收年增38%、雲端基礎設施營收增146%，但資本支出308億美元、自由現金流負244億美元。 分析師指外資空單回補、年底作帳行情將至，留意PCB與被動元件族群，勿借貸融資追價。",
-   "date": "2026-12-15T06:21:34.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "uugyl2",
-   "title": "不靠中产闷声卖到21亿，坦博尔怎么就成了“冰雪户外第一股”",
-   "url": "https://www.huxiu.com/article/4913634.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/15/47313-prod-db-general-1-1797315360908.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-15T06:18:38.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "u765it",
-   "title": "硅谷最贵恐怖故事：人类越危险，Anthropic越值钱",
-   "url": "https://www.huxiu.com/article/4913633.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/15/47312-prod-gptqnf-general-1-1797315335999.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-15T06:17:21.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "se4xz0",
-   "title": "JTBD的前世今生",
-   "url": "https://www.woshipm.com/marketing/6510501.html",
-   "summary": "用户买的不是产品，而是想在生活中获得的进步。JTBD（待办任务）理论由克里斯坦森提出，用来纠正企业沉迷技术推演、忽视消费者为何买单的创新误区，也是场景营销系列拆解的起点。 JTBD（Jobs To Be Done）理论，指“待办任务”或“待完成的工作”，由哈佛商学院教授克莱顿·克里斯坦森 (Clayton Christensen）命名并推广普及。 任务，即消费者在特定场景下希望解决的问题、生活中得到的改善，或者个体想要取得的进展、获得的提升。消费者的购买思考，始于发现自己生活中存在的“待办任务”，然后寻找合适的产品或服务来完成该任务。 用克里斯坦森自己的话来说：“用户并不是简单地购买产品和服务",
-   "date": "2026-12-15T06:17:18.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "bllhqh",
-   "title": "ChatGPT 能用說的操控 Mac 了！OpenAI 推出 Skydive，速度達現有電腦操作功能 10 倍以上",
-   "url": "https://www.inside.com.tw/article/43177-openai-skydive-chatgpt-voice-control-mac",
-   "summary": "Mac 用戶現在開口就能讓 ChatGPT 點擊、打字、切換 App，OpenAI 新推出的 Skydive 首波開放 Pro 與 Business Premium 方案，官方喊出速度達 10 倍以上。",
-   "date": "2026-12-15T06:16:00.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "INSIDE",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.inside.com.tw"
-  },
-  {
-   "id": "1y6f68s",
-   "title": "面試前先問清楚薪水和休假，為何換來已讀不回？真相絕對不是你太難搞",
-   "url": "https://www.managertoday.com.tw/columns/view/73578",
-   "summary": "面試前先問薪資、休假和工作內容，公司卻已讀不回。從一則 Threads 熱門貼文談起：先問清楚不是難搞，對求職者和公司都能省下時間成本。",
-   "date": "2026-12-15T06:15:42.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "經理人",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.managertoday.com.tw"
-  },
-  {
-   "id": "12vlf8v",
-   "title": "DeepSeek-V4.1-Flash-1214 来了，由英伟达和昇腾 950DT 联合训练",
-   "url": "https://www.woshipm.com/ai/6510494.html",
-   "summary": "DeepSeek-V4.1-Flash-1214 全量切新，权重仍是 510G，参数量与网络结构没变，涨点全靠训练迭代。最大看点是英伟达与昇腾 950DT 联合训练，加上并行工具调用与自动电脑操作，API 价格一分没涨。 DeepSeek 今天放出了最新迭代版本 DeepSeek-V4.1-Flash-1214，网页端、App、API 全量切新 模型能力大幅提升，但是权重文件没有变化，依然是 510G 本地部署需要 8卡 H200….. 最大亮点：英伟达与昇腾 950DT 联合训练、并行工具调用把 Agent 耗时砍掉一大截、正式开放自动电脑操作（Computer Use） 作为日常高频写代码",
-   "date": "2026-12-15T06:15:36.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "swkjeb",
-   "title": "性价比是必需品市场的理性武器，美妆是消费品。消费品一旦被理性尺子量，品牌就输了",
-   "url": "https://www.huxiu.com/article/4913631.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/15/47311-prod-db-general-1-1797315220983.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-15T06:15:23.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "lzotab",
-   "title": "ChatGPT可以直接操作你的電腦了！Skydive新功能上線，動動嘴就能讓AI幫你做簡報、修圖",
-   "url": "https://www.bnext.com.tw/article/93499/openai-chatgpt-skydive-computer-use",
-   "summary": "OpenAI推出ChatGPT Skydive，能即時看懂電腦畫面、操控滑鼠鍵盤，用語音或文字就能指揮AI做簡報、修圖，任務耗時從11分鐘縮至2分鐘。",
-   "date": "2026-12-15T06:02:24.000Z",
-   "firstSeen": "2026-12-15T02:00:51.225Z",
-   "source": "數位時代",
-   "tier": "A",
-   "lang": "zh-TW",
-   "site": "https://www.bnext.com.tw"
-  },
-  {
-   "id": "104ca0w",
-   "title": "‘Avengers: Doomsday’: First Reactions From the Premiere",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874",
-   "summary": "The 39th entry in the Marvel Cinematic Universe opens in theaters on Dec. 18.",
-   "date": "2026-12-15T06:00:59.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "1ohod2j",
-   "title": "When Ads Enter The Chat",
-   "url": "https://www.adexchanger.com/adexchanger-talks/when-ads-enter-the-chat",
-   "summary": "Sam Cox was fixing a car when he realized the purchase funnel was dead. He’d gone to a chatbot to figure out what was wrong with the car. He wasn’t there to shop, just to troubleshoot his problem. After some back and forth, it became clear he couldn’t fix it, so he asked what his […] The post When A",
-   "date": "2026-12-15T06:00:59.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "AdExchanger",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.adexchanger.com"
-  },
-  {
-   "id": "1op7510",
-   "title": "Meta 大當機，Muse 也停擺！任務交辦到一半怎麼辦？恢復後先查 3 件事",
-   "url": "https://www.managertoday.com.tw/articles/view/73589",
-   "summary": "12 月 14 日 Meta 旗下 FB、IG、Threads 與 AI 代理人 Muse 當機約 3 小時。Muse 會在背景替人寄信、訂位，當機後先查活動紀錄、排程任務與實際結果，確認前別重新交辦，以免重複寄信或下單。",
-   "date": "2026-12-15T05:53:38.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "經理人",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.managertoday.com.tw"
-  },
-  {
-   "id": "gnm4an",
-   "title": "蘋果2027年產品大爆發！傳將推出6款iPhone、首款智慧眼鏡",
-   "url": "https://news.cnyes.com/news/id/6693589",
-   "summary": "蘋果傳2027年iPhone問世20週年將推6款iPhone，分年初與秋季登場。 秋季或含iPhone 20 Pro、20 Pro Max與第二代摺疊iPhone Duo 2。 2027 WWDC恐發表首款智慧眼鏡，並推新Mac、iPad、Apple Watch與M7晶片。",
-   "date": "2026-12-15T05:50:04.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "14d2amv",
-   "title": "Google 七個月三度改版 Gemini 代理，以 Gmail 生態迎戰 Muse、Dots",
-   "url": "https://techorange.com/2026/12/15/google-gemini-agent-redesign-muse-dots",
-   "summary": "Google 於 12/15 凌晨改版 Gemini app，新增「Agent」分頁，把日常提問與交辦的任務收進同一個持續進行的對話，並主動提醒行程衝突、未繳帳單等事項，即日起在美國、加拿大、澳洲與南韓免費陸續開放。這是 Google 七個月內第三次調整消費者 AI 代理（AI agent，能自主替使用者執行任務的 AI）。根據《Wired》報導，改版後的 Gemini 運作起來更像主動型助理，和 Meta 的 Muse 如出一轍。 如今 Google、Meta、OpenAI 的個人代理，都能在獨立的雲端環境替使用者辦事，也都能透過傳訊管道交辦任務。價格上，Gemini 代理免費，Muse 兼",
-   "date": "2026-12-15T05:40:43.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "TechOrange",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://buzzorange.com/techorange/"
-  },
-  {
-   "id": "gnmrrl",
-   "title": "AI算力狂潮奪走晶片產能 全球電腦、手機、遊戲主機迎十年最大漲價潮",
-   "url": "https://news.cnyes.com/news/id/6694061",
-   "summary": "AI資料中心擴張擠壓DRAM供給，電腦、手機、遊戲機與汽車全面漲價。 美國電腦價年增10.5%；歐元區逾13%，創約10年新高，遠超通膨。 JPM估記憶體漲價恐推升美核心通膨0.2至0.4個百分點，約半數影響已現。",
-   "date": "2026-12-15T05:40:04.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "gnm4ah",
-   "title": "ChatGPT用戶逼近韓國人口一半 韓國砸2500億韓元打造本土免費AI反攻",
-   "url": "https://news.cnyes.com/news/id/6693583",
-   "summary": "韓國政府與SK電訊、KT、Kakao推「全民AI」免費服務，編列2500億韓元預算，12/15起試用。 服務採韓國自主AI模型，含代辦證件、預約等；其中約1700億韓元投入GPU等算力。 韓國盼借本土政務金融生態搶AI入口，抗衡ChatGPT在韓2470萬月活躍用戶。",
-   "date": "2026-12-15T05:40:03.000Z",
-   "firstSeen": "2026-12-15T07:57:36.590Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "95peqe",
-   "title": "Local Ad Spend To Grow To $187.2 Billion In 2027",
-   "url": "https://www.mediapost.com/publications/article/420108/local-ad-spend-to-grow-to-1872-billion-in-2027.html",
-   "summary": "<p><span>Local ad spending will hit $187.2 billion next year, up from $186.1 billion in 2026, according to BIA Advisory Services, <em>TVTechnology</em> reports. Local video will present opportunities across platforms, with core local CTV/OTT advertising expected to grow by 14.3% to $4.23 billion in ",
-   "date": "2026-12-15T05:34:06.000Z",
-   "firstSeen": "2026-12-16T02:00:31.909Z",
-   "source": "MediaPost",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.mediapost.com"
   }
  ]
 };
