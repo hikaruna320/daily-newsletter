@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-24T00:30:48.679Z",
+ "generatedAt": "2026-12-24T00:49:46.142Z",
  "keepDays": 7,
  "sources": [
   {
@@ -169,9 +169,9 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "feed": "https://mashdigi.com/feed/",
-   "ok": true,
-   "error": null,
-   "count": 10
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "鉅亨網",
@@ -180,7 +180,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 35
+   "count": 36
   },
   {
    "name": "woshipm",
@@ -358,9 +358,9 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "feed": "https://voices.media/feed/",
-   "ok": true,
-   "error": null,
-   "count": 30
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "LatAm Journalism Review",
@@ -945,6 +945,18 @@ window.NEWS_DATA = {
    "site": "https://www.pingwest.com"
   },
   {
+   "id": "h4k429",
+   "title": "AI資安疑慮意外帶動需求！兩家類比時代老牌股年底強勢反彈",
+   "url": "https://news.cnyes.com/news/id/6703367",
+   "summary": "柯達、全錄近1個月股價分別漲30%、40%，市場猜測科技故障與AI攻擊將使企業更依賴紙本紀錄。 柯達本月宣布重啟8種微縮膠片生產，稱壽命可達500年，且不需軟體更新、硬體轉移或持續耗電。 報導指散戶買盤增加，兩檔股可能成為軋空焦點；柯達今年轉正，全錄2026年仍跌近50%。",
+   "date": "2026-12-24T00:30:13.000Z",
+   "firstSeen": "2026-12-24T00:49:46.142Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
    "id": "h4k4rv",
    "title": "SK海力士砸100億美元布局AI！2027年成立專項基金 按季投入資金",
    "url": "https://news.cnyes.com/news/id/6703415",
@@ -981,6 +993,18 @@ window.NEWS_DATA = {
    "site": "https://news.cnyes.com"
   },
   {
+   "id": "t4l5o1",
+   "title": "日本營建業人力較高峰少三成，軟銀、大和房屋教人形機器人裝地板支柱，先不進工地",
+   "url": "https://techorange.com/2026/12/24/softbank-daiwa-humanoid-construction",
+   "summary": "軟銀（SoftBank Corp.）與日本住宅建商大和房屋工業（Daiwa House Industry）12/22 宣布，合作開發營建業專用的實體 AI（physical AI），也就是讓 AI 透過機器人等實體系統感知環境、做出判斷並採取行動的技術。第一步是讓日本國產人形機器人學習一道室內裝修工序：替支撐地板面板的支柱塗上接著劑並安裝。不過，這台機器人暫時不會進到工地，兩家公司要先在虛擬空間與模擬實際作業的試驗環境中蒐集資料、訓練 AI 模型。 兩家公司表示，合作是為了解決營建業人力短缺、技能難以傳承等課題。根據根據日本國土交通省依總務省勞動力調查整理的資料，日本營建業從業人員 2025 ",
+   "date": "2026-12-24T00:10:00.000Z",
+   "firstSeen": "2026-12-24T00:49:46.142Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
+  },
+  {
    "id": "1lcxjbt",
    "title": "服装业寒冬，TWOI却养活了大批“黄牛”",
    "url": "https://www.huxiu.com/article/4916391.html",
@@ -1015,6 +1039,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://mashdigi.com"
+  },
+  {
+   "id": "144rojg",
+   "title": "AI 駭客攻擊激增，資安公司量能滿載：有企業早已預付費用，仍被拒於門外",
+   "url": "https://techorange.com/2026/12/24/ai-cyberattacks-overwhelm-security-firms",
+   "summary": "過去資安專家一再警告，人工智慧（AI）將讓駭客以前所未見的速度與規模掀起攻擊浪潮，如今這個時刻已經到來。AI 攻擊工具大幅加快入侵速度並降低犯罪門檻，全球各地（包括亞太區）的資安事件應變公司正陷入量能吃緊的局面，甚至連一些已支付高額預付費用的企業客戶，也被拒於門外。 AI 代理開始替企業執行任務，身分與權限如何控管？ 立即下載《2027 趨勢觀察報告》，看清 AI 代理身分、分級授權與代理存取管理的 2027 關鍵趨勢。 求助電話暴增，有資安業者每天工作 14 至 16 小時 根據《Bloomberg》報導，多家國際資安大廠的應變部門近期已被求助電話淹沒。Palo Alto Networks ",
+   "date": "2026-12-24T00:00:00.000Z",
+   "firstSeen": "2026-12-24T00:49:46.142Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
   },
   {
    "id": "5fqu7s",
@@ -34651,42 +34687,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "1qw1qdx",
-   "title": "我们为这样的世界努力了很久，却几乎没想过抵达之后怎么办",
-   "url": "https://www.huxiu.com/article/4914155.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/17/47591-prod-db-general-1-1797468283138.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-17T00:46:34.000Z",
-   "firstSeen": "2026-12-17T05:30:38.155Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1rjcjg6",
-   "title": "逆向Skydive 背后的技术实现",
-   "url": "https://www.huxiu.com/article/4914156.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/17/47590-prod-db-general-1-1797468092725.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-17T00:43:22.000Z",
-   "firstSeen": "2026-12-17T05:30:38.155Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1q8qxbo",
-   "title": "欧洲在全球科技研发中的份额却从23%跌到8%？中国呢？",
-   "url": "https://www.huxiu.com/article/4914154.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/17/47589-prod-gptqnf-general-1-1797467884714.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-17T00:40:04.000Z",
-   "firstSeen": "2026-12-17T05:30:38.155Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
   }
  ]
 };
