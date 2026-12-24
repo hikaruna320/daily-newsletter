@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-24T09:22:41.326Z",
+ "generatedAt": "2026-12-24T09:30:40.412Z",
  "keepDays": 7,
  "sources": [
   {
@@ -9624,7 +9624,7 @@ window.NEWS_DATA = {
    "id": "1qundqk",
    "title": "Meta adds more data to help connect ads to conversions",
    "url": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665",
-   "summary": "<p>A new option is designed to match ad response events to individual customers across an extended timeframe.</p>",
+   "summary": "<p>A new feature is designed to match ad response events to individual customers across an extended time frame.</p>",
    "date": "2026-12-22T22:05:57.000Z",
    "firstSeen": "2026-12-23T02:55:53.467Z",
    "source": "Social Media Today",
@@ -9720,7 +9720,7 @@ window.NEWS_DATA = {
    "id": "1eec17i",
    "title": "Snapchat shares insights into its gaming promotions",
    "url": "https://www.socialmediatoday.com/news/snapchat-shares-insights-into-its-gaming-promotions/886660",
-   "summary": "<p>The app has an active gaming community that is 2.3 times more likely than non-app users to game for social connection, per a new report.</p> <p>&nbsp;</p>",
+   "summary": "<p>The app has an active gaming community that is 2.3 times more likely than non-app users to game for social connection, per a new report.</p>",
    "date": "2026-12-22T21:30:25.000Z",
    "firstSeen": "2026-12-23T02:55:53.467Z",
    "source": "Social Media Today",
@@ -9766,9 +9766,9 @@ window.NEWS_DATA = {
   },
   {
    "id": "28sc54",
-   "title": "Meta introduces whitepaper series exploring AI for marketers",
+   "title": "Meta introduces white paper series exploring AI for marketers",
    "url": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654",
-   "summary": "<p>The first publication takes a measured approach to effectively using artificial technology in combination with human expertise.</p>",
+   "summary": "<p>The first paper in the &ldquo;From Output to Outcome&rdquo; series&nbsp;looks&nbsp;at Meta&rsquo;s approach to artificial intelligence development as it relates to marketing science.</p>",
    "date": "2026-12-22T21:22:25.000Z",
    "firstSeen": "2026-12-23T02:55:53.467Z",
    "source": "Social Media Today",
@@ -34675,150 +34675,6 @@ window.NEWS_DATA = {
    "tier": "A",
    "lang": "en",
    "site": "https://www.journalism.co.uk"
-  },
-  {
-   "id": "192h2ml",
-   "title": "AI视频初创公司Higgsfield估值达150亿美元，聚焦专业创作者工作流",
-   "url": "https://www.pingwest.com/w/320846",
-   "summary": "据TechCrunch报道，成立仅三年的AI视频初创公司Higgsfield正筹备新一轮融资，预计估值将达约150亿美元，在四个月内实现估值近三倍增长。该公司致力于开发专业级AI视频创作工具，总部位于旧金山。",
-   "date": null,
-   "firstSeen": "2026-12-17T09:30:38.056Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192h2mk",
-   "title": "HappyWan上线一周，阿里MaaS ARR突破300亿元",
-   "url": "https://www.pingwest.com/w/320845",
-   "summary": "",
-   "date": null,
-   "firstSeen": "2026-12-17T09:30:38.056Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192h2mg",
-   "title": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
-   "url": "https://www.pingwest.com/w/320841",
-   "summary": "",
-   "date": null,
-   "firstSeen": "2026-12-17T09:30:38.056Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192h2lr",
-   "title": "用对话开启仿真实验，中科闻歌磐石·智研scienceora平台上线仿真实验室",
-   "url": "https://www.pingwest.com/w/320839",
-   "summary": "",
-   "date": null,
-   "firstSeen": "2026-12-17T09:30:38.056Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192h2lp",
-   "title": "苹果联合LG等推出Home Collection智能家居配件",
-   "url": "https://www.pingwest.com/w/320837",
-   "summary": "苹果宣布Apple Home Collection智能家居配件在部分地区正式开售。该系列由苹果与LG电子、施耐德电气合作设计，涵盖可视门铃、室内外摄像头、泛光灯摄像头、智能门锁、智能恒温器及温度传感器等多款产品。",
-   "date": null,
-   "firstSeen": "2026-12-17T09:30:38.056Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192h2lo",
-   "title": "Adobe推出全新设置，允许用户自主关闭生成式AI功能",
-   "url": "https://www.pingwest.com/w/320836",
-   "summary": "Adobe宣布为Creative Cloud引入一项全新设置，允许创作者自主决定是否在工作流中使用生成式AI功能。",
-   "date": null,
-   "firstSeen": "2026-12-17T09:30:38.056Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "192h2ll",
-   "title": "谷歌发布Gemini Live 1与Duplex 1，推动实时音视频对话模型升级",
-   "url": "https://www.pingwest.com/w/320833",
-   "summary": "谷歌宣布推出两款新一代实时音视频对话模型——Gemini Live 1与Gemini Live Duplex 1。两款模型均基于Gemini 4 Live升级底座，采用全新音频模型命名体系，旨在推动自然、实时的音视频交互能力。",
-   "date": null,
-   "firstSeen": "2026-12-17T09:30:38.056Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "144bmzb",
-   "title": "“升本潮”来了：一大批高职正合并成新大学",
-   "url": "https://www.huxiu.com/article/4914319.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/17/47660-prod-db-general-1-1797499621406.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-17T09:28:37.000Z",
-   "firstSeen": "2026-12-17T13:46:35.727Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "he0o56",
-   "title": "Danish watchdog says banks are too slow to adopt quantum-safe encryption",
-   "url": "https://thenextweb.com/news/denmark-fsa-banks-quantum-safe-encryption-warning",
-   "summary": "Denmark’s financial regulator has warned that banks and other financial firms are moving too slowly towards quantum-safe encryption. Danes should therefore be prepared for online banking, card payments, and mobile payment services to drop out for short periods when security demands it, the watchdog ",
-   "date": "2026-12-17T09:27:32.000Z",
-   "firstSeen": "2026-12-17T09:30:38.056Z",
-   "source": "TNW",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://thenextweb.com"
-  },
-  {
-   "id": "1wjjphg",
-   "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
-   "summary": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
-   "date": "2026-12-17T09:26:44.000Z",
-   "firstSeen": "2026-12-17T19:19:50.692Z",
-   "source": "NPR",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.npr.org"
-  },
-  {
-   "id": "13h0tx2",
-   "title": "53亿人次出门，文旅老板却在卖楼还债？",
-   "url": "https://www.huxiu.com/article/4914318.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/17/47659-prod-gptqnf-general-1-1797499409279.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-17T09:25:04.000Z",
-   "firstSeen": "2026-12-17T13:46:35.727Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "707g1k",
-   "title": "淘天设计：品牌规范AI审核实践",
-   "url": "https://www.woshipm.com/pd/6512194.html",
-   "summary": "前言 每次营销活动，线上线下都会产生大量投放素材。设计师需要逐一审核：品牌标识是否符合规范，活动时间和活动内容是否准确，画面的文字是否清晰、构图是否合理，以及素材的尺寸、安全区和呈现方式是否符合媒介要求。 审核工作往往数量多、时间集中、媒介要求复杂，既需要反复核对细节，也依赖设计师对品牌规范和投放场景的经验判断。面对这些挑战，我们开始思考：如何借助AI能力，将设计师的经验转化为可复用的判断依据，辅助完成素材审核？ 投放流程示意 AI辅助审核：把设计经验转化为审核维度 从一张素材开始，拆解设计师的判断过程 我们的第一步，是梳理设计师面对一张待审核素材时，究竟需要判断什么。设计师审核一张素材，不只",
-   "date": "2026-12-17T09:24:29.000Z",
-   "firstSeen": "2026-12-17T13:46:35.727Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
   }
  ]
 };
