@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-26T09:05:16.736Z",
+ "generatedAt": "2026-12-26T09:30:57.517Z",
  "keepDays": 7,
  "sources": [
   {
@@ -250,9 +250,9 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "en",
    "feed": "https://adtechradar.com/feed/",
-   "ok": true,
-   "error": null,
-   "count": 10
+   "ok": false,
+   "error": "逾時",
+   "count": 0
   },
   {
    "name": "Openbook 閱讀誌",
@@ -16884,7 +16884,7 @@ window.NEWS_DATA = {
    "id": "1qundqk",
    "title": "Meta adds more data to help connect ads to conversions",
    "url": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665",
-   "summary": "<p>A new feature is designed to match ad response events to individual customers across an extended time frame.</p>",
+   "summary": "<p>A new option is designed to match ad response events to individual customers across an extended timeframe.</p>",
    "date": "2026-12-22T22:05:57.000Z",
    "firstSeen": "2026-12-23T02:55:53.467Z",
    "source": "Social Media Today",
@@ -16980,7 +16980,7 @@ window.NEWS_DATA = {
    "id": "1eec17i",
    "title": "Snapchat shares insights into its gaming promotions",
    "url": "https://www.socialmediatoday.com/news/snapchat-shares-insights-into-its-gaming-promotions/886660",
-   "summary": "<p>The app has an active gaming community that is 2.3 times more likely than non-app users to game for social connection, per a new report.</p>",
+   "summary": "<p>The app has an active gaming community that is 2.3 times more likely than non-app users to game for social connection, per a new report.</p> <p>&nbsp;</p>",
    "date": "2026-12-22T21:30:25.000Z",
    "firstSeen": "2026-12-23T02:55:53.467Z",
    "source": "Social Media Today",
@@ -17026,9 +17026,9 @@ window.NEWS_DATA = {
   },
   {
    "id": "28sc54",
-   "title": "Meta introduces white paper series exploring AI for marketers",
+   "title": "Meta introduces whitepaper series exploring AI for marketers",
    "url": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654",
-   "summary": "<p>The first paper in the &ldquo;From Output to Outcome&rdquo; series&nbsp;looks&nbsp;at Meta&rsquo;s approach to artificial intelligence development as it relates to marketing science.</p>",
+   "summary": "<p>The first publication takes a measured approach to effectively using artificial technology in combination with human expertise.</p>",
    "date": "2026-12-22T21:22:25.000Z",
    "firstSeen": "2026-12-23T02:55:53.467Z",
    "source": "Social Media Today",
@@ -31455,66 +31455,6 @@ window.NEWS_DATA = {
    "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/19/47970-prod-db-general-1-1797672656964.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
    "date": "2026-12-19T09:33:04.000Z",
    "firstSeen": "2026-12-19T12:46:18.566Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1ic3di0",
-   "title": "VIPKID首席学术顾问龚亚夫：AI时代的竞争力与语言素养教育的价值",
-   "url": "https://www.huxiu.com/article/4914905.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/19/47969-prod-db-general-1-1797672197856.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-19T09:24:42.000Z",
-   "firstSeen": "2026-12-19T12:46:18.566Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1hoskfr",
-   "title": "剧烈反转，24年罕见",
-   "url": "https://www.huxiu.com/article/4914904.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/19/47968-prod-db-general-1-1797671829535.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-19T09:18:55.000Z",
-   "firstSeen": "2026-12-19T12:46:18.566Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "18nfmdp",
-   "title": "比传统海报更抓人，做法却比想象中简单：我的 9 条 AI 动态海报实录",
-   "url": "https://www.woshipm.com/ai/6513075.html",
-   "summary": "用Seedance 2.5 Flash做了9条AI动态海报：小狗自己走上台，听到铃声回了个头，杂志上的字跟着亮起来；后面还让人上街扒下海报里的衣服。原本以为很复杂，跑下来发现比想象中简单。作者把每条短片的做法都记录下来，AI动态海报怎么上手？ 发产品宣传或做封面时，静态海报总觉得差点意思。这种会动的杂志海报比传统海报更有视觉吸引力，我一直想试试自己能不能做出来。 插图 01｜03 循声而立 · 完成海报 原本以为会很复杂，结果我用 AI 视频工具里的 Seedance 2.5 Flash 跑下来，发现比想象中简单，成片效果也很稳。（现在 Seedance 2.6 已经出来了，这套思路同样能先参",
-   "date": "2026-12-19T09:14:07.000Z",
-   "firstSeen": "2026-12-19T09:30:42.449Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "1fqw590",
-   "title": "国常会释放医改五大信号",
-   "url": "https://www.huxiu.com/article/4914901.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/19/47966-prod-db-general-1-1797671409763.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-19T09:11:59.000Z",
-   "firstSeen": "2026-12-19T09:30:42.449Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1f3lc6r",
-   "title": "“本质哥”和张一鸣：“感觉人”和现实主义者的区别",
-   "url": "https://www.huxiu.com/article/4914900.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/19/47965-prod-nb2ep-general-1-1797671214519.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/",
-   "date": "2026-12-19T09:08:43.000Z",
-   "firstSeen": "2026-12-19T09:30:42.449Z",
    "source": "虎嗅网",
    "tier": "B",
    "lang": "zh-CN",
