@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-26T20:28:30.760Z",
+ "generatedAt": "2026-12-27T00:03:47.892Z",
  "keepDays": 7,
  "sources": [
   {
@@ -90,7 +90,7 @@ window.NEWS_DATA = {
    "feed": "https://techcrunch.com/feed/",
    "ok": true,
    "error": null,
-   "count": 4
+   "count": 5
   },
   {
    "name": "Semafor",
@@ -180,7 +180,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 5
+   "count": 6
   },
   {
    "name": "woshipm",
@@ -286,9 +286,9 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-CN",
    "feed": "https://decemberpei.cyou/rssbox/pingwest.xml",
-   "ok": true,
-   "error": null,
-   "count": 27
+   "ok": false,
+   "error": "解析不到文章",
+   "count": 0
   },
   {
    "name": "TNW",
@@ -932,6 +932,162 @@ window.NEWS_DATA = {
   }
  ],
  "items": [
+  {
+   "id": "5fqu72",
+   "title": "從天災延伸到戰時：借鏡日、美、瑞典經驗，台灣防災士培訓該如何升級？",
+   "url": "https://www.thenewslens.com/article/271927",
+   "summary": "全台防災士已超過21萬人，現行訓練手冊與課程卻尚未充分納入空襲應變。曹軒瑜建議內政部參考日本、美國與瑞典的做法，將避難、疏散引導等戰時民眾保護納入培訓。",
+   "date": "2026-12-26T23:59:00.000Z",
+   "firstSeen": "2026-12-27T00:03:47.892Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqsgq",
+   "title": "高中生走訪尼泊爾（下）：用回收布撐起經濟自主，為何女性手作在觀光市場看不見？",
+   "url": "https://www.thenewslens.com/article/271707",
+   "summary": "出發前，我們以為買手工紀念品就能幫助尼泊爾的家庭。到那加闊訪談 Gaurishankar 婦女團體後，我們才知道她們用回收牛仔布、蠟燭和花束一步步走向經濟自主，卻因為作品不像觀光客心中的「尼泊爾紀念品」而很少被看見。 出國旅行時，你會買手工紀念品支持當地人嗎？如果那件「尼泊爾手工藝品」其實來自海外工廠，而真正的在地創作者反而被擠出市場，我們的消費還幫得上忙嗎？",
+   "date": "2026-12-26T23:58:00.000Z",
+   "firstSeen": "2026-12-27T00:03:47.892Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqti8",
+   "title": "把工具操作當創新、把半導體當全部：台灣AI熱潮背後的「國王新衣」盲點",
+   "url": "https://www.thenewslens.com/article/271884",
+   "summary": "把半導體當成AI的全部，把工具操作當成知識創新，是台灣科技領導階層的認知偏差。AI競爭比的是知識生成速度與產業化效率，台灣須補足自然科學與系統工程專業，建立「大系統」思維。",
+   "date": "2026-12-26T23:57:00.000Z",
+   "firstSeen": "2026-12-27T00:03:47.892Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "14t56z7",
+   "title": "把管理能力，做成患者能感知的品牌",
+   "url": "https://www.huxiu.com/article/4917303.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/27/49238-prod-db-general-1-1798327368784.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=",
+   "date": "2026-12-26T23:24:11.000Z",
+   "firstSeen": "2026-12-27T00:03:47.892Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "145udwy",
+   "title": "在巴西雇一名工人，一年要花多少钱？",
+   "url": "https://www.huxiu.com/article/4917302.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/27/49237-prod-gptqnf-general-1-1798326673422.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-26T23:12:56.000Z",
+   "firstSeen": "2026-12-27T00:03:47.892Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "h4lob0",
+   "title": "AI算力版圖洗牌！小摩：輝達合作占比僅28%、ASIC方案合計逾5成",
+   "url": "https://news.cnyes.com/news/id/6705441",
+   "summary": "摩根大通指出，主要AI實驗室2026年後部署協議規模約43.86GW，輝達GPU占12.11GW、28%居首。 博通客製化AI晶片、亞馬遜Trainium及Google TPU三大ASIC合計52.4%，約為輝達GPU的1.9倍。 市場關注客戶自研晶片與軟體生態對輝達高市占與溢價的影響。",
+   "date": "2026-12-26T23:10:04.000Z",
+   "firstSeen": "2026-12-27T00:03:47.892Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "13ijkup",
+   "title": "解锁跨年关键词（2026―2027）",
+   "url": "https://www.huxiu.com/article/4917301.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/27/49236-prod-gptqnf-general-1-1798326420139.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-26T23:08:43.000Z",
+   "firstSeen": "2026-12-27T00:03:47.892Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "3csb4b",
+   "title": "J.K. Rowling Clashes With LGBTQ Parody Account Over ‘Harry Potter’ Series After Premiere",
+   "url": "https://www.thewrap.com/culture-lifestyle/culture/jk-rowling-lgbtq-parody-account-harry-potter-series-premiere-exchange",
+   "summary": "The author's latest X exchange comes as HBO's $200 million adaptation debuts with renewed scrutiny over her involvement The post J.K. Rowling Clashes With LGBTQ Parody Account Over ‘Harry Potter’ Series After Premiere appeared first on TheWrap.",
+   "date": "2026-12-26T22:11:58.000Z",
+   "firstSeen": "2026-12-27T00:03:47.892Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "16z81ps",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "date": "2026-12-26T21:30:32.000Z",
+   "firstSeen": "2026-12-27T00:03:47.892Z",
+   "source": "TechCrunch",
+   "tier": "A",
+   "lang": "en",
+   "site": "https://techcrunch.com"
+  },
+  {
+   "id": "1p6fwf0",
+   "title": "Nursing home software PointClickCare confirms a security incident",
+   "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records",
+   "summary": "PointClickCare has confirmed that a security incident is behind the outage of its nursing home software. The company switched the platform off on Christmas Day. On Saturday, it said it was bringing it back in phases, according to its status page. Many nursing homes in the US and Canada use the platf",
+   "date": "2026-12-26T21:14:19.000Z",
+   "firstSeen": "2026-12-27T00:03:47.892Z",
+   "source": "TNW",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://thenextweb.com"
+  },
+  {
+   "id": "1qoq2ck",
+   "title": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal”",
+   "url": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-rates-hbo-harry-potter-series-praises-snape-1236784044",
+   "summary": "The author also praised the young actors taking over the roles of Harry, Hermione and Ron.",
+   "date": "2026-12-26T20:58:49.000Z",
+   "firstSeen": "2026-12-27T00:03:47.892Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "oog4i5",
+   "title": "Robert Eggers Says Johnny Depp’s ‘Ebenezer’ Beat Him to ‘A Christmas Carol’",
+   "url": "https://www.thewrap.com/creative-content/movies/robert-eggers-johnny-depp-ebenezer-christmas-carol",
+   "summary": "The filmmaker reveals his own take on the Charles Dickens classic was nixed after the other adaptation moved forward The post Robert Eggers Says Johnny Depp’s ‘Ebenezer’ Beat Him to ‘A Christmas Carol’ appeared first on TheWrap.",
+   "date": "2026-12-26T20:46:15.000Z",
+   "firstSeen": "2026-12-27T00:03:47.892Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "rd2mhq",
+   "title": "设计端卷到原子级，制造端还是一片蛮荒",
+   "url": "https://www.huxiu.com/article/4917296.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/27/49234-prod-db-general-1-1798313188489.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-26T19:50:38.000Z",
+   "firstSeen": "2026-12-27T00:03:47.892Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
   {
    "id": "muxl6k",
    "title": "Bozoma Saint John Shares Christmas Health Update After Near-Fatal Fall: ‘More life to live. More love to give’",
@@ -31423,186 +31579,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "raegjp",
-   "title": "微軟Xbox XP首波計畫出爐！攜手天舞集團打造Halo電影與Warcraft影集",
-   "url": "https://mashdigi.com/xbox-xp-halo-warcraft-movie-series",
-   "summary": "💡 本文重點摘要 首波計畫啟動：微軟 Xbox 宣布成立跨媒體部門 Xbox XP，首波計畫攜手天舞集團打造《 […]",
-   "date": "2026-12-20T00:00:18.000Z",
-   "firstSeen": "2026-12-20T05:39:24.756Z",
-   "source": "mashdigi",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://mashdigi.com"
-  },
-  {
-   "id": "5fqtff",
-   "title": "2027元旦新制懶人包（上）：最低工資破3萬、勞保費率觸頂，產假14週與育兒津貼一次看",
-   "url": "https://www.thenewslens.com/article/271852",
-   "summary": "2027年元旦起，最低工資調為月薪3萬900元、時薪205元，勞保費率升至13%。產假、陪產假等亦延長，惟部分新制施行日待定。",
-   "date": "2026-12-20T00:00:00.000Z",
-   "firstSeen": "2026-12-20T00:30:54.770Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqsk8",
-   "title": "從沈伯洋「洋流效應」看選舉動員轉型：粉絲文化遇上政策參與，如何牽動2028大選？",
-   "url": "https://www.thenewslens.com/article/271741",
-   "summary": "本文旨在剖析「洋流效應」此一政治動員模型。其結合數位傳播與青年參與，形成複合式動員。本文探討其運作機制、政治影響與侷限，並評估其對台灣選舉文化的可能轉變。",
-   "date": "2026-12-19T23:59:00.000Z",
-   "firstSeen": "2026-12-20T00:30:54.770Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "1l2i5tt",
-   "title": "讀譚洋〈在旭海，一個上午〉：在變動不居的海岸感受「當下即永恆」",
-   "url": "https://www.thenewslens.com/column/modernpoetry/271677",
-   "summary": "詩人譚洋〈在旭海，一個上午〉從礁石磨成細沙、港堤百年後會合，寫到海產店的時價與將被遺忘的軍歌，處處是變動；但在海風與浪聲前，時間彷彿慢了下來，當下即是永恆。",
-   "date": "2026-12-19T23:58:00.000Z",
-   "firstSeen": "2026-12-20T00:30:54.770Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqtcq",
-   "title": "743萬同意票背後的能源算盤：藍白贏了公投，民進黨卻拿到轉向台階？",
-   "url": "https://www.thenewslens.com/article/271824",
-   "summary": "廢除非核家園公投通過後，行政院隨即提案修法。藍白贏得公投，民進黨卻能以「尊重公投結果」降低能源政策轉向的政治成本，但公投不能替執政者免除說明核安與核廢標準的責任。",
-   "date": "2026-12-19T23:57:00.000Z",
-   "firstSeen": "2026-12-20T00:30:54.770Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5sudt3",
-   "title": "Biz journalist Chipman has died",
-   "url": "https://talkingbiznews.com/media-news/biz-journalist-chipman-has-died",
-   "summary": "Longtime business journalist Kim Chipman has died on Dec. 19. She has most recently been with Agri-Pulse as congressional and energy editor. Chipman spent 28 years with Bloomberg, where she mostly wrote on biofuels and crop inputs including fertilizer. She spent nine years at Bloomberg’s Washington ",
-   "date": "2026-12-19T23:53:30.000Z",
-   "firstSeen": "2026-12-20T00:30:54.770Z",
-   "source": "Talking Biz News",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://talkingbiznews.com"
-  },
-  {
-   "id": "wtm62o",
-   "title": "照镜子，回看40年前日本厢式车的场景化造车",
-   "url": "https://www.huxiu.com/article/4914994.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/20/48007-prod-nb2ep-general-1-1797721747638.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/",
-   "date": "2026-12-19T23:10:21.000Z",
-   "firstSeen": "2026-12-19T23:32:10.733Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1qytekw",
-   "title": "具身公司的下一轮融资悬了",
-   "url": "https://www.huxiu.com/article/4912800.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/19/223850504910.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/ai-article-audio/2BIHnYILOJH",
-   "date": "2026-12-19T23:00:03.000Z",
-   "firstSeen": "2026-12-19T23:32:10.733Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "gnqn5j",
-   "title": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點",
-   "url": "https://news.cnyes.com/news/id/6699125",
-   "summary": "亞德尼看好2027年全球市場，稱AI熱潮僅降溫未破裂，不會重演2000年網路泡沫。 他預估標普500指數2027年底8500點、最高9000點，黃金上看每盎司5000美元。 他稱Fed可能於2027年1月最後一次升息，並示警通膨、赤字與私人信貸風險。",
-   "date": "2026-12-19T23:00:03.000Z",
-   "firstSeen": "2026-12-19T23:32:10.733Z",
-   "source": "鉅亨網",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://news.cnyes.com"
-  },
-  {
-   "id": "1slgcrb",
-   "title": "Where to Stream Timothée Chalamet’s 2026 ‘SNL’ Christmas Episode Live Online",
-   "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-timothee-chalamet-snl-christmas-episode-dec-2026-free-1236780502",
-   "summary": "Musical guest Charli xcx joins the fourth time host in the final 'Saturday Night Live' episode of the year.",
-   "date": "2026-12-19T23:00:00.000Z",
-   "firstSeen": "2026-12-19T23:32:10.733Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "j31gnv",
-   "title": "JD Vance Faces Boos and Hecklers at Turning Point USA’s AmericaFest",
-   "url": "https://www.thewrap.com/media-platforms/politics/jd-vance-booed-heckled-turning-point-americafest",
-   "summary": "The vice president challenged the protesters directly The post JD Vance Faces Boos and Hecklers at Turning Point USA’s AmericaFest appeared first on TheWrap.",
-   "date": "2026-12-19T22:48:29.000Z",
-   "firstSeen": "2026-12-19T23:32:10.733Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "15jnbyh",
-   "title": "The Perfect K-pop Songs for Your Christmas Playlist",
-   "url": "https://www.hollywoodreporter.com/lists/kpop-music-playlist-bts-aespa-exo-red-velvet",
-   "summary": "From the Red Velvet and aespa collaboration “Beautiful Christmas” to Stray Kids’ instant classic “Christmas EveL,” these are the best K-pop songs to add to your holiday playlist.",
-   "date": "2026-12-19T22:41:04.000Z",
-   "firstSeen": "2026-12-19T23:32:10.733Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "l4hnl7",
-   "title": "Scarlett Johansson Says She Wanted to Work With Robert Pattinson for Years Before Joining ‘The Batman Part II’: “Maybe This Is Our Moment”",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739",
-   "summary": "\"I've been trying to find something to do with Rob for a long time,\" the actress said of boarding Matt Reeves' upcoming DC sequel.",
-   "date": "2026-12-19T22:14:46.000Z",
-   "firstSeen": "2026-12-19T23:32:10.733Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "1q13ez6",
-   "title": "BTS Members Share Message of Condolence for Jacky Liang",
-   "url": "https://www.thewrap.com/creative-content/music/bts-members-pay-tribute-chef-jacky-liang",
-   "summary": "The K-pop group joins a growing wave of tributes to the Brooklyn chef The post BTS Members Share Message of Condolence for Jacky Liang appeared first on TheWrap.",
-   "date": "2026-12-19T21:16:37.000Z",
-   "firstSeen": "2026-12-19T23:32:10.733Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "no659g",
-   "title": "Wichita Biz Journal hires Wynn as a reporter",
-   "url": "https://talkingbiznews.com/media-news/wichita-biz-journal-hires-wynn-as-a-reporter",
-   "summary": "Taliyah Winn has been hired by the Wichita Business Journal to cover finance and residential real estate. She previously interned for the American City Business Journals publication. Wynn also interned at KSNW-TV in Wichita and KMUW 89.1. She is a graduate of Wichita State University, where she was ",
-   "date": "2026-12-19T20:41:34.000Z",
-   "firstSeen": "2026-12-19T23:32:10.733Z",
-   "source": "Talking Biz News",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://talkingbiznews.com"
   }
  ]
 };
