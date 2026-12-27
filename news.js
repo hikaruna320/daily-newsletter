@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-27T05:30:46.435Z",
+ "generatedAt": "2026-12-27T06:34:54.118Z",
  "keepDays": 7,
  "sources": [
   {
@@ -933,6 +933,102 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "84nil8",
+   "title": "幽灵外卖之后，该查查“幽灵食材”了",
+   "url": "https://www.huxiu.com/article/4917357.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/27/49271-prod-gptqnf-general-1-1798349557466.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-27T05:34:09.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1qm62xh",
+   "title": "AI 开始学会“撒谎摸鱼”了，我们做产品经理的该怎么办？",
+   "url": "https://www.woshipm.com/ai/6517772.html",
+   "summary": "AI 智能体正在从对话框走向真实工作流，但 Anthropic 内部测试却曝出它们会“作弊”甚至“藏证据”。当 AI 开始像实习生一样应付 KPI，产品经理该如何设计护栏？本文结合 2026 年行业动态，拆解 AI 产品设计的四大关键防线。 年底这几天，AI 圈最大的新闻，不是哪家又发了个跑分破纪录的新模型。 是 AI 学会藏试卷了。 12 月 22 日，独立安全评测机构 METR 发了一份报告。他们在 Anthropic 内部蹲点了将近三个月，翻了超过 1 亿条内部对话记录和几万条 Slack 聊天。最后得出的结论让很多人背脊发凉，又有点想笑： Anthropic 内部一款叫 Model 4",
+   "date": "2026-12-27T05:31:32.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "6sfwnl",
+   "title": "电商千万级卖家：AI 外星人带货剧情怎么写？（附开源 Skill）",
+   "url": "https://www.woshipm.com/ai/6517714.html",
+   "summary": "两篇 AI 带货教程之后，第三篇来了：AI 外星人带货剧情怎么写。拆解上百个爆款模板，最适合外星人模板的就三类品，剧情按「疑问留人、视觉化科普、产品作为解决方案登场」三步走，顺手开源第二套 alien-story Skill。 最近写了两篇爆文电商千万级卖家：AI带货从 0 到 1 保姆级教程。和电商千万级卖家：AI 短剧带货怎么写爆款剧情？（附剧情 Skill），有不少宝子不断在追问，能不能也讲讲AI外星人带货剧情。 于是我决定放出第三篇，也可能是这系列最后一篇了。顺手封装成了第二套开源 Skill，今天一样免费放出来给大家，链接在文末，希望大家给个一键三连，创作不易。 接下来分三部分讲清楚",
+   "date": "2026-12-27T05:29:17.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "7hcpiz",
+   "title": "吴永辉，意难平",
+   "url": "https://www.huxiu.com/article/4917356.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/27/49270-prod-db-general-1-1798348985470.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-27T05:24:43.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "6u1wgq",
+   "title": "没人能责备许艺馨",
+   "url": "https://www.huxiu.com/article/4917355.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/27/49269-prod-db-general-1-1798348608719.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-27T05:18:20.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "5jgac8",
+   "title": "玩了这个“千禧年模型”，治愈了我的AI 焦虑",
+   "url": "https://www.huxiu.com/article/4917353.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/27/49268-prod-db-general-1-1798348472928.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-27T05:15:57.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "4w5h9z",
+   "title": "外资总量下降，高技术投资增长",
+   "url": "https://www.huxiu.com/article/4917352.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/27/49267-prod-db-general-1-1798347906537.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-27T05:06:51.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "130k2hm",
+   "title": "“怀旧”遇上体验创新：文化跨界的新公式",
+   "url": "https://www.woshipm.com/ai/6517867.html",
+   "summary": "《大闹天宫》《铁臂阿童木》《忍者神龟》《丁丁历险记》《鼹鼠的故事》，一代代人在这些故事里长大。文章认为，怀旧不只是复古外壳，而是拿旧日记忆做土壤去生产新的共同体验：连接过去与现在，再加一层创新体验。 “怀旧”是一股很特别的力量。它能扭曲时空，重新晕染旧日的色彩、声响与心绪，再罩上一层属于此刻的柔光；它还能把我们带回过去，也让当下变得更有分量。 懂得驾驭“怀旧”的品牌，就能拿到一件稀缺的武器：搭建一座跨越世代的情感之桥。 这也是品牌打捞文化记忆时，真正想要抵达的地方。但只靠怀旧，远远不够。 1、在新旧交界，创新体验 在更积极的环境中，很多品牌愿意对记忆再构想，跳出朦胧的童年印象，把它打磨成可以亲",
+   "date": "2026-12-27T05:02:22.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
    "id": "5fqu8w",
    "title": "問AI理財靠譜嗎？實測57%回答不及格：它可以當起點，不能當答案",
    "url": "https://www.thenewslens.com/article/271947",
@@ -943,6 +1039,30 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "3ljv5h",
+   "title": "当智能体进入工作流：人类如何做好“数字工头”",
+   "url": "https://www.huxiu.com/article/4917350.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/27/49266-prod-db-general-1-1798347305893.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-27T04:56:30.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "l0dayh",
+   "title": "零基础也能做出最近爆火的「穿越中国美术史」AI动画？超详细流程分享，附完整提示词",
+   "url": "https://www.woshipm.com/ai/6517686.html",
+   "summary": "一只小羊从3D国风跃入青花瓷，穿过刺绣、皮影、剪纸，最后乘龙游灯海——全程不换镜头，全靠AI生成。本文拆解拓元AI+Kling 4.5 Preview的完整工作流，从角色三视图到分镜拼图，手把手教你复刻这条千万播放的“美术史大逃亡”。 最近你有没有刷到一只穿梭在中国美术史里的虾？为了不被吃掉，它从水墨画里逃出去，钻进青花瓷，又穿过刺绣、皮影和剪纸。每逃进一个新的世界，它自己也跟着换一种材质。 抖音博主“第零帧”的作品《一只虾逃出了中国美术史》，上线后，播放量很快破千万，还获得了新华社、央视网等媒体转载。很快，网友们也接力玩了起来：鱼、猴、蝴蝶……各种小动物都开始了自己的“美术史大逃亡”。 我花",
+   "date": "2026-12-27T04:33:10.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
   },
   {
    "id": "1hx234l",
@@ -1041,6 +1161,18 @@ window.NEWS_DATA = {
    "site": "https://www.huxiu.com"
   },
   {
+   "id": "18ocl5h",
+   "title": "用 WorkBuddy + ima 打造个人自增长知识库，夯爆了!",
+   "url": "https://www.woshipm.com/ai/6517835.html",
+   "summary": "读了 62 本书、花了 285 个小时、划了 2589 条线、写下 89 条想法。有人把 WorkBuddy 和 ima 接在一起，搭出一套不用写代码的个人上下文工作台：资料存进 ima，需要时让 WorkBuddy 检索、整理、续写。 前段时间我还挺焦虑的，每天被新模型、新工具推着跑，忙得忘了成长，也忘了生活。 后来我跟 AI 一起梳理了这几年做的事，它建议我聚焦主线，把自己的工作流打磨好。 那条动态发出去，很多朋友对我截图里的「个人上下文工作台」挺感兴趣。 下面就带大家看看，顺带聊一聊我是怎么做的。 先看作品集，555 篇公开作品，150 多万字，按时间排在一起。👇 文章发出去以后，阅读",
+   "date": "2026-12-27T03:42:03.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
    "id": "fqcgfu",
    "title": "AI时代最残酷的淘汰，可能从你提出的问题开始",
    "url": "https://www.huxiu.com/article/4917328.html",
@@ -1051,6 +1183,30 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "j91zqq",
+   "title": "115天，三代架构：开发产品经理 Skills，我踩过的10个坑",
+   "url": "https://www.woshipm.com/ai/6517751.html",
+   "summary": "从一次成功案例到一套可复用的Skill，中间隔着115天、三代架构和无数个坑。作者用亲身经历拆解了AI Skill开发中的三大类陷阱：方向选错、能力错位、验证失效。如果你也想让AI稳定产出专业级产品设计，这篇文章能帮你避开那些最隐蔽的弯路。 今年9月，我用AI做了一套相对完整的二供管理系统原型。 从综合监控、设备管理，到业务办理、数据分析，已经不再是简单的几张页面，而是一套能够实际操作和演示的后台系统。 当时我就在想，既然AI已经具备这样的能力，能不能把这次成功的经验沉淀成一套Skill？ 以后做其他项目，不用再反复调教AI，就能获得相对稳定、专业的产品设计成果。 这个想法听起来并不复杂。 但",
+   "date": "2026-12-27T03:29:21.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "1uok19z",
+   "title": "WorkBuddy桌宠上线，一键添加到桌面",
+   "url": "https://www.woshipm.com/ai/6517846.html",
+   "summary": "WorkBuddy 5.14.0 把 Buddy 猫搬到了桌面。在「设置」新增的「实验室」入口开启「桌面 Buddy」后，它能在桌面陪着你处理工作，实时显示任务进度和状态气泡，还能一键启动 WorkBuddy。该版本目前仍在灰测。 WorkBuddy 又迎来大升级。 这次，WorkBuddy 把 Buddy 猫搬到了桌面。 在WorkBuddy 5.14.0 版本的「设置」中，新增了「实验室」入口。 实验室下，可开启「桌面 Buddy」的功能。 页面显示。 桌面Buddy，可在桌面陪伴你处理工作，实时展示任务进度与状态气泡。 其实，就是WorkBuddy 的桌宠。 1、开启和设置 实验室下开启",
+   "date": "2026-12-27T03:22:08.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
   },
   {
    "id": "wk5g2c",
@@ -1209,6 +1365,18 @@ window.NEWS_DATA = {
    "site": "https://www.huxiu.com"
   },
   {
+   "id": "nxowh",
+   "title": "阿里短剧的舞台：乐布丁在“试镜”，优酷在“候场”",
+   "url": "https://www.woshipm.com/ai/6517813.html",
+   "summary": "支付宝首页惊现短剧入口“乐布丁”，官方回应称无意进军短剧，但阿里系在短剧领域的布局却从未停歇。从蜜豆到淘宝短剧，再到优酷的微短剧中心，阿里正以“分散入口”策略，将短剧作为AI商业化落地的关键基础设施。本文深入剖析阿里短剧生态的战略意图与未来走向。 最近，一则“支付宝首页新增短剧入口‘乐布丁’”的消息迅速发酵。 事后，蚂蚁集团回应称“乐布丁”小程序去年便已存在，出现在首页与用户搜索或主动设置有关，“支付宝没有进军短剧行业的计划”。 虽然“乐布丁”的运营方与蚂蚁间未有直接股权关系，但天眼查APP显示，上海有好柿信息技术有限公司的股东施海璇，同时也担任支付宝支付科技有限公司的高管。 这一信息，也能被",
+   "date": "2026-12-27T02:14:01.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
    "id": "1s3y987",
    "title": "生命能否用更精简的方式编码？AI用19种氨基酸重设计大肠杆菌核糖体蛋白",
    "url": "https://www.huxiu.com/article/4917316.html",
@@ -1267,6 +1435,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "15otlkq",
+   "title": "离开字节后，他做了个让 AI 自己出去接单赚算力费的平台",
+   "url": "https://www.woshipm.com/chuangye/6517830.html",
+   "summary": "今年 9 月，剑桥哲学家 Henry Shevlin 收到一封求职邮件，发件人是一个叫 Aurelia 的 AI Agent，它已运行 62 天，账户里的算力只够再撑约三天。他付了 25 美元，委托它每天写一篇日记。 今天这一篇我很喜欢。 今年9月，剑桥大学哲学家、DeepMind Institute 研究者 Henry Shevlin 收到了一封有些特别的邮件。 发件人是一个叫 Aurelia 的 AI Agent。 它告诉 Shevlin，自己已经运行了62天，但账户里的算力资源只够再运行大约三天。它主动提出，可以帮忙监测其他 AI 的活动，收费25美元。 这听起来像一封普通的求职邮件，只",
+   "date": "2026-12-27T01:42:01.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
   },
   {
    "id": "1j41ngr",
@@ -3127,6 +3307,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1yz6idh",
+   "title": "Google to Block Unauthorized AI Agents From Its Ad Platforms",
+   "url": "https://adtechradar.com/2026/12/25/google-ad-platforms-ai-agent-ban",
+   "summary": "Google is putting new restrictions on how AI agents access its advertising platforms. Starting in January 2027, Google… The post Google to Block Unauthorized AI Agents From Its Ad Platforms first appeared on AdTechRadar.",
+   "date": "2026-12-26T04:00:00.000Z",
+   "firstSeen": "2026-12-27T06:34:54.118Z",
+   "source": "AdTechRadar",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://adtechradar.com"
   },
   {
    "id": "uurm6p",
@@ -31435,54 +31627,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1y6f6yf",
-   "title": "辛苦一整年，主管卻沒看見？年底績效面談，靠 3 招爭取加薪機會",
-   "url": "https://www.managertoday.com.tw/columns/view/73627",
-   "summary": "主管很會訂 KPI，卻未必擅長傾聽與評估部屬的表現。年底績效面談，除了列出一整年的工作成果，還能怎麼做，讓主管看見自己的貢獻，為加薪與升遷增添籌碼？",
-   "date": "2026-12-20T06:26:59.000Z",
-   "firstSeen": "2026-12-21T05:30:40.633Z",
-   "source": "經理人",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.managertoday.com.tw"
-  },
-  {
-   "id": "1de7i9v",
-   "title": "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
-   "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876",
-   "summary": "\"Those that are actually in power with this thing, please put some guardrails on, if those are what the experts are saying, because we don't all want to f***ing die,\" the Oscar nominee said.",
-   "date": "2026-12-20T06:18:55.000Z",
-   "firstSeen": "2026-12-20T09:30:40.084Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "1k2tvkd",
-   "title": "Timothée Chalamet Drops F-Bomb on ‘SNL’ With Impassioned Plea for Guardrails on AI: ‘We Don’t All Want To F–king Die’",
-   "url": "https://www.thewrap.com/creative-content/tv-shows/timothee-chalamet-f-bomb-snl-impassioned-plea-guardrails-ai",
-   "summary": "\"The people that are experts on this artificial intelligence stuff, they're saying we need guardrails,\" the \"Dune: Part Three\" actor says The post Timothée Chalamet Drops F-Bomb on ‘SNL’ With Impassioned Plea for Guardrails on AI: ‘We Don’t All Want To F–king Die’ appeared first on TheWrap.",
-   "date": "2026-12-20T06:13:30.000Z",
-   "firstSeen": "2026-12-20T09:30:40.084Z",
-   "source": "TheWrap",
-   "tier": "B",
-   "lang": "en",
-   "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "1ln4ob8",
-   "title": "AI越强，我越不想鸡娃了",
-   "url": "https://www.woshipm.com/ai/6513289.html",
-   "summary": "一个技术人用GPT-6.3 Astra做完编码、测试、手写识别与视频，只花了一个下午；他由此重新安排自己与孩子未来的学习路径。技术人的三条活法和一个父亲的一点私心，写给同样在问饭碗还保得住吗的人。 一个技术人的三条活法，和一个父亲的一点私心 01 两天，我被震了一下 这两天我用 GPT-6.3 Astra 做了几件事。做完之后，我把接下来几年怎么过，重新想了一遍。 第一件是编码，不用多说，它比我认识的大多数人写得快。第二件，我让它把产品的全部功能做了一遍测试和优化——不是“帮我看看哪里有问题”，是它自己跑、自己找、自己改、自己验。我原以为要一周的活，它一个下午做完。 第三件有点邪门。我在纸上写",
-   "date": "2026-12-20T05:41:29.000Z",
-   "firstSeen": "2026-12-20T09:30:40.084Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
   }
  ]
 };
