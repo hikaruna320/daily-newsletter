@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-27T00:03:47.892Z",
+ "generatedAt": "2026-12-27T00:30:59.289Z",
  "keepDays": 7,
  "sources": [
   {
@@ -169,9 +169,9 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "feed": "https://mashdigi.com/feed/",
-   "ok": true,
-   "error": null,
-   "count": 10
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "鉅亨網",
@@ -358,9 +358,9 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "feed": "https://voices.media/feed/",
-   "ok": true,
-   "error": null,
-   "count": 30
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "LatAm Journalism Review",
@@ -932,6 +932,30 @@ window.NEWS_DATA = {
   }
  ],
  "items": [
+  {
+   "id": "1kkfcn3",
+   "title": "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
+   "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-hbo-series-reviews-roundup-critics-1236784074",
+   "summary": "The first two episodes of HBO's adaptation of J.K. Rowling's books premiered on Christmas Day, with Dominic McLaughlin, Arabella Stanton and Alastair Stout taking over the roles of Harry, Hermione and Ron.",
+   "date": "2026-12-27T00:19:21.000Z",
+   "firstSeen": "2026-12-27T00:30:59.289Z",
+   "source": "The Hollywood Reporter",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "1c8d8fh",
+   "title": "Luca Guadagnino Says AI Could Replace Filmmakers: ‘Like Every Technology, it Can Only Become Better’",
+   "url": "https://www.thewrap.com/creative-content/movies/luca-guadagnino-ai-replace-filmmakers",
+   "summary": "The \"Artificial\" director though remains optimistic about the future of filmmaking The post Luca Guadagnino Says AI Could Replace Filmmakers: ‘Like Every Technology, it Can Only Become Better’ appeared first on TheWrap.",
+   "date": "2026-12-27T00:08:40.000Z",
+   "firstSeen": "2026-12-27T00:30:59.289Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
   {
    "id": "5fqu72",
    "title": "從天災延伸到戰時：借鏡日、美、瑞典經驗，台灣防災士培訓該如何升級？",
@@ -18036,7 +18060,7 @@ window.NEWS_DATA = {
    "id": "1qundqk",
    "title": "Meta adds more data to help connect ads to conversions",
    "url": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665",
-   "summary": "<p>A new option is designed to match ad response events to individual customers across an extended timeframe.</p>",
+   "summary": "<p>A new feature is designed to match ad response events to individual customers across an extended time frame.</p>",
    "date": "2026-12-22T22:05:57.000Z",
    "firstSeen": "2026-12-23T02:55:53.467Z",
    "source": "Social Media Today",
@@ -18132,7 +18156,7 @@ window.NEWS_DATA = {
    "id": "1eec17i",
    "title": "Snapchat shares insights into its gaming promotions",
    "url": "https://www.socialmediatoday.com/news/snapchat-shares-insights-into-its-gaming-promotions/886660",
-   "summary": "<p>The app has an active gaming community that is 2.3 times more likely than non-app users to game for social connection, per a new report.</p> <p>&nbsp;</p>",
+   "summary": "<p>The app has an active gaming community that is 2.3 times more likely than non-app users to game for social connection, per a new report.</p>",
    "date": "2026-12-22T21:30:25.000Z",
    "firstSeen": "2026-12-23T02:55:53.467Z",
    "source": "Social Media Today",
@@ -18178,9 +18202,9 @@ window.NEWS_DATA = {
   },
   {
    "id": "28sc54",
-   "title": "Meta introduces whitepaper series exploring AI for marketers",
+   "title": "Meta introduces white paper series exploring AI for marketers",
    "url": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654",
-   "summary": "<p>The first publication takes a measured approach to effectively using artificial technology in combination with human expertise.</p>",
+   "summary": "<p>The first paper in the &ldquo;From Output to Outcome&rdquo; series&nbsp;looks&nbsp;at Meta&rsquo;s approach to artificial intelligence development as it relates to marketing science.</p>",
    "date": "2026-12-22T21:22:25.000Z",
    "firstSeen": "2026-12-23T02:55:53.467Z",
    "source": "Social Media Today",
@@ -31555,30 +31579,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "en",
    "site": "https://www.thewrap.com"
-  },
-  {
-   "id": "vpubv1",
-   "title": "Caleb Hearon Urges Studios to “Stop Paying People $25 Million” Per Movie: Actors Can Counter High Offers by Saying “Pay Me Less and the Crew Better”",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/caleb-hearon-stop-paying-actors-25-million-crew-pay-better-1236780789",
-   "summary": "The actor-comedian is calling out the \"psychotic paychecks\" some actors are being offered while crew members \"get no backend.\"",
-   "date": "2026-12-20T00:20:41.000Z",
-   "firstSeen": "2026-12-20T00:30:54.770Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "y47s76",
-   "title": "年收入38亿的基层医疗明星企业，被6.3亿元对赌债务困住",
-   "url": "https://www.huxiu.com/article/4914996.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/20/48008-prod-gptqnf-general-1-1797725213647.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-20T00:08:37.000Z",
-   "firstSeen": "2026-12-20T05:30:51.977Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
   }
  ]
 };
