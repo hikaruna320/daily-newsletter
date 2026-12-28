@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-28T00:16:56.132Z",
+ "generatedAt": "2026-12-28T00:30:41.639Z",
  "keepDays": 7,
  "sources": [
   {
@@ -31651,54 +31651,6 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "m8kycz",
-   "title": "一汽奥迪没有月销过5000辆的车型了",
-   "url": "https://www.huxiu.com/article/4915152.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/21/48105-prod-gptqnf-general-1-1797812834986.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-21T00:28:43.000Z",
-   "firstSeen": "2026-12-21T05:30:40.633Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "lla5aq",
-   "title": "软件行业最难的一年，马上来了",
-   "url": "https://www.huxiu.com/article/4915151.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/21/48104-prod-gptqnf-general-1-1797812583496.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-21T00:25:19.000Z",
-   "firstSeen": "2026-12-21T05:30:40.633Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "kxzc8h",
-   "title": "冯仑：雇一堆聪明脑袋对付自己，何必呢",
-   "url": "https://www.huxiu.com/article/4915150.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/21/48103-prod-db-general-1-1797812562472.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=",
-   "date": "2026-12-21T00:24:04.000Z",
-   "firstSeen": "2026-12-21T00:30:41.142Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "5eryqh",
-   "title": "得州承接先进芯片制造潮，新集群的机遇与挑战并存",
-   "url": "https://www.huxiu.com/article/4915149.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/21/48102-prod-nb2ep-general-1-1797812419456.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/",
-   "date": "2026-12-21T00:22:21.000Z",
-   "firstSeen": "2026-12-21T00:30:41.142Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
   }
  ]
 };
