@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-31T09:30:41.574Z",
+ "generatedAt": "2026-12-31T09:52:02.691Z",
  "keepDays": 7,
  "sources": [
   {
@@ -180,7 +180,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 9
+   "count": 24
   },
   {
    "name": "woshipm",
@@ -933,11 +933,35 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "1fsxe1b",
+   "title": "Snapchat's parent company to make changes to the platform as part of a settlement",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6096234/snapchats-parent-company-to-make-changes-to-the-platform-as-part-of-a-settlement",
+   "summary": "The company behind Snapchat will make changes to protect teens on its platform as a part of a settlement that could reach $500 million.",
+   "date": "2026-12-31T09:48:15.000Z",
+   "firstSeen": "2026-12-31T09:52:02.691Z",
+   "source": "NPR",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.npr.org"
+  },
+  {
+   "id": "1au7su",
+   "title": "Maryland governor discusses call from 5 Democratic governors for AI safety regulation",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6096212/maryland-governor-discusses-call-from-5-democratic-governors-for-ai-safety-regulation",
+   "summary": "NPR's A Martínez speaks to Maryland Gov. Wes Moore on what he, and four other Democratic governors, want for AI safety regulation.",
+   "date": "2026-12-31T09:47:34.000Z",
+   "firstSeen": "2026-12-31T09:52:02.691Z",
+   "source": "NPR",
+   "tier": "C",
+   "lang": "en",
+   "site": "https://www.npr.org"
+  },
+  {
    "id": "1op74tn",
    "title": "日收 10 萬、多翻 2 輪！貴族世家、酸菜魚如何靠「一人食」搶攻離峰商機？",
    "url": "https://www.managertoday.com.tw/articles/view/73508",
    "summary": "鴛鴦鍋、酸菜魚也能一個人吃！獨自用餐的人愈來愈多，聚餐型餐廳紛紛搶進一人食市場，他們如何摸透單人客的消費心理，讓離峰時段翻 1～2 輪桌？",
-   "date": "2026-12-31T09:19:58.000Z",
+   "date": "2026-12-31T09:25:38.000Z",
    "firstSeen": "2026-12-31T09:30:41.574Z",
    "source": "經理人",
    "tier": "C",
@@ -993,6 +1017,18 @@ window.NEWS_DATA = {
    "site": "https://www.managertoday.com.tw"
   },
   {
+   "id": "d2669u",
+   "title": "2027 AI Best Ideas：奇点前夜的24条预测",
+   "url": "https://www.huxiu.com/article/4918857.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/50074-prod-db-general-1-1798707941527.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-31T09:07:01.000Z",
+   "firstSeen": "2026-12-31T09:52:02.691Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "1bytsx2",
    "title": "2026弗兰克年度AI大总结：Mossdive是最好的注脚",
    "url": "https://www.woshipm.com/ai/6520601.html",
@@ -1039,6 +1075,18 @@ window.NEWS_DATA = {
    "tier": "A",
    "lang": "zh-TW",
    "site": "https://www.bnext.com.tw"
+  },
+  {
+   "id": "b49r33",
+   "title": "健身房一年少了2.3万家，美团为何还要入局？",
+   "url": "https://www.huxiu.com/article/4918854.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/50073-prod-nb2ep-general-1-1798707757660.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/",
+   "date": "2026-12-31T09:04:14.000Z",
+   "firstSeen": "2026-12-31T09:52:02.691Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "7aghz6",
@@ -1089,6 +1137,42 @@ window.NEWS_DATA = {
    "site": "https://www.thenewslens.com"
   },
   {
+   "id": "1s0z7b7",
+   "title": "亚马逊美国站对中国内地卖家限定投保通道：将“保单要合规”变成“保单要从我这里买”",
+   "url": "https://www.huxiu.com/article/4918849.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/50072-prod-gptqnf-general-1-1798707376157.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-31T08:57:47.000Z",
+   "firstSeen": "2026-12-31T09:52:02.691Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1rdoe8y",
+   "title": "过山车·科技股·救市一一2026中国股市盘点",
+   "url": "https://www.huxiu.com/article/4918848.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/50071-prod-db-general-1-1798707315520.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-31T08:56:40.000Z",
+   "firstSeen": "2026-12-31T09:52:02.691Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1osh5zy",
+   "title": "中国芯，没有退路了",
+   "url": "https://www.huxiu.com/article/4918844.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/50069-prod-gptqnf-general-1-1798706784431.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-31T08:47:50.000Z",
+   "firstSeen": "2026-12-31T09:52:02.691Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "1pcgi1l",
    "title": "天价「泡水事故车」！舒马赫亲选的 32 岁绝版布加迪即将上拍，估价超 5000 万",
    "url": "https://www.ifanr.com/1705841",
@@ -1099,6 +1183,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.ifanr.com/"
+  },
+  {
+   "id": "fy6cpp",
+   "title": "阿莫迪防住了黑客，用户却在防着阿莫迪",
+   "url": "https://www.huxiu.com/article/4918753.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/31/163443712667.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/ai-article-audio/7T8yk2Hydci",
+   "date": "2026-12-31T08:37:02.000Z",
+   "firstSeen": "2026-12-31T09:52:02.691Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "1rrgm5s",
@@ -1125,6 +1221,42 @@ window.NEWS_DATA = {
    "site": "https://www.managertoday.com.tw"
   },
   {
+   "id": "15dgy4g",
+   "title": "比特币大涨，近12万人爆仓",
+   "url": "https://www.huxiu.com/article/4918837.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/50065-prod-gptqnf-general-1-1798705393299.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-31T08:24:30.000Z",
+   "firstSeen": "2026-12-31T09:52:02.691Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "142vbzy",
+   "title": "Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》",
+   "url": "https://www.huxiu.com/article/4918835.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/50063-prod-gptqnf-general-1-1798705045717.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-31T08:18:48.000Z",
+   "firstSeen": "2026-12-31T09:52:02.691Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "13fkixp",
+   "title": "生物医药2026：繁荣背后的温差",
+   "url": "https://www.huxiu.com/article/4918834.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/50062-prod-db-general-1-1798704961440.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-31T08:17:16.000Z",
+   "firstSeen": "2026-12-31T09:52:02.691Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "h577u5",
    "title": "美晶片法生效擋AI伺服器出口？龔明鑫親曝對台廠影響有限「關鍵」原因",
    "url": "https://news.cnyes.com/news/id/6710329",
@@ -1135,6 +1267,18 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "11ho3qy",
+   "title": "2026，谁还在消费者雷区上反复横跳？",
+   "url": "https://www.huxiu.com/article/4918831.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/50061-prod-db-general-1-1798704810563.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-31T08:14:59.000Z",
+   "firstSeen": "2026-12-31T09:52:02.691Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "lb5x6p",
@@ -28663,114 +28807,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.ifanr.com/"
-  },
-  {
-   "id": "1nd789p",
-   "title": "昔日“步行街之王”，股价只剩6毛钱了",
-   "url": "https://www.huxiu.com/article/4916638.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/24/48882-prod-gptqnf-general-1-1798105558114.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-24T09:48:12.000Z",
-   "firstSeen": "2026-12-24T17:26:58.925Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "10kpqro",
-   "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
-   "summary": "Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
-   "date": "2026-12-24T09:47:59.000Z",
-   "firstSeen": "2026-12-24T17:26:58.925Z",
-   "source": "NPR",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.npr.org"
-  },
-  {
-   "id": "5fqu8s",
-   "title": "以色列新總理艾森科特首會面川普：雖不急著打伊朗，撤軍敘利亞、美國軍援卻各說各話",
-   "url": "https://www.thenewslens.com/article/271943",
-   "summary": "美國總統川普與以色列總理艾森科特首次會晤。雙方就伊朗議題達成戰略共識，惟於敘利亞撤軍與美國軍援等議題上，公開表述存在分歧，顯示合作關係仍待協調。",
-   "date": "2026-12-24T09:47:00.000Z",
-   "firstSeen": "2026-12-24T17:26:58.925Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "1m2lm57",
-   "title": "人形机器人重回“C”位，资金砸向这些环节",
-   "url": "https://www.huxiu.com/article/4916636.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/24/48880-prod-db-general-1-1798105290528.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-24T09:43:33.000Z",
-   "firstSeen": "2026-12-24T17:26:58.925Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1ks000p",
-   "title": "全球“吸引力版图”正在改写：Z世代眼中的中国，变了",
-   "url": "https://www.huxiu.com/article/4916634.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/24/48879-prod-db-general-1-1798105197707.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-24T09:41:22.000Z",
-   "firstSeen": "2026-12-24T17:26:58.925Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1i6srrp",
-   "title": "香港的大钱，又支棱起来了",
-   "url": "https://www.huxiu.com/article/4916630.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/24/48878-prod-db-general-1-1798105000817.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-24T09:38:35.000Z",
-   "firstSeen": "2026-12-24T17:26:58.925Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "devwty",
-   "title": "晚风",
-   "url": "https://www.huxiu.com/article/4916613.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/24/5875-prod-db-general-1-1798103943737.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/a",
-   "date": "2026-12-24T09:38:22.000Z",
-   "firstSeen": "2026-12-24T17:26:58.925Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "12nle9p",
-   "title": "日本拟对“日本威士忌”正式立法，“伪日威”空间将进一步被压缩",
-   "url": "https://www.huxiu.com/article/4916629.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/24/48877-prod-nb2ep-general-1-1798104925160.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/",
-   "date": "2026-12-24T09:38:05.000Z",
-   "firstSeen": "2026-12-24T17:26:58.925Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "10poz2y",
-   "title": "Transformer核心贡献者离开OpenAI，曾领导研发o1",
-   "url": "https://www.huxiu.com/article/4916626.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/24/48876-prod-db-general-1-1798104764831.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-24T09:34:13.000Z",
-   "firstSeen": "2026-12-24T17:26:58.925Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
   }
  ]
 };
