@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-31T00:30:47.534Z",
+ "generatedAt": "2026-12-31T01:19:25.401Z",
  "keepDays": 7,
  "sources": [
   {
@@ -169,9 +169,9 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "feed": "https://mashdigi.com/feed/",
-   "ok": true,
-   "error": null,
-   "count": 10
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "鉅亨網",
@@ -180,7 +180,7 @@ window.NEWS_DATA = {
    "feed": "https://news.cnyes.com/rss/v1/news/category/headline",
    "ok": true,
    "error": null,
-   "count": 20
+   "count": 22
   },
   {
    "name": "woshipm",
@@ -358,9 +358,9 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "feed": "https://voices.media/feed/",
-   "ok": true,
-   "error": null,
-   "count": 30
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "LatAm Journalism Review",
@@ -933,6 +933,186 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "mpzdj2",
+   "title": "2026年度AI 疯话集合：人的幻觉远超AI 幻觉",
+   "url": "https://www.huxiu.com/article/4918655.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/49972-prod-gptqnf-general-1-1798679209991.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__",
+   "date": "2026-12-31T01:08:20.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "lfdrek",
+   "title": "Agent 能点按钮，为什么企业还是不敢为“结果”买单？",
+   "url": "https://www.huxiu.com/article/4918653.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/49970-prod-db-general-1-1798679061631.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s/3Rm1wM",
+   "date": "2026-12-31T01:06:11.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "ks2ycb",
+   "title": "一说“宁可信其有”，就走上了愚昧之路",
+   "url": "https://www.huxiu.com/article/4918652.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/49969-prod-db-general-1-1798678763168.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-31T01:01:42.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "h4ouj5",
+   "title": "2026 AI造富大洗牌：馬斯克身價暴增3210億美元 甲骨文艾里森慘失872億美元",
+   "url": "https://news.cnyes.com/news/id/6709820",
+   "summary": "馬斯克身價年增50%至9,660億美元，主因SpaceX IPO後估值升至約2.1兆美元；貝佐斯也增50%至3,810億美元 艾里森因甲骨文借錢擴建資料中心、營收未跟上，股價年跌逾52%，身價少872億美元至1,620億美元",
+   "date": "2026-12-31T01:00:08.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1edzcbf",
+   "title": "AI 作弊攻防战：我们到底在防什么？",
+   "url": "https://www.huxiu.com/article/4918634.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/49954-prod-gptqnf-general-1-1798675418653.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-31T00:55:00.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "2noclb",
+   "title": "华为2027新年致辞解读：营收破万亿之后的路要怎么走？",
+   "url": "https://www.huxiu.com/article/4918647.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/49965-prod-db-general-1-1798678276580.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-31T00:53:03.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "20djj2",
+   "title": "2026年，没有网红城市",
+   "url": "https://www.huxiu.com/article/4918646.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/49964-prod-gptqnf-general-1-1798677449691.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-31T00:39:15.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1x5or4o",
+   "title": "谈谈职场霸凌",
+   "url": "https://www.huxiu.com/article/4918640.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/31/082156093504.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><p><span>本文来自微信公众号：</span><a style=\"text-decoration: none;\" href=\"https://mp.weixin.qq.com/s?__b",
+   "date": "2026-12-31T00:39:14.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "h4onyn",
+   "title": "Meta「羊皮紙計畫」內幕！砸10億美元掃描2,000萬本書 盜版紀錄也曝光",
+   "url": "https://news.cnyes.com/news/id/6709080",
+   "summary": "Meta規劃2025至2026年斥資約10億美元買書掃描訓練AI，原目標年底前最多1,000萬冊、最終2,000萬冊 法院文件稱Meta 2022至2024年下載逾2,700萬冊盜版書；Anthropic案後改以買書掃描，至2025/10/28已買近240萬冊、掃描123萬冊",
+   "date": "2026-12-31T00:35:41.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "5frec2",
+   "title": "【2026東南亞新聞回顧】等了70年的奧斯卡初選名單：2026東南亞影視的突破之年",
+   "url": "https://www.thenewslens.com/article/272014",
+   "summary": "2026年東南亞影壇締造多項里程碑。菲律賓電影首度入圍奧斯卡初選；新加坡主導製作的動畫長片首度取得奧斯卡參賽資格；印尼本土片刷新歷史觀影紀錄；越南國片上映數量也創新高，展現強勁的在地影視能量與國際能見度。",
+   "date": "2026-12-31T00:33:00.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "2h4cb",
+   "title": "端侧AI的账不能只算AI",
+   "url": "https://www.huxiu.com/article/4918643.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/49963-prod-db-general-1-1798676944365.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-31T00:30:36.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "h4otue",
+   "title": "黃仁勳夫婦捐1.26億美元輝達股票 目前持股價值仍逾1100億美元",
+   "url": "https://news.cnyes.com/news/id/6709780",
+   "summary": "黃仁勳與妻子今年透過信託捐出輝達股票約3.05億美元，最大一筆是12月22日捐93.3萬股，價值約1.26億美元。 輝達股價自10月高點跌約43%，黃仁勳夫婦持股價值估減少820億美元，申報持股仍逾1,100億美元。",
+   "date": "2026-12-31T00:30:04.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "鉅亨網",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://news.cnyes.com"
+  },
+  {
+   "id": "1ygad96",
+   "title": "广西高考状元，50岁敲钟了",
+   "url": "https://www.huxiu.com/article/4918642.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/49962-prod-db-general-1-1798676489440.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-31T00:22:58.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1xszk6x",
+   "title": "2027，欢迎来到AI时代的乱纪元。",
+   "url": "https://www.huxiu.com/article/4918641.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/49961-prod-gptqnf-general-1-1798676378069.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-31T00:21:37.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1hmhdmo",
+   "title": "大众把合肥造的“大脑”，装进了南美的车里……",
+   "url": "https://www.huxiu.com/article/4918639.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/49959-prod-gptqnf-general-1-1798676146127.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-31T00:18:00.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "1h6o5j7",
    "title": "Judge refuses to block California’s ban on addictive feeds for under-16s",
    "url": "https://thenextweb.com/news/california-social-media-law-under-16-feeds-judge",
@@ -943,6 +1123,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://thenextweb.com"
+  },
+  {
+   "id": "w9kqkf",
+   "title": "我好像每年都在给另一个人做新年计划",
+   "url": "https://www.huxiu.com/article/4918629.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/31/075947764332.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><p><span>本文来自微信公众号：</span><a style=\"text-decoration: none;\" href=\"https://mp.weixin.qq.com/s/LVG",
+   "date": "2026-12-31T00:14:56.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "n8himk",
@@ -957,6 +1149,42 @@ window.NEWS_DATA = {
    "site": "https://www.hollywoodreporter.com"
   },
   {
+   "id": "1gz6kkf",
+   "title": "连DeepSeek 研究员都要转业，我们该怎么办？",
+   "url": "https://www.huxiu.com/article/4918638.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/49958-prod-db-general-1-1798675845224.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2026-12-31T00:12:12.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "1y6n7yz",
+   "title": "疑藉 AI 挑戰「數學大統一理論」，MIT 機器檢查暫未找到錯誤，匿名證明為何仍不算成立？",
+   "url": "https://techorange.com/2026/12/31/anonymous-ai-langlands-proof-lean-verification",
+   "summary": "一個匿名 GitHub 帳號 12/29 公開約 1,800 萬行 Lean（一種證明輔助程式）程式碼，宣稱證明了朗蘭茲綱領（Langlands program）中的大量猜想，範圍之廣前所未見；整個朗蘭茲綱領常被稱為「數學的大統一理論」。儲存庫說明沒有提到 AI，也沒有附論文，《Scientific American》則研判，發布者很可能能接觸到 OpenAI 或 Anthropic 的內部模型。負責獨立查核的 MIT 數學家 Andrew Sutherland，以一台隔離機器建置、另一台執行 8 項檢查，截至台灣時間 12/29 深夜，沒有任何一項否決。 不過，沒有否決不等於證明成立。Sut",
+   "date": "2026-12-31T00:10:00.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
+  },
+  {
+   "id": "1gbvri6",
+   "title": "2026年，半导体的钱流向了哪里？",
+   "url": "https://www.huxiu.com/article/4918637.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/49957-prod-gptqnf-general-1-1798675662536.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2026-12-31T00:09:14.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "1o4w1h5",
    "title": "Peter Walker, Marlboro Man and Actor in Film, Television and Broadway, Dies at 99",
    "url": "https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665",
@@ -967,6 +1195,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "1fokyfx",
+   "title": "成立两年，估值超百亿，蚂蚁的野心藏不住了",
+   "url": "https://www.huxiu.com/article/4918636.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/31/49955-prod-nb2ep-general-1-1798675611446.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/",
+   "date": "2026-12-31T00:08:26.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "15s8ppd",
@@ -1003,6 +1243,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "12rrzc0",
+   "title": "人形機器人不設圍欄，也能與人共事？南韓首份安全指引開出條件",
+   "url": "https://techorange.com/2026/12/31/south-korea-humanoid-robot-safety-guidelines",
+   "summary": "人形機器人要離開安全圍欄、站到勞工身邊，得先滿足哪些條件？南韓產業通商部與僱用勞動部 12 月 29 日發布該國首份《人形機器人安全指引》，向企業說明：完成風險評估、指引要求的安全措施與作業適用的法定措施，確保勞工安全後，不設圍欄也能人機協作；殘餘風險仍高的區段則須另行隔離或管制。 根據南韓產業通商部、僱用勞動部聯合新聞稿，雇主使用人形機器人，本來就須依《產業安全保健法》評估風險並採取安全措施。但反映人形機器人特性的國際安全標準尚未確立，現場難以判斷該檢查什麼。兩部會因此先推出指引，適用雙足等腿式與輪式人形機器人，場域涵蓋製造與物流現場，以及蒐集機器人訓練資料的「資料工廠」。指引屬行政指導，為",
+   "date": "2026-12-31T00:00:00.000Z",
+   "firstSeen": "2026-12-31T01:19:25.401Z",
+   "source": "TechOrange",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://buzzorange.com/techorange/"
   },
   {
    "id": "vrkrzw",
@@ -28867,114 +29119,6 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "hacwym",
-   "title": "Jake Paul vs. Cédric Doumbé Livestream: Where to Watch the Christmas Eve Boxing Match Online",
-   "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-jake-paul-doumbe-dazn-ppv-boxing-dec-24-fight-streams-1236783399",
-   "summary": "Paul returns to the ring after nearly a year off, while MMA fighter Doumbé is back for his first pro boxing match in over 11 years.",
-   "date": "2026-12-24T01:11:16.000Z",
-   "firstSeen": "2026-12-24T05:30:44.438Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "4azp9x",
-   "title": "为什么普通人靠AI逆袭的窗口期，已经在关闭了？",
-   "url": "https://www.huxiu.com/article/4916405.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/24/48779-prod-nb2ep-general-1-1798074509211.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/",
-   "date": "2026-12-24T01:10:11.000Z",
-   "firstSeen": "2026-12-24T05:30:44.438Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "uxu1qm",
-   "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says",
-   "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887",
-   "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes. The post Gemini App Can Change Google Ads Daily Budgets, Google Says appeared first on Search Engine Journal.",
-   "date": "2026-12-24T01:08:15.000Z",
-   "firstSeen": "2026-12-24T05:30:44.438Z",
-   "source": "Search Engine Journal",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.searchenginejournal.com"
-  },
-  {
-   "id": "ruvpcp",
-   "title": "沒有NVIDIA旗艦晶片怎麼辦？中國AI產業轉向國產算力、實體資料與個人代理求生",
-   "url": "https://mashdigi.com/china-ai-industry-nvidia-restrictions",
-   "summary": "MiniMax M4改寫架構適配昇騰與平頭哥晶片，新創搶攻非美限制的穿戴裝置與出海市場…閱讀全文：沒有NVIDIA旗艦晶片怎麼辦？中國AI產業轉向國產算力、實體資料與個人代理求生",
-   "date": "2026-12-24T01:00:23.000Z",
-   "firstSeen": "2026-12-24T05:30:44.438Z",
-   "source": "mashdigi",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://mashdigi.com"
-  },
-  {
-   "id": "1eiuku5",
-   "title": "Clint Eastwood Was Hollywood’s Most Economical Director",
-   "url": "https://www.hollywoodreporter.com/movies/movie-features/clint-eastwood-was-hollywood-most-economical-director-1236783573",
-   "summary": "Over the years, actors like Matt Damon and Tom Hanks noted the late Oscar winner was an outlier in Hollywood: A director who was always ready for the next scene.",
-   "date": "2026-12-24T00:57:56.000Z",
-   "firstSeen": "2026-12-24T05:30:44.438Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "l7ew3l",
-   "title": "‘Werwulf’ Gets Mixed Reviews: Here’s What the Critics Are Saying",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-reviews-roundup-critics-aaron-taylor-johnson-horror-1236782996",
-   "summary": "Robert Eggers' latest horror movie, which hits theaters on Christmas Day, stars Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe.",
-   "date": "2026-12-24T00:50:36.000Z",
-   "firstSeen": "2026-12-24T05:30:44.438Z",
-   "source": "The Hollywood Reporter",
-   "tier": "C",
-   "lang": "en",
-   "site": "https://www.hollywoodreporter.com"
-  },
-  {
-   "id": "1olfkn2",
-   "title": "华尔街资管巨头新规：高管收入与股价强绑定",
-   "url": "https://www.huxiu.com/article/4916396.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/24/48775-prod-gptqnf-general-1-1798073100203.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-24T00:46:38.000Z",
-   "firstSeen": "2026-12-24T05:30:44.438Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1ny4rkt",
-   "title": "第一批大水党们，已经拿到了大结果",
-   "url": "https://www.huxiu.com/article/4916395.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/24/48774-prod-gptqnf-general-1-1798072709930.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-24T00:40:02.000Z",
-   "firstSeen": "2026-12-24T05:30:44.438Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "192hnqg",
-   "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-   "url": "https://www.pingwest.com/w/321084",
-   "summary": "",
-   "date": null,
-   "firstSeen": "2026-12-24T00:30:48.679Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
   }
  ]
 };
