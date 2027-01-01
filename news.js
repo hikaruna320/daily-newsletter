@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-31T23:54:00.284Z",
+ "generatedAt": "2027-01-01T00:30:39.269Z",
  "keepDays": 7,
  "sources": [
   {
@@ -932,6 +932,66 @@ window.NEWS_DATA = {
   }
  ],
  "items": [
+  {
+   "id": "1sqmy9i",
+   "title": "OpenAI不排除自建晶圓廠！硬體副總裁：AI模型已協助優化自研ASIC與AMD處理器設計",
+   "url": "https://mashdigi.com/openai-custom-asic-amd-foundry",
+   "summary": "從晶片設計、供應鏈瓶頸預測到重塑資料中心機架，OpenAI正從模型實驗室轉型為算力基建巨頭…閱讀全文：OpenAI不排除自建晶圓廠！硬體副總裁：AI模型已協助優化自研ASIC與AMD處理器設計",
+   "date": "2027-01-01T00:00:24.000Z",
+   "firstSeen": "2027-01-01T00:30:39.269Z",
+   "source": "mashdigi",
+   "tier": "B",
+   "lang": "zh-TW",
+   "site": "https://mashdigi.com"
+  },
+  {
+   "id": "1dt74tn",
+   "title": "Where to Watch New Year’s Eve Live: Nashville’s Big Bash",
+   "url": "https://www.thewrap.com/creative-content/music/how-to-watch-nashvilles-big-bash-new-years-live",
+   "summary": "The event to ring in 2027 is hosted by Little Big Town The post Where to Watch New Year’s Eve Live: Nashville’s Big Bash appeared first on TheWrap.",
+   "date": "2027-01-01T00:00:00.000Z",
+   "firstSeen": "2027-01-01T00:30:39.269Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
+  {
+   "id": "5fregl",
+   "title": "課本不是公共圖書館：陳思宏〈泳褲〉爭議真正缺的是「教室裡的退出權」",
+   "url": "https://www.thenewslens.com/article/272062",
+   "summary": "〈泳褲〉爭議核心非文章，而是教學方法。重點是如何引導被迫閱讀的學生，在保障其隱私的前提下，達成學習目標。教育者應說明選文目的與教學設計，而非僅以「審查通過」為由。",
+   "date": "2026-12-31T23:59:00.000Z",
+   "firstSeen": "2027-01-01T00:30:39.269Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5frec1",
+   "title": "便宜的是針，不是技術：破解健保「論量計酬」矛盾，從衡量醫師真實價值開始",
+   "url": "https://www.thenewslens.com/article/272013",
+   "summary": "每次給付相同，病人好得慢的醫師反而領得多。德國研究看不出針灸年資影響療效，網路評分也未必可靠。中醫師于守濱主張先量出病人比預期多好轉多少，再談論質計酬。",
+   "date": "2026-12-31T23:58:00.000Z",
+   "firstSeen": "2027-01-01T00:30:39.269Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5fqubg",
+   "title": "從法海寺「瀝粉貼金」到九成留白：我們為何該用「版面設計」重看當代水墨？",
+   "url": "https://www.thenewslens.com/article/271970",
+   "summary": "傳統水墨看似古董，換成平面設計的眼光，卻是一套前衛的空間系統。畫家寶松近半世紀的創作，從法海寺壁畫的瀝粉貼金、刻意錯開的格線，走到近九成留白，留下三種版面策略。",
+   "date": "2026-12-31T23:57:00.000Z",
+   "firstSeen": "2027-01-01T00:30:39.269Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
   {
    "id": "192hqzq",
    "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
@@ -28519,114 +28579,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "121b4td",
-   "title": "找个人工客服，越来越难了",
-   "url": "https://www.huxiu.com/article/4916795.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/25/48974-prod-db-general-1-1798157504010.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-25T00:13:24.000Z",
-   "firstSeen": "2026-12-25T00:30:40.273Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "11e0br4",
-   "title": "新药首发定价新规明年1月实施：满分150，企业怎么拿更高分？更高分能定更高价吗？",
-   "url": "https://www.huxiu.com/article/4916794.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/25/48973-prod-db-general-1-1798157338875.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-25T00:10:27.000Z",
-   "firstSeen": "2026-12-25T00:30:40.273Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "10qpiov",
-   "title": "以日为鉴，普通人的退路在哪里？",
-   "url": "https://www.huxiu.com/article/4916793.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/25/48972-prod-db-general-1-1798157137224.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-25T00:07:59.000Z",
-   "firstSeen": "2026-12-25T00:30:40.273Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "zg3wkd",
-   "title": "聊聊大睡理论，和那些终将过时的创造。",
-   "url": "https://www.huxiu.com/article/4916791.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/25/48971-prod-gptqnf-general-1-1798157057491.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-25T00:06:01.000Z",
-   "firstSeen": "2026-12-25T00:30:40.273Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "fnzwso",
-   "title": "可供400台人形機器人同時學做家務！Figure AI公開The Loop研究中心，每5分鐘回傳數據集體進化",
-   "url": "https://mashdigi.com/figure-ai-the-loop-humanoid-robots",
-   "summary": "擺脫逐台訓練局限，透過真實廚房場景與大規模強化學習加速技能掌握…閱讀全文：可供400台人形機器人同時學做家務！Figure AI公開The Loop研究中心，每5分鐘回傳數據集體進化",
-   "date": "2026-12-25T00:00:31.000Z",
-   "firstSeen": "2026-12-25T00:30:40.273Z",
-   "source": "mashdigi",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://mashdigi.com"
-  },
-  {
-   "id": "1ttqsf0",
-   "title": "完成率 98% 還不能上線？人形機器人 Atlas 速度僅車廠最低需求一半，平均每 20 分鐘仍需人員介入",
-   "url": "https://techorange.com/2026/12/25/atlas-robot-too-slow-for-car-plants",
-   "summary": "波士頓動力（Boston Dynamics）的人形機器人 Atlas，近期前往現代汽車集團位於美國喬治亞州的 Metaplant 廠區（HMGMA），在模擬真實工廠條件的測試環境中進行了為期一週的概念驗證。綜合《The Robot Report》報導與波士頓動力官方部落格說明，Atlas 在這場測試中負責汽車零件排序，也就是把供應商送來的零件，依組裝線上的車輛順序，重新放到排序台車上。在人員介入協助下，端到端完成率達 98%。 不過，Atlas 離正式上線仍有明顯差距：作業速度僅為汽車廠最低需求的一半，且平均約每 20 分鐘仍需人員介入一次。 一週測試結果：98% 完成率背後，還有哪些落差？ ",
-   "date": "2026-12-25T00:00:00.000Z",
-   "firstSeen": "2026-12-25T05:30:40.763Z",
-   "source": "TechOrange",
-   "tier": "B",
-   "lang": "zh-TW",
-   "site": "https://buzzorange.com/techorange/"
-  },
-  {
-   "id": "5fqu8u",
-   "title": "蒙面測管線疑為共諜？台電包商遭獵巫惹眾怒，反思政治極化與「第五縱隊」亂象",
-   "url": "https://www.thenewslens.com/article/271945",
-   "summary": "台電包商人員為防塵防曬蒙面，被貼上Threads質疑是「共諜」。發文網友不是唯一該譴責的對象，執政當局坐視第五縱隊獵巫成風，對台灣的傷害可能比真正的第五縱隊更嚴重。",
-   "date": "2026-12-24T23:59:00.000Z",
-   "firstSeen": "2026-12-25T00:30:40.273Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqu8t",
-   "title": "聖誕節的人道省思：從加薩、蘇丹到緬甸，台灣不該對全球南方困局缺席",
-   "url": "https://www.thenewslens.com/article/271944",
-   "summary": "年末聖誕節之際，全球人道問題依舊複雜難解。當各國仍在商議戰後重建，台灣可以先從支援這些衝突地區的孩子就學做起，與全球南方展開對話，建立人文連結。",
-   "date": "2026-12-24T23:58:00.000Z",
-   "firstSeen": "2026-12-25T00:30:40.273Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "5fqrq2",
-   "title": "高中生走訪尼泊爾（上）：森林回來了、動物回家了，為什麼守護森林的人卻離開了？",
-   "url": "https://www.thenewslens.com/article/271644",
-   "summary": "我們走進那加闊的社區森林，看見居民親手把荒山種回一片綠林。但居民也告訴我們，野生動物回來吃掉了農作，撿柴、砍枝受到限制，年輕人一個個離開。我們認為，政策要聽見居民的聲音，讓社區有更多自主權，森林保育才走得長久。",
-   "date": "2026-12-24T23:57:00.000Z",
-   "firstSeen": "2026-12-25T00:30:40.273Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
   }
  ]
 };
