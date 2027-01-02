@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2027-01-02T05:30:38.966Z",
+ "generatedAt": "2027-01-02T07:09:22.689Z",
  "keepDays": 7,
  "sources": [
   {
@@ -72,7 +72,7 @@ window.NEWS_DATA = {
    "feed": "https://rss.bnextmedia.com.tw/feed/bnext",
    "ok": true,
    "error": null,
-   "count": 1
+   "count": 2
   },
   {
    "name": "虎嗅网",
@@ -169,9 +169,9 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "feed": "https://mashdigi.com/feed/",
-   "ok": true,
-   "error": null,
-   "count": 10
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "鉅亨網",
@@ -358,9 +358,9 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "feed": "https://voices.media/feed/",
-   "ok": true,
-   "error": null,
-   "count": 30
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "LatAm Journalism Review",
@@ -933,6 +933,126 @@ window.NEWS_DATA = {
  ],
  "items": [
   {
+   "id": "5freii",
+   "title": "美以重啟大規模空襲伊朗！川普不要協議只要「勝利」，伊朗最高領袖生死未明",
+   "url": "https://www.thenewslens.com/article/272085",
+   "summary": "美以恢復對伊朗的大規模空襲，鎖定最高領袖穆吉塔巴（生死未明）。美國策略轉變，總統川普表示不再尋求協議，轉而追求未定義的「勝利」。伊朗已發動報復性攻擊，升高區域衝突。",
+   "date": "2027-01-02T07:06:00.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "5freho",
+   "title": "一年入股44家企業！當美國政府變成最大金主，台積電與聯電面臨什麼競爭？",
+   "url": "https://www.thenewslens.com/article/272078",
+   "summary": "美國政府入股英特爾，對借用其廠房的聯電是助力，對台積電卻是競爭變數。當對手身後站著能出資、保障價格、安排訂單的政府，台灣企業光靠降低成本還夠嗎？",
+   "date": "2027-01-02T07:00:00.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "關鍵評論網",
+   "tier": "C",
+   "lang": "zh-TW",
+   "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "1vd7dns",
+   "title": "腾讯新产品「Hy翻译APP」实测，不要太惊艳",
+   "url": "https://www.woshipm.com/ai/6521017.html",
+   "summary": "腾讯 C 端产品或应用，很少以混元或 Hy 命名，有一个例外：腾讯 Hy 翻译。体验后发现，这是一个很惊艳的 AI 翻译产品，有电脑端浏览器插件，也有 APP 端；从文本、语音、拍照到同声传译和离线翻译，全场景基本覆盖，背后的大语言模型是腾讯 Hy-MT3。 腾讯 C 端产品或应用，很少以混元或 Hy 命名。 有一个例外，腾讯Hy翻译。 体验后发现，这是一个很惊艳的 AI 翻译产品。 有电脑端浏览器插件，也有 APP 端。 电脑端浏览器插件，我一直在用。 之前也专门写文章介绍过。 腾讯翻译Agent上线，实用强悍如斯，关键还免费 这次体验APP 后，我发现，这个AI 翻译 APP ，实属难得精",
+   "date": "2027-01-02T06:45:22.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "icart6",
+   "title": "有手就会，教你用WorkBuddy制作2D横版游戏",
+   "url": "https://www.woshipm.com/ai/6521028.html",
+   "summary": "AI 制作游戏今年也算挺火的一个领域。老马观察下来，不少人手搓出微信小游戏或各种沙雕游戏，在社交媒体上收获了不少流量；小红书、B站都上线了小游戏板块，抖音还给小游戏官方投流。这篇教你用 WorkBuddy 和开源 Skill「Agent Sprite Forge」，做出雨夜信差横版卷轴游戏。 AI制作游戏今年也算是挺火的一个领域，当然没有短剧跟漫剧那么火。但老马观察下来，也有不少人手搓出微信小游戏，或者各种沙雕游戏，在社交媒体上收获了不少流量。 小红书、B站都上线了这种小游戏的板块，还有最近的抖音小游戏。像抖音给小游戏的奖励是官方投流，估计后续肯定是有广告变现的收入方式，跟短视频是一个道理。 ",
+   "date": "2027-01-02T06:20:09.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "1bawcq1",
+   "title": "2027 年 AI 往哪走？三强分立，OpenAI 迎生死年",
+   "url": "https://www.woshipm.com/ai/6521009.html",
+   "summary": "过去这一年，硅谷和华尔街对 AI 的判断几乎正好相反：硅谷觉得外界严重低估了模型进步的速度，华尔街觉得硅谷严重高估了全世界愿意为 AI 能力付多少钱。Foundation Capital 合伙人 Ashu Garg 年底发了一篇对 2027 年 AI 格局的预测，在他看来，这两边大概率都是对的。 过去这一年，硅谷和华尔街对 AI 的判断几乎正好相反。硅谷觉得，外界严重低估了模型进步的速度；华尔街觉得，硅谷严重高估了全世界愿意为 AI 能力付多少钱。进 2027 年之前，Foundation Capital 合伙人 Ashu Garg 说，这两边大概率都是对的。 Ashu Garg 长期投企业软",
+   "date": "2027-01-02T06:12:06.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "e68ed6",
+   "title": "CES 2027 前瞻｜PC 厂商想让你给 AI 单配一台电脑",
+   "url": "https://www.huxiu.com/article/4919227.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202701/02/50296-prod-nb2ep-general-1-1798869698550.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/",
+   "date": "2027-01-02T06:02:57.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "5cx441",
+   "title": "AI 画图这么快，2027 设计师面试到底考什么？",
+   "url": "https://www.woshipm.com/share/6521026.html",
+   "summary": "最近跟很多准备换工作的同学聊，大家问得最多的还是同一个问题：现在 AI 画界面、输出内容这么快，到了 2027 年，设计师面试到底还在考察什么？不少人觉得，以后只要多学几个 AI 工具、在 Figma 里点几下就行了，设计审美好像也没那么重要了。其实事实正好相反。 最近跟很多准备换工作的同学聊，大家问得最多的还是同一个问题：现在 AI 画界面、输出内容这么快，到了 2027 年，设计师面试到底还在考察什么东西？ 不少人甚至觉得，以后只要多学几个 AI 工具就行了，设计审美好像也没有那么重要了。 其实事实正好相反。 我是 CE青年，专注 AI 产品设计实战。今天我们就站在面试官的视角，聊一聊 2",
+   "date": "2027-01-02T06:02:08.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "17f3icj",
+   "title": "微软 AI 掌门人 15 条预测刷屏，创业团队 2027 怎么赚钱？",
+   "url": "https://www.woshipm.com/ai/6521003.html",
+   "summary": "这几天，微软 AI CEO 穆斯塔法·苏莱曼（Mustafa Suleyman）在 X 上发布了《2027 年 AI 的 15 个预测》，一经发出便收获 650 万浏览和大量关注。他称人类正在迎来一种「外星智能」，并预测到 2027 年底，它将比任何人类都更聪明、更能干。 这几天，微软 AI CEO 穆斯塔法·苏莱曼（Mustafa Suleyman）在 X 上发布了《2027 年 AI 的 15 个预测》，一经发出便收获 650 万浏览和大量关注。 这篇帖子之所以在 X 上引起这么大动静，很大程度上是因为发声的人确实大有来头：在执掌微软 AI 之前，苏莱曼先后联合创办过 DeepMind 和",
+   "date": "2027-01-02T05:45:18.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "woshipm",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "dixlax",
+   "title": "AI会让金融风险重新聚集吗？",
+   "url": "https://www.huxiu.com/article/4919226.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202701/02/50294-prod-gptqnf-general-1-1798868343966.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2027-01-02T05:40:33.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "cvms8o",
+   "title": "五六百元的惠民保，谁在买？",
+   "url": "https://www.huxiu.com/article/4919225.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202701/02/50295-prod-db-general-1-1798868345922.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2027-01-02T05:40:33.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "185qeu0",
    "title": "独居的人不需要“家务机器人”，需要的是伙伴",
    "url": "https://www.woshipm.com/ai/6520979.html",
@@ -955,6 +1075,30 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-CN",
    "site": "https://www.woshipm.com"
+  },
+  {
+   "id": "c8bz6f",
+   "title": "CES2027，全球汽车产业正在重新下注",
+   "url": "https://www.huxiu.com/article/4919224.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202701/02/50293-prod-gptqnf-general-1-1798866683175.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2027-01-02T05:12:59.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
+   "id": "bl1646",
+   "title": "AI文案的“顺滑悖论”：为什么越丝滑的策划文案，越难换来一次有效转化",
+   "url": "https://www.huxiu.com/article/4919223.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202701/02/50292-prod-gptqnf-general-1-1798866188090.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2027-01-02T05:04:24.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "5frehj",
@@ -981,6 +1125,18 @@ window.NEWS_DATA = {
    "site": "https://www.inside.com.tw"
   },
   {
+   "id": "aafjzo",
+   "title": "停在跨年夜：江向荣的比亚迪人生",
+   "url": "https://www.huxiu.com/article/4919221.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202701/02/50291-prod-gptqnf-general-1-1798865268833.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
+   "date": "2027-01-02T04:49:28.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
+  },
+  {
    "id": "8zk71d",
    "title": "Tiktok shop 将加强客服监管，未来外贸商家还能通过WhatsApp 获客吗？",
    "url": "https://www.woshipm.com/share/6520898.html",
@@ -1003,6 +1159,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "site": "https://www.hollywoodreporter.com"
+  },
+  {
+   "id": "1rufta1",
+   "title": "8年心血险被AI截胡，韦神提前交卷422页论文",
+   "url": "https://www.huxiu.com/article/4919217.html",
+   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202701/02/50288-prod-db-general-1-1798863809577.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
+   "date": "2027-01-02T04:24:44.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "虎嗅网",
+   "tier": "B",
+   "lang": "zh-CN",
+   "site": "https://www.huxiu.com"
   },
   {
    "id": "1qju75j",
@@ -2215,6 +2383,18 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "zh-TW",
    "site": "https://www.thenewslens.com"
+  },
+  {
+   "id": "mut6b7",
+   "title": "智邦租倉庫竟連2天跌停！美國晶片管制再升級，台廠苦喊：「現在是KYCCC，C不完！」",
+   "url": "https://www.bnext.com.tw/article/93742/accton-us-chip-export-control-kyc",
+   "summary": "美國晶片管制再升級，國會法案與BIS新規同步收緊設備與次階晶片。智邦因往來物流商被列實體清單連2天跌停，中小IC設計服務業者法遵壓力大增。",
+   "date": "2027-01-01T11:54:15.000Z",
+   "firstSeen": "2027-01-02T07:09:22.689Z",
+   "source": "數位時代",
+   "tier": "A",
+   "lang": "zh-TW",
+   "site": "https://www.bnext.com.tw"
   },
   {
    "id": "14d1n21",
@@ -27026,138 +27206,6 @@ window.NEWS_DATA = {
    "url": "https://www.huxiu.com/article/4917200.html",
    "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/26/102309219114.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/ai-article-audio/3AvFW3Fr_EX",
    "date": "2026-12-26T07:10:02.000Z",
-   "firstSeen": "2026-12-26T09:05:16.736Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "hbr0r7",
-   "title": "PE抄底的188年百货公司要破产了",
-   "url": "https://www.huxiu.com/article/4917222.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/26/49188-prod-gptqnf-general-1-1798268711313.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-26T07:06:59.000Z",
-   "firstSeen": "2026-12-26T09:05:16.736Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1wxuuut",
-   "title": "现在最重要的是抓住生活",
-   "url": "https://www.huxiu.com/article/4917215.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/26/6083-prod-nb2ep-general-1-1798268454058.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/a",
-   "date": "2026-12-26T07:00:00.000Z",
-   "firstSeen": "2026-12-26T09:05:16.736Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "5fqu7w",
-   "title": "從「照護零空窗」到調薪爭論：北車抗議背後，移工與外籍看護爭議如何解？",
-   "url": "https://www.thenewslens.com/article/271934",
-   "summary": "台灣人罵移工、罵外看，病根是低薪，以及政府把照護責任甩鍋給家庭。外看應由政府直聘、機構派遣，採上下班制；沒巴氏量表又要請外看的，每月收6萬元，補貼長照基金。",
-   "date": "2026-12-26T07:00:00.000Z",
-   "firstSeen": "2026-12-26T09:05:16.736Z",
-   "source": "關鍵評論網",
-   "tier": "C",
-   "lang": "zh-TW",
-   "site": "https://www.thenewslens.com"
-  },
-  {
-   "id": "e56gs2",
-   "title": "当时间不再回眸，AI为什么让我们开始厌恶“进步”？",
-   "url": "https://www.woshipm.com/ai/6517373.html",
-   "summary": "从「AI 给的反馈太快了」这句话出发，文章把技术、商业、组织与劳动串到同一个问题上：时间。它借 OpenAI 智能体写诗办婚礼、GPT-Ada 与 Voyager 等案例，追问人为什么需要迟疑、留白与无法被加速的感受。 这几年，AI深刻地影响了越来越多人的工作和生活。我也恰好在这个行业里工作了一年多，有了一些更近距离的观察和感受。 临近年底，想把这些零碎的思考整理下来。 原本想聊聊模型、产品和生意，写着写着，泛化到了技术、商业、组织和劳动，倒还花了不少篇幅，讲一个人的一生里那些看起来没什么用的时间。 后来发现，这些看似相距甚远的事情，似乎都指向了同一个问题。 时间。 虽然标题和正文里用了“疼痛",
-   "date": "2026-12-26T06:54:12.000Z",
-   "firstSeen": "2026-12-26T09:05:16.736Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "abqw5p",
-   "title": "速领！智谱发福利了，免费送1亿Token",
-   "url": "https://www.woshipm.com/ai/6517611.html",
-   "summary": "今晚，记得定个闹钟，智谱要免费送出一个“小目标”了。 每个账号1亿Token，先到先得，抢到手最多能用33个小时。 12月25日，智谱旗下的AI编程工具ZCode宣布，面向用户发放GLM-5.4圣诞大礼包。 GLM-5.4是智谱上个月刚刚发布的旗舰大模型，Token则可以简单理解为使用AI时消耗的额度。 这次福利分两轮发放。 第一轮已经在昨晚9点开启，没抢到的朋友，还有一次机会。 第二轮领取时间为12月27日凌晨0点，也就是今晚12点。 领取方式也很简单。 提前下载安装最新版ZCode客户端，登录账号，等活动弹窗出现后，点击领取即可。 领取成功后，在模型设置中选择Start Plan（免费体验",
-   "date": "2026-12-26T06:34:52.000Z",
-   "firstSeen": "2026-12-26T09:05:16.736Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
-  },
-  {
-   "id": "1diumzb",
-   "title": "“鬼压床”为何如此真实？",
-   "url": "https://www.huxiu.com/article/4917208.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/26/49182-prod-nb2ep-general-1-1798265144846.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/",
-   "date": "2026-12-26T06:07:48.000Z",
-   "firstSeen": "2026-12-26T09:05:16.736Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1axneqb",
-   "title": "中国社会消费结构已经发生革命性的转变",
-   "url": "https://www.huxiu.com/article/4917204.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/26/49181-prod-gptqnf-general-1-1798263974368.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-26T05:47:43.000Z",
-   "firstSeen": "2026-12-26T09:05:16.736Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "1aaclo2",
-   "title": "sim-to-real：设计出的好酶，为什么在罐里会失灵",
-   "url": "https://www.huxiu.com/article/4917203.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/26/49180-prod-nb2ep-general-1-1798263852665.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/",
-   "date": "2026-12-26T05:46:11.000Z",
-   "firstSeen": "2026-12-26T09:05:16.736Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "18zqzjk",
-   "title": "华为的难题",
-   "url": "https://www.huxiu.com/article/4917201.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/26/49179-prod-gptqnf-general-1-1798263566933.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio",
-   "date": "2026-12-26T05:41:06.000Z",
-   "firstSeen": "2026-12-26T09:05:16.736Z",
-   "source": "虎嗅网",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.huxiu.com"
-  },
-  {
-   "id": "192hoko",
-   "title": "2026网易云音乐年度听歌报告上线 新增年度歌词音乐天气等创新维度",
-   "url": "https://www.pingwest.com/w/321183",
-   "summary": "",
-   "date": null,
-   "firstSeen": "2026-12-26T05:30:43.143Z",
-   "source": "品玩",
-   "tier": "C",
-   "lang": "zh-CN",
-   "site": "https://www.pingwest.com"
-  },
-  {
-   "id": "ys6gdc",
-   "title": "深圳城中村水电降价之后",
-   "url": "https://www.huxiu.com/article/4917199.html",
-   "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/26/49178-prod-db-general-1-1798262938748.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" referrerpolicy=\"no-referrer\"></figure><audio controls=\"\"><source src=\"https://media.huxiucdn.com/audio/ai/",
-   "date": "2026-12-26T05:30:40.000Z",
    "firstSeen": "2026-12-26T09:05:16.736Z",
    "source": "虎嗅网",
    "tier": "B",
