@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "generatedAt": "2027-01-02T00:11:47.286Z",
+ "generatedAt": "2027-01-02T00:31:03.044Z",
  "keepDays": 7,
  "sources": [
   {
@@ -169,9 +169,9 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "feed": "https://mashdigi.com/feed/",
-   "ok": true,
-   "error": null,
-   "count": 10
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "鉅亨網",
@@ -358,9 +358,9 @@ window.NEWS_DATA = {
    "tier": "C",
    "lang": "en",
    "feed": "https://voices.media/feed/",
-   "ok": true,
-   "error": null,
-   "count": 30
+   "ok": false,
+   "error": "HTTP 415",
+   "count": 0
   },
   {
    "name": "LatAm Journalism Review",
@@ -932,6 +932,18 @@ window.NEWS_DATA = {
   }
  ],
  "items": [
+  {
+   "id": "ybsc1t",
+   "title": "Brendan Dassey, Subject of Netflix’s ‘Making a Murderer,’ Gets Life Prison Sentence Commuted",
+   "url": "https://www.thewrap.com/industry-news/public-policy-legal/brendan-dassey-making-a-murderer-life-sentence-commuted",
+   "summary": "The action by outgoing Gov. Tony Evers (D-Wis.) means Dassey will be eligible for parole in 2036 The post Brendan Dassey, Subject of Netflix’s ‘Making a Murderer,’ Gets Life Prison Sentence Commuted appeared first on TheWrap.",
+   "date": "2027-01-02T00:17:21.000Z",
+   "firstSeen": "2027-01-02T00:31:03.044Z",
+   "source": "TheWrap",
+   "tier": "B",
+   "lang": "en",
+   "site": "https://www.thewrap.com"
+  },
   {
    "id": "43bkol",
    "title": "Elon Musk槓上Anthropic限制令！宣告Grok 5絕不「閹割」競爭對手AI研發用途",
@@ -27367,18 +27379,6 @@ window.NEWS_DATA = {
    "tier": "B",
    "lang": "zh-TW",
    "site": "https://mashdigi.com"
-  },
-  {
-   "id": "jt24zd",
-   "title": "报表看了一堆，新会员还是不复购？问题藏在这5个分析维度里",
-   "url": "https://www.woshipm.com/share/6516363.html",
-   "summary": "新会员指标体系搭建好了，报表拉出来却依然不知道从哪下手？问题在于大盘数据只呈现结果，不解释原因。本文结合连锁零售实战，拆解转化漏斗、注册队列、消费周期、多单留存、渠道门店5个分析维度，帮你定位流失环节，把数据变成明天就能执行的动作。 上篇文章聊了新会员指标体系的搭建。不过在实际业务里，不少人把报表拉出来后，依然不知道该怎么下手。 这很常见。大盘报表只能告诉你”结果是什么”，比如新增了多少人、首购率掉了几个点，但它解释不了”为什么会这样”。单纯把指标按周、按月排在一起比趋势，很难直接指导一线的动作。 想要搞清楚新会员流失的原因，得把数据切得更细一些。结合做连锁零售的经验，平时用得比较顺手的，主要",
-   "date": "2026-12-26T00:22:47.000Z",
-   "firstSeen": "2026-12-26T02:38:48.669Z",
-   "source": "woshipm",
-   "tier": "B",
-   "lang": "zh-CN",
-   "site": "https://www.woshipm.com"
   }
  ]
 };
